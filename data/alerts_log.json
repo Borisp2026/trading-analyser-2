@@ -1,12 +1,5 @@
 [
   {
-    "ticker": "CU6.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -3.01% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-14",
-    "time": "23:41:32"
-  },
-  {
     "ticker": "NXT.AX",
     "signal_type": "RSI_OVERSOLD_REVERSAL",
     "message": "RSI oversold reversal: RSI=18.7 turning up",
@@ -3498,5 +3491,12 @@
     "message": "MACD death cross on 5-min chart",
     "date": "2026-11-27",
     "time": "00:48:46"
+  },
+  {
+    "ticker": "AAPL",
+    "signal_type": "RSI_OVERSOLD_REVERSAL",
+    "message": "RSI oversold reversal: RSI=23.5 turning up",
+    "date": "2026-11-30",
+    "time": "16:51:01"
   }
 ]
