@@ -2445,9 +2445,47 @@
       "pnl": 35.56,
       "pnl_pct": 1.78,
       "close_reason": "HIGH_RISK_ZONE_DC3_4"
+    },
+    {
+      "ticker": "TSLA",
+      "shares": 1.2144,
+      "buy_price": 413.73,
+      "buy_date": "2026-11-30",
+      "signal": "CYCLE_BUY",
+      "reason": "90% confirmation: close above HCH resistance + 10D SMA, no trendline break; RIGHT-translated cycle (Daily Cycle #1 of IC)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 331.387,
+      "target_price": 411.7908,
+      "meta": {
+        "strategy": "cycle_trading",
+        "entry_zone": "CONFIRMED_ABOVE_IC_RESISTANCE",
+        "sector": "Consumer Cyclical",
+        "entered_dc_num": 2,
+        "entered_score": 80
+      }
+    },
+    {
+      "ticker": "IOZ.AX",
+      "shares": 33.1127,
+      "buy_price": 35.85,
+      "buy_date": "2026-11-30",
+      "signal": "CYCLE_BUY",
+      "reason": "90% confirmation: close above HCH resistance + 10D SMA, no trendline break; RIGHT-translated cycle (Daily Cycle #3 of IC)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 32.83,
+      "target_price": 36.5339,
+      "meta": {
+        "strategy": "cycle_trading",
+        "entry_zone": "CONFIRMED_ABOVE_IC_RESISTANCE",
+        "sector": "Unknown",
+        "entered_dc_num": 4,
+        "entered_score": 52
+      }
     }
   ],
   "cash_balance": 10000,
-  "paper_cash": 16192.517610278053,
+  "paper_cash": 14502.993603278053,
   "notes": "Add your holdings in this format: {ticker, shares, buy_price, buy_date, exchange}"
 }
