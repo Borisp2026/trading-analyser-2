@@ -2472,7 +2472,7 @@
       "buy_date": "2026-11-30",
       "signal": "CYCLE_BUY",
       "reason": "90% confirmation: close above HCH resistance + 10D SMA, no trendline break; RIGHT-translated cycle (Daily Cycle #3 of IC)",
-      "status": "open",
+      "status": "closed",
       "type": "paper",
       "stop_price": 32.83,
       "target_price": 36.5339,
@@ -2482,10 +2482,89 @@
         "sector": "Unknown",
         "entered_dc_num": 4,
         "entered_score": 52
+      },
+      "sell_price": 36.39,
+      "sell_date": "2026-12-02",
+      "pnl": 17.88,
+      "pnl_pct": 1.51,
+      "close_reason": "FAILED_CYCLE"
+    },
+    {
+      "ticker": "CAR.AX",
+      "shares": 60.4594,
+      "buy_price": 25.86,
+      "buy_date": "2026-12-02",
+      "signal": "CYCLE_BUY",
+      "reason": "90% confirmation: close above HCH resistance + 10D SMA, no trendline break; RIGHT-translated cycle (Daily Cycle #1 of IC)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 24.206,
+      "target_price": 28.4967,
+      "meta": {
+        "strategy": "cycle_trading",
+        "entry_zone": "CONFIRMED_ABOVE_IC_RESISTANCE",
+        "sector": "Communication Services",
+        "entered_dc_num": 2,
+        "entered_score": 80
+      }
+    },
+    {
+      "ticker": "STO.AX",
+      "shares": 30.1025,
+      "buy_price": 10.05,
+      "buy_date": "2026-12-02",
+      "signal": "CYCLE_BUY",
+      "reason": "90% confirmation: close above HCH resistance + 10D SMA, no trendline break; RIGHT-translated cycle (Daily Cycle #3 of IC)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 6.728,
+      "target_price": 9.4313,
+      "meta": {
+        "strategy": "cycle_trading",
+        "entry_zone": "CONFIRMED_ABOVE_IC_RESISTANCE",
+        "sector": "Energy",
+        "entered_dc_num": 4,
+        "entered_score": 72
+      }
+    },
+    {
+      "ticker": "WDS.AX",
+      "shares": 59.4177,
+      "buy_price": 33.66,
+      "buy_date": "2026-12-02",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 6 bars; Breakout above 20-bar high ($32.91)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 32.1079,
+      "target_price": 37.27,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Energy",
+        "entered_score": 87,
+        "entered_reward_risk": 2.33
+      }
+    },
+    {
+      "ticker": "STO.AX",
+      "shares": 170.7363,
+      "buy_price": 10.05,
+      "buy_date": "2026-12-02",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 6 bars; Breakout above 20-bar high ($9.08)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 9.4643,
+      "target_price": 11.2214,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Energy",
+        "entered_score": 86,
+        "entered_reward_risk": 2.0
       }
     }
   ],
   "cash_balance": 10000,
-  "paper_cash": 14502.993603278053,
+  "paper_cash": 10126.054950278052,
   "notes": "Add your holdings in this format: {ticker, shares, buy_price, buy_date, exchange}"
 }

@@ -1,16 +1,111 @@
 {
-  "generated_at": "2026-11-30T22:58:48",
+  "generated_at": "2026-12-02T07:21:13",
   "watchlist_count": 33,
-  "candidates": [],
-  "avoid_alerts": [
+  "candidates": [
     {
-      "ticker": "PLS.AX",
-      "name": "PLS Group Limited",
-      "price": 2.58,
-      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
+      "ticker": "WDS.AX",
+      "name": "Woodside Energy Group Ltd",
+      "price": 33.66,
+      "sector": "Energy",
+      "zen_score": 87,
+      "trend": {
+        "direction": "BULLISH",
+        "consecutive_bars": 6,
+        "last_bullish": true
+      },
+      "breakout": {
+        "bullish_breakout": true,
+        "bearish_breakout": false,
+        "resistance": 32.91,
+        "support": 29.3
+      },
+      "stop_price": 32.1079,
+      "target_price": 37.27,
+      "reward_risk": 2.33,
+      "position_size": 2000.0,
+      "already_held_real": false,
+      "cooldown_days_remaining": 0,
+      "reasons": [
+        "Heiken-Ashi trend BULLISH for 6 bars",
+        "Breakout above 20-bar high ($32.91)",
+        "Reward:risk 2.33:1 (meets 2.0:1 minimum)"
+      ],
+      "rank": 1,
+      "paper_trade_status": "OPENED_THIS_RUN"
+    },
+    {
+      "ticker": "STO.AX",
+      "name": "Santos Limited",
+      "price": 10.05,
+      "sector": "Energy",
+      "zen_score": 86,
+      "trend": {
+        "direction": "BULLISH",
+        "consecutive_bars": 6,
+        "last_bullish": true
+      },
+      "breakout": {
+        "bullish_breakout": true,
+        "bearish_breakout": false,
+        "resistance": 9.08,
+        "support": 8.36
+      },
+      "stop_price": 9.4643,
+      "target_price": 11.2214,
+      "reward_risk": 2.0,
+      "position_size": 1715.9,
+      "already_held_real": false,
+      "cooldown_days_remaining": 0,
+      "reasons": [
+        "Heiken-Ashi trend BULLISH for 6 bars",
+        "Breakout above 20-bar high ($9.08)",
+        "Reward:risk 2.0:1 (meets 2.0:1 minimum)"
+      ],
+      "rank": 2,
+      "paper_trade_status": "OPENED_THIS_RUN"
     }
   ],
-  "open_trades": [],
+  "avoid_alerts": [],
+  "open_trades": [
+    {
+      "ticker": "WDS.AX",
+      "shares": 59.4177,
+      "buy_price": 33.66,
+      "buy_date": "2026-12-02",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 6 bars; Breakout above 20-bar high ($32.91)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 32.1079,
+      "target_price": 37.27,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Energy",
+        "entered_score": 87,
+        "entered_reward_risk": 2.33
+      },
+      "_current_price": 33.66
+    },
+    {
+      "ticker": "STO.AX",
+      "shares": 170.7363,
+      "buy_price": 10.05,
+      "buy_date": "2026-12-02",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 6 bars; Breakout above 20-bar high ($9.08)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 9.4643,
+      "target_price": 11.2214,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Energy",
+        "entered_score": 86,
+        "entered_reward_risk": 2.0
+      },
+      "_current_price": 10.05
+    }
+  ],
   "closed_trades": [
     {
       "ticker": "GWA.AX",
@@ -254,6 +349,25 @@
   "macro_halted": false,
   "actions_this_run": {
     "closed": [],
-    "opened": []
+    "opened": [
+      {
+        "ticker": "WDS.AX",
+        "entry_price": 33.66,
+        "shares": 59.4177,
+        "position_cost": 2000.0,
+        "sector": "Energy",
+        "stop_price": 32.1079,
+        "target_price": 37.27
+      },
+      {
+        "ticker": "STO.AX",
+        "entry_price": 10.05,
+        "shares": 170.7363,
+        "position_cost": 1715.9,
+        "sector": "Energy",
+        "stop_price": 9.4643,
+        "target_price": 11.2214
+      }
+    ]
   }
 }
