@@ -2562,9 +2562,63 @@
         "entered_score": 86,
         "entered_reward_risk": 2.0
       }
+    },
+    {
+      "ticker": "QBE.AX",
+      "shares": 70.6464,
+      "buy_price": 28.31,
+      "buy_date": "2026-12-03",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 5 bars; Breakout above 20-bar high ($28.26)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 27.1886,
+      "target_price": 31.06,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Financial Services",
+        "entered_score": 87,
+        "entered_reward_risk": 2.45
+      }
+    },
+    {
+      "ticker": "NWH.AX",
+      "shares": 203.7906,
+      "buy_price": 7.02,
+      "buy_date": "2026-12-03",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 6 bars; Breakout above 20-bar high ($6.95)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 6.5293,
+      "target_price": 8.01,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Industrials",
+        "entered_score": 86,
+        "entered_reward_risk": 2.02
+      }
+    },
+    {
+      "ticker": "GWA.AX",
+      "shares": 925.9259,
+      "buy_price": 2.16,
+      "buy_date": "2026-12-03",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 5 bars; Breakout above 20-bar high ($2.15)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 2.0614,
+      "target_price": 2.3572,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Industrials",
+        "entered_score": 85,
+        "entered_reward_risk": 2.0
+      }
     }
   ],
   "cash_balance": 10000,
-  "paper_cash": 10126.054950278052,
+  "paper_cash": 4695.445410278052,
   "notes": "Add your holdings in this format: {ticker, shares, buy_price, buy_date, exchange}"
 }
