@@ -2552,7 +2552,7 @@
       "buy_date": "2026-12-02",
       "signal": "ZEN_BUY",
       "reason": "Heiken-Ashi trend BULLISH for 6 bars; Breakout above 20-bar high ($9.08)",
-      "status": "open",
+      "status": "closed",
       "type": "paper",
       "stop_price": 9.4643,
       "target_price": 11.2214,
@@ -2561,7 +2561,12 @@
         "sector": "Energy",
         "entered_score": 86,
         "entered_reward_risk": 2.0
-      }
+      },
+      "sell_price": 9.430000305175781,
+      "sell_date": "2026-12-04",
+      "pnl": -105.86,
+      "pnl_pct": -6.17,
+      "close_reason": "HARD_STOP_INTRADAY"
     },
     {
       "ticker": "QBE.AX",
@@ -2619,6 +2624,6 @@
     }
   ],
   "cash_balance": 10000,
-  "paper_cash": 4695.445410278052,
+  "paper_cash": 6305.488771382636,
   "notes": "Add your holdings in this format: {ticker, shares, buy_price, buy_date, exchange}"
 }
