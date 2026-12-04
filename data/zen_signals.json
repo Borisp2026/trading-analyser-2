@@ -1,44 +1,13 @@
 {
-  "generated_at": "2026-12-03T12:07:38",
+  "generated_at": "2026-12-04T18:30:22",
   "watchlist_count": 33,
   "candidates": [
     {
       "ticker": "QBE.AX",
       "name": "QBE Insurance Group Limited",
-      "price": 28.31,
+      "price": 28.9,
       "sector": "Financial Services",
-      "zen_score": 87,
-      "trend": {
-        "direction": "BULLISH",
-        "consecutive_bars": 5,
-        "last_bullish": true
-      },
-      "breakout": {
-        "bullish_breakout": true,
-        "bearish_breakout": false,
-        "resistance": 28.26,
-        "support": 25.51
-      },
-      "stop_price": 27.1886,
-      "target_price": 31.06,
-      "reward_risk": 2.45,
-      "position_size": 2000.0,
-      "already_held_real": false,
-      "cooldown_days_remaining": 0,
-      "reasons": [
-        "Heiken-Ashi trend BULLISH for 5 bars",
-        "Breakout above 20-bar high ($28.26)",
-        "Reward:risk 2.45:1 (meets 2.0:1 minimum)"
-      ],
-      "rank": 1,
-      "paper_trade_status": "OPENED_THIS_RUN"
-    },
-    {
-      "ticker": "NWH.AX",
-      "name": "NRW Holdings Limited",
-      "price": 7.02,
-      "sector": "Industrials",
-      "zen_score": 86,
+      "zen_score": 89,
       "trend": {
         "direction": "BULLISH",
         "consecutive_bars": 6,
@@ -47,56 +16,100 @@
       "breakout": {
         "bullish_breakout": true,
         "bearish_breakout": false,
-        "resistance": 6.95,
-        "support": 5.96
+        "resistance": 28.6,
+        "support": 25.51
       },
-      "stop_price": 6.5293,
-      "target_price": 8.01,
-      "reward_risk": 2.02,
-      "position_size": 1430.61,
+      "stop_price": 27.7186,
+      "target_price": 31.99,
+      "reward_risk": 2.62,
+      "position_size": 2000.0,
       "already_held_real": false,
       "cooldown_days_remaining": 0,
       "reasons": [
         "Heiken-Ashi trend BULLISH for 6 bars",
-        "Breakout above 20-bar high ($6.95)",
-        "Reward:risk 2.02:1 (meets 2.0:1 minimum)"
+        "Breakout above 20-bar high ($28.6)",
+        "Reward:risk 2.62:1 (meets 2.0:1 minimum)"
       ],
-      "rank": 2,
-      "paper_trade_status": "OPENED_THIS_RUN"
+      "rank": 1,
+      "paper_trade_status": "ALREADY_OPEN"
     },
     {
-      "ticker": "GWA.AX",
-      "name": "GWA Group Limited",
-      "price": 2.16,
+      "ticker": "NWH.AX",
+      "name": "NRW Holdings Limited",
+      "price": 7.16,
       "sector": "Industrials",
-      "zen_score": 85,
+      "zen_score": 88,
       "trend": {
         "direction": "BULLISH",
-        "consecutive_bars": 5,
+        "consecutive_bars": 7,
         "last_bullish": true
       },
       "breakout": {
         "bullish_breakout": true,
         "bearish_breakout": false,
-        "resistance": 2.15,
-        "support": 2.05
+        "resistance": 7.08,
+        "support": 5.96
       },
-      "stop_price": 2.0614,
-      "target_price": 2.3572,
+      "stop_price": 6.6779,
+      "target_price": 8.28,
+      "reward_risk": 2.32,
+      "position_size": 1485.17,
+      "already_held_real": false,
+      "cooldown_days_remaining": 0,
+      "reasons": [
+        "Heiken-Ashi trend BULLISH for 7 bars",
+        "Breakout above 20-bar high ($7.08)",
+        "Reward:risk 2.32:1 (meets 2.0:1 minimum)"
+      ],
+      "rank": 2,
+      "paper_trade_status": "ALREADY_OPEN"
+    },
+    {
+      "ticker": "APA.AX",
+      "name": "APA Group",
+      "price": 11.54,
+      "sector": "Utilities",
+      "zen_score": 84,
+      "trend": {
+        "direction": "BULLISH",
+        "consecutive_bars": 4,
+        "last_bullish": true
+      },
+      "breakout": {
+        "bullish_breakout": true,
+        "bearish_breakout": false,
+        "resistance": 11.49,
+        "support": 10.96
+      },
+      "stop_price": 11.1386,
+      "target_price": 12.3428,
       "reward_risk": 2.0,
       "position_size": 2000.0,
       "already_held_real": false,
       "cooldown_days_remaining": 0,
       "reasons": [
-        "Heiken-Ashi trend BULLISH for 5 bars",
-        "Breakout above 20-bar high ($2.15)",
+        "Heiken-Ashi trend BULLISH for 4 bars",
+        "Breakout above 20-bar high ($11.49)",
         "Reward:risk 2.0:1 (meets 2.0:1 minimum)"
       ],
       "rank": 3,
       "paper_trade_status": "OPENED_THIS_RUN"
     }
   ],
-  "avoid_alerts": [],
+  "avoid_alerts": [
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "price": 449.67,
+      "detail": "Heiken-Ashi trend BEARISH for 5 bars"
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "price": 346.51,
+      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
+    }
+  ],
   "open_trades": [
     {
       "ticker": "WDS.AX",
@@ -115,26 +128,7 @@
         "entered_score": 87,
         "entered_reward_risk": 2.33
       },
-      "_current_price": 33.9
-    },
-    {
-      "ticker": "STO.AX",
-      "shares": 170.7363,
-      "buy_price": 10.05,
-      "buy_date": "2026-12-02",
-      "signal": "ZEN_BUY",
-      "reason": "Heiken-Ashi trend BULLISH for 6 bars; Breakout above 20-bar high ($9.08)",
-      "status": "open",
-      "type": "paper",
-      "stop_price": 9.4643,
-      "target_price": 11.2214,
-      "meta": {
-        "strategy": "zen_trading",
-        "sector": "Energy",
-        "entered_score": 86,
-        "entered_reward_risk": 2.0
-      },
-      "_current_price": 9.62
+      "_current_price": 33.58
     },
     {
       "ticker": "QBE.AX",
@@ -153,7 +147,7 @@
         "entered_score": 87,
         "entered_reward_risk": 2.45
       },
-      "_current_price": 28.31
+      "_current_price": 28.9
     },
     {
       "ticker": "NWH.AX",
@@ -172,7 +166,7 @@
         "entered_score": 86,
         "entered_reward_risk": 2.02
       },
-      "_current_price": 7.02
+      "_current_price": 7.16
     },
     {
       "ticker": "GWA.AX",
@@ -191,33 +185,29 @@
         "entered_score": 85,
         "entered_reward_risk": 2.0
       },
-      "_current_price": 2.16
-    }
-  ],
-  "closed_trades": [
+      "_current_price": 2.15
+    },
     {
-      "ticker": "GWA.AX",
-      "shares": 975.6098,
-      "buy_price": 2.05,
-      "buy_date": "2026-10-09",
+      "ticker": "APA.AX",
+      "shares": 173.3102,
+      "buy_price": 11.54,
+      "buy_date": "2026-12-04",
       "signal": "ZEN_BUY",
-      "reason": "Heiken-Ashi trend BULLISH for 4 bars; Breakout above 20-bar high ($2.04)",
-      "status": "closed",
+      "reason": "Heiken-Ashi trend BULLISH for 4 bars; Breakout above 20-bar high ($11.49)",
+      "status": "open",
       "type": "paper",
-      "stop_price": 1.9739,
-      "target_price": 2.2022,
+      "stop_price": 11.1386,
+      "target_price": 12.3428,
       "meta": {
         "strategy": "zen_trading",
-        "sector": "Industrials",
+        "sector": "Utilities",
         "entered_score": 84,
         "entered_reward_risk": 2.0
       },
-      "sell_price": 2.01,
-      "sell_date": "2026-10-13",
-      "pnl": -39.02,
-      "pnl_pct": -1.95,
-      "close_reason": "TREND_REVERSAL"
-    },
+      "_current_price": 11.54
+    }
+  ],
+  "closed_trades": [
     {
       "ticker": "STO.AX",
       "shares": 224.4669,
@@ -424,13 +414,36 @@
       "pnl": -63.97,
       "pnl_pct": -4.62,
       "close_reason": "TREND_REVERSAL"
+    },
+    {
+      "ticker": "STO.AX",
+      "shares": 170.7363,
+      "buy_price": 10.05,
+      "buy_date": "2026-12-02",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 6 bars; Breakout above 20-bar high ($9.08)",
+      "status": "closed",
+      "type": "paper",
+      "stop_price": 9.4643,
+      "target_price": 11.2214,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Energy",
+        "entered_score": 86,
+        "entered_reward_risk": 2.0
+      },
+      "sell_price": 9.430000305175781,
+      "sell_date": "2026-12-04",
+      "pnl": -105.86,
+      "pnl_pct": -6.17,
+      "close_reason": "HARD_STOP_INTRADAY"
     }
   ],
   "drawdown": {
-    "realized_pnl": 16.37,
-    "unrealized_pnl": -59.16,
-    "total_pnl": -42.79,
-    "drawdown_pct": 0.43,
+    "realized_pnl": -89.49,
+    "unrealized_pnl": 56.2,
+    "total_pnl": -33.29,
+    "drawdown_pct": 0.33,
     "halted": false
   },
   "macro_zone": "SELECTIVE",
@@ -439,31 +452,13 @@
     "closed": [],
     "opened": [
       {
-        "ticker": "QBE.AX",
-        "entry_price": 28.31,
-        "shares": 70.6464,
+        "ticker": "APA.AX",
+        "entry_price": 11.54,
+        "shares": 173.3102,
         "position_cost": 2000.0,
-        "sector": "Financial Services",
-        "stop_price": 27.1886,
-        "target_price": 31.06
-      },
-      {
-        "ticker": "NWH.AX",
-        "entry_price": 7.02,
-        "shares": 203.7906,
-        "position_cost": 1430.61,
-        "sector": "Industrials",
-        "stop_price": 6.5293,
-        "target_price": 8.01
-      },
-      {
-        "ticker": "GWA.AX",
-        "entry_price": 2.16,
-        "shares": 925.9259,
-        "position_cost": 2000.0,
-        "sector": "Industrials",
-        "stop_price": 2.0614,
-        "target_price": 2.3572
+        "sector": "Utilities",
+        "stop_price": 11.1386,
+        "target_price": 12.3428
       }
     ]
   }

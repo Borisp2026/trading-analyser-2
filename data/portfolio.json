@@ -2515,7 +2515,7 @@
       "buy_date": "2026-12-02",
       "signal": "CYCLE_BUY",
       "reason": "90% confirmation: close above HCH resistance + 10D SMA, no trendline break; RIGHT-translated cycle (Daily Cycle #3 of IC)",
-      "status": "open",
+      "status": "closed",
       "type": "paper",
       "stop_price": 6.728,
       "target_price": 9.4313,
@@ -2525,7 +2525,12 @@
         "sector": "Energy",
         "entered_dc_num": 4,
         "entered_score": 72
-      }
+      },
+      "sell_price": 9.43,
+      "sell_date": "2026-12-04",
+      "pnl": -18.66,
+      "pnl_pct": -6.17,
+      "close_reason": "TRENDLINE_BREAK"
     },
     {
       "ticker": "WDS.AX",
@@ -2621,9 +2626,65 @@
         "entered_score": 85,
         "entered_reward_risk": 2.0
       }
+    },
+    {
+      "ticker": "MMI.AX",
+      "shares": 340.712,
+      "buy_price": 0.955,
+      "buy_date": "2026-12-04",
+      "signal": "CYCLE_BUY",
+      "reason": "90% confirmation: close above HCH resistance + 10D SMA, no trendline break; RIGHT-translated cycle (Daily Cycle #1 of IC)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 0.6615,
+      "target_price": 1.0943,
+      "meta": {
+        "strategy": "cycle_trading",
+        "entry_zone": "CONFIRMED_ABOVE_IC_RESISTANCE",
+        "sector": "Basic Materials",
+        "entered_dc_num": 2,
+        "entered_score": 80
+      }
+    },
+    {
+      "ticker": "NST.AX",
+      "shares": 20.5856,
+      "buy_price": 25.82,
+      "buy_date": "2026-12-04",
+      "signal": "CYCLE_BUY",
+      "reason": "90% confirmation: close above HCH resistance + 10D SMA, no trendline break; RIGHT-translated cycle (Daily Cycle #1 of IC)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 20.9622,
+      "target_price": 26.5301,
+      "meta": {
+        "strategy": "cycle_trading",
+        "entry_zone": "CONFIRMED_ABOVE_IC_RESISTANCE",
+        "sector": "Basic Materials",
+        "entered_dc_num": 2,
+        "entered_score": 60
+      }
+    },
+    {
+      "ticker": "APA.AX",
+      "shares": 173.3102,
+      "buy_price": 11.54,
+      "buy_date": "2026-12-04",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 4 bars; Breakout above 20-bar high ($11.49)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 11.1386,
+      "target_price": 12.3428,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Utilities",
+        "entered_score": 84,
+        "entered_reward_risk": 2.0
+      }
     }
   ],
   "cash_balance": 10000,
-  "paper_cash": 6305.488771382636,
+  "paper_cash": 3732.455486382635,
   "notes": "Add your holdings in this format: {ticker, shares, buy_price, buy_date, exchange}"
 }
