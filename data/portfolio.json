@@ -2616,7 +2616,7 @@
       "buy_date": "2026-12-03",
       "signal": "ZEN_BUY",
       "reason": "Heiken-Ashi trend BULLISH for 5 bars; Breakout above 20-bar high ($2.15)",
-      "status": "open",
+      "status": "closed",
       "type": "paper",
       "stop_price": 2.0614,
       "target_price": 2.3572,
@@ -2625,7 +2625,12 @@
         "sector": "Industrials",
         "entered_score": 85,
         "entered_reward_risk": 2.0
-      }
+      },
+      "sell_price": 2.11,
+      "sell_date": "2026-12-07",
+      "pnl": -46.3,
+      "pnl_pct": -2.31,
+      "close_reason": "TREND_REVERSAL"
     },
     {
       "ticker": "MMI.AX",
@@ -2653,7 +2658,7 @@
       "buy_date": "2026-12-04",
       "signal": "CYCLE_BUY",
       "reason": "90% confirmation: close above HCH resistance + 10D SMA, no trendline break; RIGHT-translated cycle (Daily Cycle #1 of IC)",
-      "status": "open",
+      "status": "closed",
       "type": "paper",
       "stop_price": 20.9622,
       "target_price": 26.5301,
@@ -2663,7 +2668,12 @@
         "sector": "Basic Materials",
         "entered_dc_num": 2,
         "entered_score": 60
-      }
+      },
+      "sell_price": 26.64,
+      "sell_date": "2026-12-07",
+      "pnl": 16.88,
+      "pnl_pct": 3.18,
+      "close_reason": "FAILED_CYCLE"
     },
     {
       "ticker": "APA.AX",
@@ -2682,9 +2692,28 @@
         "entered_score": 84,
         "entered_reward_risk": 2.0
       }
+    },
+    {
+      "ticker": "STO.AX",
+      "shares": 31.0362,
+      "buy_price": 9.95,
+      "buy_date": "2026-12-07",
+      "signal": "CYCLE_BUY",
+      "reason": "90% confirmation: close above HCH resistance + 10D SMA, no trendline break; RIGHT-translated cycle (Daily Cycle #3 of IC)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 6.728,
+      "target_price": 9.4313,
+      "meta": {
+        "strategy": "cycle_trading",
+        "entry_zone": "CONFIRMED_ABOVE_IC_RESISTANCE",
+        "sector": "Energy",
+        "entered_dc_num": 4,
+        "entered_score": 72
+      }
     }
   ],
   "cash_balance": 10000,
-  "paper_cash": 3732.455486382635,
+  "paper_cash": 5925.749329382635,
   "notes": "Add your holdings in this format: {ticker, shares, buy_price, buy_date, exchange}"
 }
