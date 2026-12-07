@@ -1,26 +1,5 @@
 [
   {
-    "ticker": "MMI.AX",
-    "signal_type": "RSI_OVERSOLD_REVERSAL",
-    "message": "RSI oversold reversal: RSI=31.0 turning up",
-    "date": "2026-10-14",
-    "time": "23:41:33"
-  },
-  {
-    "ticker": "NWH.AX",
-    "signal_type": "RSI_OVERSOLD_REVERSAL",
-    "message": "RSI oversold reversal: RSI=17.7 turning up",
-    "date": "2026-10-14",
-    "time": "23:41:34"
-  },
-  {
-    "ticker": "NWH.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -4.53% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-14",
-    "time": "23:41:34"
-  },
-  {
     "ticker": "AMP.AX",
     "signal_type": "GAP_DOWN",
     "message": "Gap down -5.42% \u2014 possible reversal opportunity OR continued sell",
@@ -3498,5 +3477,26 @@
     "message": "MACD bullish crossover on 5-min chart",
     "date": "2026-12-03",
     "time": "15:24:42"
+  },
+  {
+    "ticker": "NVDA",
+    "signal_type": "GAP_DOWN",
+    "message": "Gap down -5.9% \u2014 possible reversal opportunity OR continued sell",
+    "date": "2026-12-07",
+    "time": "17:22:29"
+  },
+  {
+    "ticker": "AMD",
+    "signal_type": "GAP_DOWN",
+    "message": "Gap down -5.35% \u2014 possible reversal opportunity OR continued sell",
+    "date": "2026-12-07",
+    "time": "17:22:29"
+  },
+  {
+    "ticker": "TSLA",
+    "signal_type": "GAP_DOWN",
+    "message": "Gap down -10.86% \u2014 possible reversal opportunity OR continued sell",
+    "date": "2026-12-07",
+    "time": "17:22:29"
   }
 ]
