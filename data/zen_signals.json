@@ -1,31 +1,51 @@
 {
-  "generated_at": "2026-12-07T23:26:27",
+  "generated_at": "2026-12-08T21:37:43",
   "watchlist_count": 33,
-  "candidates": [],
+  "candidates": [
+    {
+      "ticker": "GMD.AX",
+      "name": "Genesis Minerals Limited",
+      "price": 7.92,
+      "sector": "Basic Materials",
+      "zen_score": 91,
+      "trend": {
+        "direction": "BULLISH",
+        "consecutive_bars": 9,
+        "last_bullish": true
+      },
+      "breakout": {
+        "bullish_breakout": true,
+        "bearish_breakout": false,
+        "resistance": 7.85,
+        "support": 5.78
+      },
+      "stop_price": 7.0686,
+      "target_price": 9.99,
+      "reward_risk": 2.43,
+      "position_size": 930.23,
+      "already_held_real": true,
+      "cooldown_days_remaining": 0,
+      "reasons": [
+        "Heiken-Ashi trend BULLISH for 9 bars",
+        "Breakout above 20-bar high ($7.85)",
+        "Reward:risk 2.43:1 (meets 2.0:1 minimum)"
+      ],
+      "rank": 1,
+      "paper_trade_status": "SKIPPED_ALREADY_HELD_REAL"
+    }
+  ],
   "avoid_alerts": [
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "price": 130.87,
-      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
-    },
-    {
-      "ticker": "AFG.AX",
-      "name": "Australian Finance Group Limited",
-      "price": 1.472,
-      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
-    },
     {
       "ticker": "CU6.AX",
       "name": "Clarity Pharmaceuticals Ltd",
-      "price": 1.62,
+      "price": 1.7,
       "detail": "Heiken-Ashi trend BEARISH for 4 bars"
     },
     {
-      "ticker": "MSFT",
-      "name": "Microsoft Corporation",
-      "price": 458.57,
-      "detail": "Heiken-Ashi trend BEARISH for 6 bars"
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "price": 129.86,
+      "detail": "Heiken-Ashi trend BEARISH for 5 bars"
     }
   ],
   "open_trades": [
@@ -46,7 +66,7 @@
         "entered_score": 87,
         "entered_reward_risk": 2.33
       },
-      "_current_price": 33.72
+      "_current_price": 34.01
     },
     {
       "ticker": "QBE.AX",
@@ -65,7 +85,7 @@
         "entered_score": 87,
         "entered_reward_risk": 2.45
       },
-      "_current_price": 29.16
+      "_current_price": 29.02
     },
     {
       "ticker": "NWH.AX",
@@ -84,7 +104,7 @@
         "entered_score": 86,
         "entered_reward_risk": 2.02
       },
-      "_current_price": 7.29
+      "_current_price": 7.3
     },
     {
       "ticker": "APA.AX",
@@ -103,7 +123,7 @@
         "entered_score": 84,
         "entered_reward_risk": 2.0
       },
-      "_current_price": 11.55
+      "_current_price": 11.49
     }
   ],
   "closed_trades": [
@@ -340,21 +360,15 @@
   ],
   "drawdown": {
     "realized_pnl": -135.79,
-    "unrealized_pnl": 120.37,
-    "total_pnl": -15.42,
-    "drawdown_pct": 0.15,
+    "unrealized_pnl": 119.35,
+    "total_pnl": -16.44,
+    "drawdown_pct": 0.16,
     "halted": false
   },
-  "macro_zone": "SELECTIVE",
+  "macro_zone": "CAUTION",
   "macro_halted": false,
   "actions_this_run": {
-    "closed": [
-      {
-        "ticker": "GWA.AX",
-        "reason": "TREND_REVERSAL",
-        "exit_price": 2.11
-      }
-    ],
+    "closed": [],
     "opened": []
   }
 }

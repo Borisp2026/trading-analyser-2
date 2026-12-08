@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T23:26:25",
+  "generated_at": "2026-12-08T21:37:42",
   "watchlist_count": 33,
   "candidates": [
     {
       "ticker": "MMI.AX",
       "name": "Metro Mining Limited",
-      "price": 0.95,
+      "price": 0.965,
       "sector": "Basic Materials",
       "cycle_score": 80,
       "cycle_signal": "CYCLE_BUY",
@@ -20,7 +20,7 @@
         "est_date_dc3": "2026-12-28"
       },
       "stop_price": 0.6615,
-      "position_size": 329.29,
+      "position_size": 317.96,
       "already_held_real": false,
       "cooldown_days_remaining": 0,
       "reasons": [
@@ -86,7 +86,7 @@
             "price": 1.02
           }
         },
-        "entry_price": 0.95,
+        "entry_price": 0.965,
         "stop_price": 0.6615,
         "target_price": 1.0943
       },
@@ -96,7 +96,7 @@
     {
       "ticker": "QBE.AX",
       "name": "QBE Insurance Group Limited",
-      "price": 29.16,
+      "price": 29.02,
       "sector": "Financial Services",
       "cycle_score": 80,
       "cycle_signal": "CYCLE_BUY",
@@ -111,7 +111,7 @@
         "est_date_dc3": "2027-01-19"
       },
       "stop_price": 24.9998,
-      "position_size": 700.93,
+      "position_size": 721.85,
       "already_held_real": false,
       "cooldown_days_remaining": 0,
       "reasons": [
@@ -142,7 +142,7 @@
           },
           {
             "date": "2026-12-08",
-            "price": 29.31
+            "price": 29.38
           }
         ],
         "intermediate_support_line": [
@@ -154,7 +154,7 @@
         "intermediate_resistance_line": [
           {
             "date": "2026-12-08",
-            "price": 29.31
+            "price": 29.38
           }
         ],
         "daily_markers": {
@@ -172,7 +172,7 @@
           },
           "dch": {
             "date": "2026-12-08",
-            "price": 29.31
+            "price": 29.38
           }
         },
         "intermediate_markers": {
@@ -182,10 +182,10 @@
           },
           "dch": {
             "date": "2026-12-08",
-            "price": 29.31
+            "price": 29.38
           }
         },
-        "entry_price": 29.16,
+        "entry_price": 29.02,
         "stop_price": 24.9998,
         "target_price": 31.4383
       },
@@ -195,7 +195,7 @@
     {
       "ticker": "STO.AX",
       "name": "Santos Limited",
-      "price": 9.95,
+      "price": 9.78,
       "sector": "Energy",
       "cycle_score": 72,
       "cycle_signal": "CYCLE_BUY",
@@ -210,7 +210,7 @@
         "est_date_dc3": "2026-12-08"
       },
       "stop_price": 6.728,
-      "position_size": 308.81,
+      "position_size": 320.45,
       "already_held_real": false,
       "cooldown_days_remaining": 0,
       "reasons": [
@@ -265,17 +265,17 @@
             "price": 10.45
           }
         },
-        "entry_price": 9.95,
+        "entry_price": 9.78,
         "stop_price": 6.728,
         "target_price": 9.4313
       },
       "rank": 3,
-      "paper_trade_status": "OPENED_THIS_RUN"
+      "paper_trade_status": "ALREADY_OPEN"
     },
     {
       "ticker": "CAR.AX",
       "name": "CAR Group Limited",
-      "price": 25.83,
+      "price": 25.93,
       "sector": "Communication Services",
       "cycle_score": 70,
       "cycle_signal": "CYCLE_BUY",
@@ -290,7 +290,7 @@
         "est_date_dc3": "2026-12-21"
       },
       "stop_price": 24.206,
-      "position_size": 1590.52,
+      "position_size": 1504.06,
       "already_held_real": false,
       "cooldown_days_remaining": 0,
       "reasons": [
@@ -373,7 +373,7 @@
             "price": 27.13
           }
         },
-        "entry_price": 25.83,
+        "entry_price": 25.93,
         "stop_price": 24.206,
         "target_price": 28.4967
       },
@@ -383,7 +383,7 @@
     {
       "ticker": "NST.AX",
       "name": "Northern Star Resources Limited",
-      "price": 26.64,
+      "price": 26.2,
       "sector": "Basic Materials",
       "cycle_score": 60,
       "cycle_signal": "CYCLE_HOLD",
@@ -398,9 +398,9 @@
         "est_date_dc3": "2027-01-13"
       },
       "stop_price": 20.9622,
-      "position_size": 469.2,
+      "position_size": 500.21,
       "already_held_real": false,
-      "cooldown_days_remaining": 3,
+      "cooldown_days_remaining": 2,
       "reasons": [
         "90% confirmation: close above HCH resistance + 10D SMA, no trendline break",
         "RIGHT-translated cycle (Daily Cycle #1 of IC)",
@@ -453,7 +453,7 @@
             "price": 26.985
           }
         },
-        "entry_price": 26.64,
+        "entry_price": 26.2,
         "stop_price": 20.9622,
         "target_price": 26.5301
       },
@@ -461,9 +461,89 @@
       "paper_trade_status": "SKIPPED_COOLDOWN"
     },
     {
+      "ticker": "CMM.AX",
+      "name": "Capricorn Metals Ltd",
+      "price": 15.79,
+      "sector": "Basic Materials",
+      "cycle_score": 60,
+      "cycle_signal": "CYCLE_HOLD",
+      "entry_zone": "CONFIRMED_ABOVE_IC_RESISTANCE",
+      "risk": "LOW",
+      "dc_num_in_ic": 2,
+      "predicted_move": {
+        "target_price": 13.7307,
+        "target_basis": "Prior Daily Cycle amplitude 21.3% projected from new DCL0",
+        "prior_cycle_amplitude_pct": 21.3,
+        "bars_to_dc3_estimate": 30,
+        "est_date_dc3": "2027-01-19"
+      },
+      "stop_price": 13.9062,
+      "position_size": 838.2,
+      "already_held_real": false,
+      "cooldown_days_remaining": 0,
+      "reasons": [
+        "90% confirmation: close above HCH resistance + 10D SMA, no trendline break",
+        "RIGHT-translated cycle (Daily Cycle #1 of IC)",
+        "\u26a0\ufe0f FAILED CYCLE \u2014 lower low than start, bearish",
+        "\u2705 90% confirmation signal \u2014 above HCH resistance and 10D SMA",
+        "90% confirmation: close above HCH resistance + 10D SMA, no trendline break"
+      ],
+      "chart_overlay": {
+        "daily_support_line": [
+          {
+            "date": "2026-11-23",
+            "price": 11.32
+          }
+        ],
+        "daily_resistance_line": [
+          {
+            "date": "2026-12-07",
+            "price": 15.86
+          }
+        ],
+        "intermediate_support_line": [
+          {
+            "date": "2026-09-16",
+            "price": 14.19
+          }
+        ],
+        "intermediate_resistance_line": [
+          {
+            "date": "2026-09-23",
+            "price": 16.23
+          }
+        ],
+        "daily_markers": {
+          "dcl0": {
+            "date": "2026-11-23",
+            "price": 11.32
+          },
+          "dch": {
+            "date": "2026-12-07",
+            "price": 15.86
+          }
+        },
+        "intermediate_markers": {
+          "dcl0": {
+            "date": "2026-09-16",
+            "price": 14.19
+          },
+          "dch": {
+            "date": "2026-09-23",
+            "price": 16.23
+          }
+        },
+        "entry_price": 15.79,
+        "stop_price": 13.9062,
+        "target_price": 13.7307
+      },
+      "rank": 6,
+      "paper_trade_status": "NOT_OPENED"
+    },
+    {
       "ticker": "IOZ.AX",
       "name": "iShares Core S&P/ASX 200 ETF",
-      "price": 36.77,
+      "price": 36.69,
       "sector": "Unknown",
       "cycle_score": 52,
       "cycle_signal": "CYCLE_HOLD",
@@ -478,7 +558,7 @@
         "est_date_dc3": "2026-12-08"
       },
       "stop_price": 32.83,
-      "position_size": 933.25,
+      "position_size": 950.52,
       "already_held_real": false,
       "cooldown_days_remaining": 0,
       "reasons": [
@@ -557,147 +637,163 @@
             "price": 36.95
           }
         },
-        "entry_price": 36.77,
+        "entry_price": 36.69,
         "stop_price": 32.83,
         "target_price": 36.5339
       },
-      "rank": 6,
+      "rank": 7,
       "paper_trade_status": "NOT_OPENED"
     }
   ],
   "failed_cycle_alerts": [
     {
-      "ticker": "IOZ.AX",
-      "name": "iShares Core S&P/ASX 200 ETF",
-      "price": 36.77,
-      "type": "completed_cycle_failed",
-      "dcl0_price": 34.24,
-      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
-    },
-    {
-      "ticker": "NST.AX",
-      "name": "Northern Star Resources Limited",
-      "price": 26.64,
-      "type": "completed_cycle_failed",
-      "dcl0_price": 21.23,
-      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "price": 130.87,
-      "type": "completed_cycle_failed",
-      "dcl0_price": 124.3013,
-      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
-    },
-    {
-      "ticker": "AFG.AX",
-      "name": "Australian Finance Group Limited",
-      "price": 1.472,
-      "type": "live_cycle_failing",
-      "dcl0_price": 1.45,
-      "detail": "Live cycle printed a lower low than its own DCL0 (-0.34% below)"
-    },
-    {
-      "ticker": "TOR.AX",
-      "name": "Torque Metals Limited",
-      "price": 0.145,
-      "type": "completed_cycle_failed",
-      "dcl0_price": 0.1125,
-      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
-    },
-    {
-      "ticker": "CU6.AX",
-      "name": "Clarity Pharmaceuticals Ltd",
-      "price": 1.62,
-      "type": "completed_cycle_failed",
-      "dcl0_price": 1.34,
-      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
-    },
-    {
-      "ticker": "AMP.AX",
-      "name": "AMP Limited",
-      "price": 2.08,
-      "type": "completed_cycle_failed",
-      "dcl0_price": 1.9725,
-      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
-    },
-    {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices, Inc.",
-      "price": 428.69,
-      "type": "completed_cycle_failed",
-      "dcl0_price": 370.4,
-      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
-    },
-    {
-      "ticker": "TEA.AX",
-      "name": "Tasmea Limited",
-      "price": 9.07,
-      "type": "completed_cycle_failed",
-      "dcl0_price": 7.61,
-      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
-    },
-    {
-      "ticker": "IPX.AX",
-      "name": "IperionX Limited",
-      "price": 1.795,
-      "type": "completed_cycle_failed",
-      "dcl0_price": 1.5,
-      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft Corporation",
-      "price": 458.57,
-      "type": "live_cycle_failing",
-      "dcl0_price": 503.9864,
-      "detail": "Live cycle printed a lower low than its own DCL0 (-11.48% below)"
-    },
-    {
-      "ticker": "MSB.AX",
-      "name": "Mesoblast Limited",
-      "price": 1.76,
-      "type": "completed_cycle_failed",
-      "dcl0_price": 1.655,
-      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple Inc.",
-      "price": 349.46,
-      "type": "completed_cycle_failed",
-      "dcl0_price": 325.083,
-      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
-    },
-    {
       "ticker": "GWA.AX",
       "name": "GWA Group Limited",
-      "price": 2.11,
+      "price": 2.13,
       "type": "live_cycle_failing",
       "dcl0_price": 2.05,
       "detail": "Live cycle printed a lower low than its own DCL0 (-0.0% below)"
     },
     {
+      "ticker": "NST.AX",
+      "name": "Northern Star Resources Limited",
+      "price": 26.2,
+      "type": "completed_cycle_failed",
+      "dcl0_price": 21.23,
+      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
+    },
+    {
+      "ticker": "CMM.AX",
+      "name": "Capricorn Metals Ltd",
+      "price": 15.79,
+      "type": "completed_cycle_failed",
+      "dcl0_price": 11.32,
+      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
+    },
+    {
+      "ticker": "IOZ.AX",
+      "name": "iShares Core S&P/ASX 200 ETF",
+      "price": 36.69,
+      "type": "completed_cycle_failed",
+      "dcl0_price": 34.24,
+      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
+    },
+    {
+      "ticker": "AMP.AX",
+      "name": "AMP Limited",
+      "price": 2.11,
+      "type": "completed_cycle_failed",
+      "dcl0_price": 1.9725,
+      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
+    },
+    {
       "ticker": "GMD.AX",
       "name": "Genesis Minerals Limited",
-      "price": 7.83,
+      "price": 7.92,
       "type": "completed_cycle_failed",
       "dcl0_price": 5.78,
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
     },
     {
+      "ticker": "TEA.AX",
+      "name": "Tasmea Limited",
+      "price": 8.84,
+      "type": "completed_cycle_failed",
+      "dcl0_price": 7.61,
+      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
+    },
+    {
+      "ticker": "AFG.AX",
+      "name": "Australian Finance Group Limited",
+      "price": 1.515,
+      "type": "live_cycle_failing",
+      "dcl0_price": 1.45,
+      "detail": "Live cycle printed a lower low than its own DCL0 (-0.34% below)"
+    },
+    {
+      "ticker": "MSB.AX",
+      "name": "Mesoblast Limited",
+      "price": 1.815,
+      "type": "completed_cycle_failed",
+      "dcl0_price": 1.655,
+      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
+    },
+    {
+      "ticker": "IPX.AX",
+      "name": "IperionX Limited",
+      "price": 1.82,
+      "type": "completed_cycle_failed",
+      "dcl0_price": 1.5,
+      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
+    },
+    {
+      "ticker": "PLS.AX",
+      "name": "PLS Group Limited",
+      "price": 2.51,
+      "type": "live_cycle_failing",
+      "dcl0_price": 2.52,
+      "detail": "Live cycle printed a lower low than its own DCL0 (-1.19% below)"
+    },
+    {
+      "ticker": "TOR.AX",
+      "name": "Torque Metals Limited",
+      "price": 0.14,
+      "type": "completed_cycle_failed",
+      "dcl0_price": 0.1125,
+      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "price": 354.05,
+      "type": "completed_cycle_failed",
+      "dcl0_price": 325.083,
+      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
+    },
+    {
+      "ticker": "CU6.AX",
+      "name": "Clarity Pharmaceuticals Ltd",
+      "price": 1.7,
+      "type": "completed_cycle_failed",
+      "dcl0_price": 1.34,
+      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
+    },
+    {
       "ticker": "EOS.AX",
       "name": "Electro Optic Systems Holdings Limited",
-      "price": 7.13,
+      "price": 6.93,
       "type": "completed_cycle_failed",
       "dcl0_price": 6.32,
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
     },
     {
+      "ticker": "PNV.AX",
+      "name": "PolyNovo Limited",
+      "price": 0.87,
+      "type": "completed_cycle_failed",
+      "dcl0_price": 0.76,
+      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
+    },
+    {
+      "ticker": "SS1.AX",
+      "name": "Sun Silver Limited",
+      "price": 0.785,
+      "type": "live_cycle_failing",
+      "dcl0_price": 0.65,
+      "detail": "Live cycle printed a lower low than its own DCL0 (-0.0% below)"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "price": 129.86,
+      "type": "completed_cycle_failed",
+      "dcl0_price": 124.3013,
+      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
+    },
+    {
       "ticker": "NWH.AX",
       "name": "NRW Holdings Limited",
-      "price": 7.29,
+      "price": 7.3,
       "type": "completed_cycle_failed",
       "dcl0_price": 5.9,
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
@@ -705,15 +801,31 @@
     {
       "ticker": "WDS.AX",
       "name": "Woodside Energy Group Ltd",
-      "price": 33.72,
+      "price": 34.01,
       "type": "completed_cycle_failed",
       "dcl0_price": 29.3,
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
     },
     {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "price": 418.96,
+      "type": "completed_cycle_failed",
+      "dcl0_price": 370.4,
+      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "price": 476.88,
+      "type": "live_cycle_failing",
+      "dcl0_price": 503.9864,
+      "detail": "Live cycle printed a lower low than its own DCL0 (-11.48% below)"
+    },
+    {
       "ticker": "MIN.AX",
       "name": "Mineral Resources Limited",
-      "price": 41.235,
+      "price": 41.4,
       "type": "completed_cycle_failed",
       "dcl0_price": 37.29,
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
@@ -733,93 +845,55 @@
       "type": "live_cycle_failing",
       "dcl0_price": 12.61,
       "detail": "Live cycle printed a lower low than its own DCL0 (-0.32% below)"
-    },
-    {
-      "ticker": "PNV.AX",
-      "name": "PolyNovo Limited",
-      "price": 0.86,
-      "type": "completed_cycle_failed",
-      "dcl0_price": 0.76,
-      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
-    },
-    {
-      "ticker": "SS1.AX",
-      "name": "Sun Silver Limited",
-      "price": 0.78,
-      "type": "live_cycle_failing",
-      "dcl0_price": 0.65,
-      "detail": "Live cycle printed a lower low than its own DCL0 (-0.0% below)"
-    },
-    {
-      "ticker": "CMM.AX",
-      "name": "Capricorn Metals Ltd",
-      "price": 15.54,
-      "type": "completed_cycle_failed",
-      "dcl0_price": 11.32,
-      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
     }
   ],
   "high_risk_alerts": [
     {
       "ticker": "APA.AX",
       "name": "APA Group",
-      "price": 11.55,
-      "dc_num_in_ic": 3,
-      "detail": "Daily Cycle 3 of Intermediate Cycle \u2014 high-risk zone, no new longs"
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "price": 130.87,
+      "price": 11.49,
       "dc_num_in_ic": 3,
       "detail": "Daily Cycle 3 of Intermediate Cycle \u2014 high-risk zone, no new longs"
     },
     {
       "ticker": "TEA.AX",
       "name": "Tasmea Limited",
-      "price": 9.07,
+      "price": 8.84,
       "dc_num_in_ic": 5,
       "detail": "Daily Cycle 5 of Intermediate Cycle \u2014 high-risk zone, no new longs"
     },
     {
       "ticker": "AAPL",
       "name": "Apple Inc.",
-      "price": 349.46,
-      "dc_num_in_ic": 4,
-      "detail": "Daily Cycle 4 of Intermediate Cycle \u2014 high-risk zone, no new longs"
-    },
-    {
-      "ticker": "GMD.AX",
-      "name": "Genesis Minerals Limited",
-      "price": 7.83,
+      "price": 354.05,
       "dc_num_in_ic": 4,
       "detail": "Daily Cycle 4 of Intermediate Cycle \u2014 high-risk zone, no new longs"
     },
     {
       "ticker": "EOS.AX",
       "name": "Electro Optic Systems Holdings Limited",
-      "price": 7.13,
+      "price": 6.93,
+      "dc_num_in_ic": 3,
+      "detail": "Daily Cycle 3 of Intermediate Cycle \u2014 high-risk zone, no new longs"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "price": 129.86,
       "dc_num_in_ic": 3,
       "detail": "Daily Cycle 3 of Intermediate Cycle \u2014 high-risk zone, no new longs"
     },
     {
       "ticker": "WDS.AX",
       "name": "Woodside Energy Group Ltd",
-      "price": 33.72,
+      "price": 34.01,
       "dc_num_in_ic": 4,
       "detail": "Daily Cycle 4 of Intermediate Cycle \u2014 high-risk zone, no new longs"
     },
     {
       "ticker": "MIN.AX",
       "name": "Mineral Resources Limited",
-      "price": 41.235,
-      "dc_num_in_ic": 4,
-      "detail": "Daily Cycle 4 of Intermediate Cycle \u2014 high-risk zone, no new longs"
-    },
-    {
-      "ticker": "CMM.AX",
-      "name": "Capricorn Metals Ltd",
-      "price": 15.54,
+      "price": 41.4,
       "dc_num_in_ic": 4,
       "detail": "Daily Cycle 4 of Intermediate Cycle \u2014 high-risk zone, no new longs"
     }
@@ -843,7 +917,7 @@
         "entered_dc_num": 2,
         "entered_score": 80
       },
-      "_current_price": 29.16,
+      "_current_price": 29.02,
       "chart_overlay": {
         "daily_support_line": [
           {
@@ -866,7 +940,7 @@
           },
           {
             "date": "2026-12-08",
-            "price": 29.31
+            "price": 29.38
           }
         ],
         "intermediate_support_line": [
@@ -878,7 +952,7 @@
         "intermediate_resistance_line": [
           {
             "date": "2026-12-08",
-            "price": 29.31
+            "price": 29.38
           }
         ],
         "daily_markers": {
@@ -896,7 +970,7 @@
           },
           "dch": {
             "date": "2026-12-08",
-            "price": 29.31
+            "price": 29.38
           }
         },
         "intermediate_markers": {
@@ -906,7 +980,7 @@
           },
           "dch": {
             "date": "2026-12-08",
-            "price": 29.31
+            "price": 29.38
           }
         },
         "entry_price": 26.75,
@@ -932,7 +1006,7 @@
         "entered_dc_num": 2,
         "entered_score": 80
       },
-      "_current_price": 368.12,
+      "_current_price": 364.7,
       "chart_overlay": {
         "daily_support_line": [
           {
@@ -941,6 +1015,10 @@
           }
         ],
         "daily_resistance_line": [
+          {
+            "date": "2026-12-03",
+            "price": 430.5
+          },
           {
             "date": "2026-12-03",
             "price": 430.5
@@ -962,6 +1040,10 @@
           "dcl0": {
             "date": "2026-11-20",
             "price": 344.33
+          },
+          "hch": {
+            "date": "2026-12-03",
+            "price": 430.5
           },
           "dch": {
             "date": "2026-12-03",
@@ -1001,7 +1083,7 @@
         "entered_dc_num": 2,
         "entered_score": 80
       },
-      "_current_price": 25.83,
+      "_current_price": 25.93,
       "chart_overlay": {
         "daily_support_line": [
           {
@@ -1098,7 +1180,7 @@
         "entered_dc_num": 2,
         "entered_score": 80
       },
-      "_current_price": 0.95,
+      "_current_price": 0.965,
       "chart_overlay": {
         "daily_support_line": [
           {
@@ -1179,7 +1261,7 @@
         "entered_dc_num": 4,
         "entered_score": 72
       },
-      "_current_price": 9.95,
+      "_current_price": 9.78,
       "chart_overlay": {
         "daily_support_line": [
           {
@@ -1727,8 +1809,8 @@
             "price": 340.56
           },
           {
-            "date": "2026-12-07",
-            "price": 352.4654
+            "date": "2026-12-08",
+            "price": 353.6559
           }
         ],
         "daily_resistance_line": [
@@ -1751,8 +1833,8 @@
             "price": 325.083
           },
           {
-            "date": "2026-12-07",
-            "price": 338.1694
+            "date": "2026-12-08",
+            "price": 338.7384
           }
         ],
         "intermediate_resistance_line": [
@@ -1765,8 +1847,8 @@
             "price": 360.83
           },
           {
-            "date": "2026-12-07",
-            "price": 364.1494
+            "date": "2026-12-08",
+            "price": 364.3707
           }
         ],
         "daily_markers": {
@@ -2157,31 +2239,15 @@
   ],
   "drawdown": {
     "realized_pnl": 18.58,
-    "unrealized_pnl": -18.08,
-    "total_pnl": 0.5,
+    "unrealized_pnl": -18.73,
+    "total_pnl": -0.15,
     "drawdown_pct": 0.0,
     "halted": false
   },
-  "macro_zone": "SELECTIVE",
+  "macro_zone": "CAUTION",
   "macro_halted": false,
   "actions_this_run": {
-    "closed": [
-      {
-        "ticker": "NST.AX",
-        "reason": "FAILED_CYCLE",
-        "exit_price": 26.64
-      }
-    ],
-    "opened": [
-      {
-        "ticker": "STO.AX",
-        "entry_price": 9.95,
-        "shares": 31.0362,
-        "position_cost": 308.81,
-        "sector": "Energy",
-        "stop_price": 6.728,
-        "target_price": 9.4313
-      }
-    ]
+    "closed": [],
+    "opened": []
   }
 }
