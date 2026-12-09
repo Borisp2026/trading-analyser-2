@@ -1,19 +1,5 @@
 [
   {
-    "ticker": "VGS.AX",
-    "signal_type": "RSI_OVERSOLD_REVERSAL",
-    "message": "RSI oversold reversal: RSI=7.1 turning up",
-    "date": "2026-10-14",
-    "time": "23:41:40"
-  },
-  {
-    "ticker": "EOS.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -7.86% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-15",
-    "time": "01:50:47"
-  },
-  {
     "ticker": "MIN.AX",
     "signal_type": "GAP_DOWN",
     "message": "Gap down -4.2% \u2014 possible reversal opportunity OR continued sell",
@@ -3498,5 +3484,19 @@
     "message": "Gap up +3.66% from previous close",
     "date": "2026-12-09",
     "time": "02:37:11"
+  },
+  {
+    "ticker": "MSFT",
+    "signal_type": "GAP_DOWN",
+    "message": "Gap down -3.41% \u2014 possible reversal opportunity OR continued sell",
+    "date": "2026-12-09",
+    "time": "15:29:19"
+  },
+  {
+    "ticker": "AMD",
+    "signal_type": "GAP_UP",
+    "message": "Gap up +3.12% from previous close",
+    "date": "2026-12-09",
+    "time": "15:29:19"
   }
 ]
