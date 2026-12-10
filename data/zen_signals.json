@@ -1,51 +1,118 @@
 {
-  "generated_at": "2026-12-08T21:37:43",
+  "generated_at": "2026-12-10T00:25:11",
   "watchlist_count": 33,
   "candidates": [
     {
-      "ticker": "GMD.AX",
-      "name": "Genesis Minerals Limited",
-      "price": 7.92,
+      "ticker": "CMM.AX",
+      "name": "Capricorn Metals Ltd",
+      "price": 15.99,
       "sector": "Basic Materials",
-      "zen_score": 91,
+      "zen_score": 96,
       "trend": {
         "direction": "BULLISH",
-        "consecutive_bars": 9,
+        "consecutive_bars": 11,
         "last_bullish": true
       },
       "breakout": {
         "bullish_breakout": true,
         "bearish_breakout": false,
-        "resistance": 7.85,
+        "resistance": 15.86,
+        "support": 11.32
+      },
+      "stop_price": 14.6371,
+      "target_price": 20.53,
+      "reward_risk": 3.36,
+      "position_size": 1181.91,
+      "already_held_real": false,
+      "cooldown_days_remaining": 0,
+      "reasons": [
+        "Heiken-Ashi trend BULLISH for 11 bars",
+        "Breakout above 20-bar high ($15.86)",
+        "Reward:risk 3.36:1 (meets 2.0:1 minimum)"
+      ],
+      "rank": 1,
+      "paper_trade_status": "OPENED_THIS_RUN"
+    },
+    {
+      "ticker": "GMD.AX",
+      "name": "Genesis Minerals Limited",
+      "price": 8.33,
+      "sector": "Basic Materials",
+      "zen_score": 93,
+      "trend": {
+        "direction": "BULLISH",
+        "consecutive_bars": 11,
+        "last_bullish": true
+      },
+      "breakout": {
+        "bullish_breakout": true,
+        "bearish_breakout": false,
+        "resistance": 8.025,
         "support": 5.78
       },
-      "stop_price": 7.0686,
-      "target_price": 9.99,
-      "reward_risk": 2.43,
-      "position_size": 930.23,
+      "stop_price": 7.4857,
+      "target_price": 10.575,
+      "reward_risk": 2.66,
+      "position_size": 986.62,
       "already_held_real": true,
       "cooldown_days_remaining": 0,
       "reasons": [
-        "Heiken-Ashi trend BULLISH for 9 bars",
-        "Breakout above 20-bar high ($7.85)",
-        "Reward:risk 2.43:1 (meets 2.0:1 minimum)"
+        "Heiken-Ashi trend BULLISH for 11 bars",
+        "Breakout above 20-bar high ($8.025)",
+        "Reward:risk 2.66:1 (meets 2.0:1 minimum)"
       ],
-      "rank": 1,
+      "rank": 2,
       "paper_trade_status": "SKIPPED_ALREADY_HELD_REAL"
     }
   ],
   "avoid_alerts": [
     {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "price": 349.02,
+      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "price": 437.85,
+      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
+    },
+    {
+      "ticker": "GLN.AX",
+      "name": "Galan Lithium Limited",
+      "price": 0.182,
+      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
+    },
+    {
       "ticker": "CU6.AX",
       "name": "Clarity Pharmaceuticals Ltd",
-      "price": 1.7,
+      "price": 1.71,
+      "detail": "Heiken-Ashi trend BEARISH for 6 bars"
+    },
+    {
+      "ticker": "PLS.AX",
+      "name": "PLS Group Limited",
+      "price": 2.57,
       "detail": "Heiken-Ashi trend BEARISH for 4 bars"
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 129.86,
-      "detail": "Heiken-Ashi trend BEARISH for 5 bars"
+      "price": 132.82,
+      "detail": "Heiken-Ashi trend BEARISH for 6 bars"
+    },
+    {
+      "ticker": "TLX.AX",
+      "name": "Telix Pharmaceuticals Limited",
+      "price": 13.26,
+      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
+    },
+    {
+      "ticker": "PNV.AX",
+      "name": "PolyNovo Limited",
+      "price": 0.845,
+      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
     }
   ],
   "open_trades": [
@@ -66,26 +133,7 @@
         "entered_score": 87,
         "entered_reward_risk": 2.33
       },
-      "_current_price": 34.01
-    },
-    {
-      "ticker": "QBE.AX",
-      "shares": 70.6464,
-      "buy_price": 28.31,
-      "buy_date": "2026-12-03",
-      "signal": "ZEN_BUY",
-      "reason": "Heiken-Ashi trend BULLISH for 5 bars; Breakout above 20-bar high ($28.26)",
-      "status": "open",
-      "type": "paper",
-      "stop_price": 27.1886,
-      "target_price": 31.06,
-      "meta": {
-        "strategy": "zen_trading",
-        "sector": "Financial Services",
-        "entered_score": 87,
-        "entered_reward_risk": 2.45
-      },
-      "_current_price": 29.02
+      "_current_price": 34.05
     },
     {
       "ticker": "NWH.AX",
@@ -104,75 +152,29 @@
         "entered_score": 86,
         "entered_reward_risk": 2.02
       },
-      "_current_price": 7.3
+      "_current_price": 7.38
     },
     {
-      "ticker": "APA.AX",
-      "shares": 173.3102,
-      "buy_price": 11.54,
-      "buy_date": "2026-12-04",
+      "ticker": "CMM.AX",
+      "shares": 73.9156,
+      "buy_price": 15.99,
+      "buy_date": "2026-12-10",
       "signal": "ZEN_BUY",
-      "reason": "Heiken-Ashi trend BULLISH for 4 bars; Breakout above 20-bar high ($11.49)",
+      "reason": "Heiken-Ashi trend BULLISH for 11 bars; Breakout above 20-bar high ($15.86)",
       "status": "open",
       "type": "paper",
-      "stop_price": 11.1386,
-      "target_price": 12.3428,
+      "stop_price": 14.6371,
+      "target_price": 20.53,
       "meta": {
         "strategy": "zen_trading",
-        "sector": "Utilities",
-        "entered_score": 84,
-        "entered_reward_risk": 2.0
+        "sector": "Basic Materials",
+        "entered_score": 96,
+        "entered_reward_risk": 3.36
       },
-      "_current_price": 11.49
+      "_current_price": 15.99
     }
   ],
   "closed_trades": [
-    {
-      "ticker": "APA.AX",
-      "shares": 178.731,
-      "buy_price": 11.19,
-      "buy_date": "2026-10-15",
-      "signal": "ZEN_BUY",
-      "reason": "Heiken-Ashi trend BULLISH for 5 bars; Breakout above 20-bar high ($11.1)",
-      "status": "closed",
-      "type": "paper",
-      "stop_price": 10.8536,
-      "target_price": 11.8628,
-      "meta": {
-        "strategy": "zen_trading",
-        "sector": "Utilities",
-        "entered_score": 85,
-        "entered_reward_risk": 2.0
-      },
-      "sell_price": 11.48,
-      "sell_date": "2026-10-26",
-      "pnl": 51.83,
-      "pnl_pct": 2.59,
-      "close_reason": "TREND_REVERSAL"
-    },
-    {
-      "ticker": "CAR.AX",
-      "shares": 83.2293,
-      "buy_price": 24.03,
-      "buy_date": "2026-10-19",
-      "signal": "ZEN_BUY",
-      "reason": "Heiken-Ashi trend BULLISH for 14 bars; Breakout above 20-bar high ($23.99)",
-      "status": "closed",
-      "type": "paper",
-      "stop_price": 22.9064,
-      "target_price": 26.82,
-      "meta": {
-        "strategy": "zen_trading",
-        "sector": "Communication Services",
-        "entered_score": 92,
-        "entered_reward_risk": 2.48
-      },
-      "sell_price": 24.65,
-      "sell_date": "2026-10-26",
-      "pnl": 51.6,
-      "pnl_pct": 2.58,
-      "close_reason": "TREND_REVERSAL"
-    },
     {
       "ticker": "WDS.AX",
       "shares": 58.7717,
@@ -335,6 +337,29 @@
       "close_reason": "HARD_STOP_INTRADAY"
     },
     {
+      "ticker": "QBE.AX",
+      "shares": 70.6464,
+      "buy_price": 28.31,
+      "buy_date": "2026-12-03",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 5 bars; Breakout above 20-bar high ($28.26)",
+      "status": "closed",
+      "type": "paper",
+      "stop_price": 27.1886,
+      "target_price": 31.06,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Financial Services",
+        "entered_score": 87,
+        "entered_reward_risk": 2.45
+      },
+      "sell_price": 28.4,
+      "sell_date": "2026-12-10",
+      "pnl": 6.36,
+      "pnl_pct": 0.32,
+      "close_reason": "TREND_REVERSAL"
+    },
+    {
       "ticker": "GWA.AX",
       "shares": 925.9259,
       "buy_price": 2.16,
@@ -356,19 +381,63 @@
       "pnl": -46.3,
       "pnl_pct": -2.31,
       "close_reason": "TREND_REVERSAL"
+    },
+    {
+      "ticker": "APA.AX",
+      "shares": 173.3102,
+      "buy_price": 11.54,
+      "buy_date": "2026-12-04",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 4 bars; Breakout above 20-bar high ($11.49)",
+      "status": "closed",
+      "type": "paper",
+      "stop_price": 11.1386,
+      "target_price": 12.3428,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Utilities",
+        "entered_score": 84,
+        "entered_reward_risk": 2.0
+      },
+      "sell_price": 11.42,
+      "sell_date": "2026-12-10",
+      "pnl": -20.8,
+      "pnl_pct": -1.04,
+      "close_reason": "TREND_REVERSAL"
     }
   ],
   "drawdown": {
-    "realized_pnl": -135.79,
-    "unrealized_pnl": 119.35,
-    "total_pnl": -16.44,
-    "drawdown_pct": 0.16,
+    "realized_pnl": -150.23,
+    "unrealized_pnl": 96.54,
+    "total_pnl": -53.69,
+    "drawdown_pct": 0.54,
     "halted": false
   },
   "macro_zone": "CAUTION",
   "macro_halted": false,
   "actions_this_run": {
-    "closed": [],
-    "opened": []
+    "closed": [
+      {
+        "ticker": "QBE.AX",
+        "reason": "TREND_REVERSAL",
+        "exit_price": 28.4
+      },
+      {
+        "ticker": "APA.AX",
+        "reason": "TREND_REVERSAL",
+        "exit_price": 11.42
+      }
+    ],
+    "opened": [
+      {
+        "ticker": "CMM.AX",
+        "entry_price": 15.99,
+        "shares": 73.9156,
+        "position_cost": 1181.91,
+        "sector": "Basic Materials",
+        "stop_price": 14.6371,
+        "target_price": 20.53
+      }
+    ]
   }
 }
