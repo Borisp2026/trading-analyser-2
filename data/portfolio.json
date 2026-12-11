@@ -2496,7 +2496,7 @@
       "buy_date": "2026-12-02",
       "signal": "CYCLE_BUY",
       "reason": "90% confirmation: close above HCH resistance + 10D SMA, no trendline break; RIGHT-translated cycle (Daily Cycle #1 of IC)",
-      "status": "open",
+      "status": "closed",
       "type": "paper",
       "stop_price": 24.206,
       "target_price": 28.4967,
@@ -2506,7 +2506,12 @@
         "sector": "Communication Services",
         "entered_dc_num": 2,
         "entered_score": 80
-      }
+      },
+      "sell_price": 26.6,
+      "sell_date": "2026-12-11",
+      "pnl": 44.74,
+      "pnl_pct": 2.86,
+      "close_reason": "HIGH_RISK_ZONE_DC3_4"
     },
     {
       "ticker": "STO.AX",
@@ -2539,7 +2544,7 @@
       "buy_date": "2026-12-02",
       "signal": "ZEN_BUY",
       "reason": "Heiken-Ashi trend BULLISH for 6 bars; Breakout above 20-bar high ($32.91)",
-      "status": "open",
+      "status": "closed",
       "type": "paper",
       "stop_price": 32.1079,
       "target_price": 37.27,
@@ -2548,7 +2553,12 @@
         "sector": "Energy",
         "entered_score": 87,
         "entered_reward_risk": 2.33
-      }
+      },
+      "sell_price": 33.2,
+      "sell_date": "2026-12-11",
+      "pnl": -27.33,
+      "pnl_pct": -1.37,
+      "close_reason": "TREND_REVERSAL"
     },
     {
       "ticker": "STO.AX",
@@ -2603,7 +2613,7 @@
       "buy_date": "2026-12-03",
       "signal": "ZEN_BUY",
       "reason": "Heiken-Ashi trend BULLISH for 6 bars; Breakout above 20-bar high ($6.95)",
-      "status": "open",
+      "status": "closed",
       "type": "paper",
       "stop_price": 6.5293,
       "target_price": 8.01,
@@ -2612,7 +2622,12 @@
         "sector": "Industrials",
         "entered_score": 86,
         "entered_reward_risk": 2.02
-      }
+      },
+      "sell_price": 7.09,
+      "sell_date": "2026-12-11",
+      "pnl": 14.27,
+      "pnl_pct": 1.0,
+      "close_reason": "TREND_REVERSAL"
     },
     {
       "ticker": "GWA.AX",
@@ -2734,7 +2749,7 @@
       "buy_date": "2026-12-10",
       "signal": "CYCLE_BUY",
       "reason": "90% confirmation: close above HCH resistance + 10D SMA, no trendline break; RIGHT-translated cycle (Daily Cycle #1 of IC)",
-      "status": "open",
+      "status": "closed",
       "type": "paper",
       "stop_price": 13.9062,
       "target_price": 13.7307,
@@ -2744,7 +2759,12 @@
         "sector": "Basic Materials",
         "entered_dc_num": 2,
         "entered_score": 60
-      }
+      },
+      "sell_price": 15.07,
+      "sell_date": "2026-12-11",
+      "pnl": -44.15,
+      "pnl_pct": -5.75,
+      "close_reason": "FAILED_CYCLE"
     },
     {
       "ticker": "CMM.AX",
@@ -2753,7 +2773,7 @@
       "buy_date": "2026-12-10",
       "signal": "ZEN_BUY",
       "reason": "Heiken-Ashi trend BULLISH for 11 bars; Breakout above 20-bar high ($15.86)",
-      "status": "open",
+      "status": "closed",
       "type": "paper",
       "stop_price": 14.6371,
       "target_price": 20.53,
@@ -2762,10 +2782,15 @@
         "sector": "Basic Materials",
         "entered_score": 96,
         "entered_reward_risk": 3.36
-      }
+      },
+      "sell_price": 15.07,
+      "sell_date": "2026-12-11",
+      "pnl": -68.0,
+      "pnl_pct": -5.75,
+      "close_reason": "TREND_REVERSAL"
     }
   ],
   "cash_balance": 10000,
-  "paper_cash": 8260.306505382636,
+  "paper_cash": 15123.177889382636,
   "notes": "Add your holdings in this format: {ticker, shares, buy_price, buy_date, exchange}"
 }

@@ -2,134 +2,134 @@
   "signals": [
     {
       "name": "VIX Level",
-      "value": 20.73,
-      "value_label": "VIX 20.7",
-      "score": 19.6,
-      "detail": "VIX 20.7 \u2014 lower than 20% of the past year",
+      "value": 26.23,
+      "value_label": "VIX 26.2",
+      "score": 5.9,
+      "detail": "VIX 26.2 \u2014 lower than 6% of the past year",
       "interpretation": "ELEVATED"
     },
     {
       "name": "VIX Term Structure",
-      "value": 0.939,
-      "value_label": "Ratio 0.939",
-      "score": 70.4,
-      "detail": "VIX/VIX3M = 0.939 (CONTANGO) \u2014 below 1.0 = calm",
-      "interpretation": "CALM"
+      "value": 1.015,
+      "value_label": "Ratio 1.015",
+      "score": 44.8,
+      "detail": "VIX/VIX3M = 1.015 (BACKWARDATION) \u2014 below 1.0 = calm",
+      "interpretation": "NEUTRAL"
     },
     {
       "name": "Market Breadth",
-      "value": 72.7,
-      "value_label": "8/11 sectors above 200MA",
-      "score": 85.5,
-      "detail": "8 of 11 SPDR sector ETFs above their 200-day SMA (73%)",
-      "interpretation": "BROAD"
+      "value": 45.5,
+      "value_label": "5/11 sectors above 200MA",
+      "score": 30.9,
+      "detail": "5 of 11 SPDR sector ETFs above their 200-day SMA (45%)",
+      "interpretation": "NARROW"
     },
     {
       "name": "Credit Spreads",
-      "value": 0.27,
-      "value_label": "Z-score +0.27",
-      "score": 43.3,
-      "detail": "HYG/TLT ratio z-score +0.27 vs 1-year avg (negative = tight = bullish)",
+      "value": -0.09,
+      "value_label": "Z-score -0.09",
+      "score": 52.3,
+      "detail": "HYG/TLT ratio z-score -0.09 vs 1-year avg (negative = tight = bullish)",
       "interpretation": "NORMAL"
     },
     {
       "name": "Put/Call Sentiment",
-      "value": 18.52,
-      "value_label": "VIX ROC +18.5%",
-      "score": 39.3,
-      "detail": "VIX 20-day rate of change +18.5% (rapidly rising = fear = low score)",
+      "value": 40.27,
+      "value_label": "VIX ROC +40.3%",
+      "score": 12.2,
+      "detail": "VIX 20-day rate of change +40.3% (rapidly rising = fear = low score)",
       "interpretation": "FEARFUL"
     },
     {
       "name": "SPX Trend",
-      "value": -1.56,
-      "value_label": "SPX -1.6% vs 200MA",
+      "value": -4.43,
+      "value_label": "SPX -4.4% vs 200MA",
       "score": 20,
-      "detail": "S&P 500 $7,258 \u2014 MA50 above MA200 (Golden cross)",
+      "detail": "S&P 500 $7,047 \u2014 MA50 above MA200 (Golden cross)",
       "interpretation": "MIXED"
     }
   ],
-  "composite": 46.4,
+  "composite": 27.7,
   "us_signals": [
     {
       "name": "VIX Level",
-      "value": 20.73,
-      "value_label": "VIX 20.7",
-      "score": 19.6,
-      "detail": "VIX 20.7 \u2014 lower than 20% of the past year",
+      "value": 26.23,
+      "value_label": "VIX 26.2",
+      "score": 5.9,
+      "detail": "VIX 26.2 \u2014 lower than 6% of the past year",
       "interpretation": "ELEVATED"
     },
     {
       "name": "VIX Term Structure",
-      "value": 0.939,
-      "value_label": "Ratio 0.939",
-      "score": 70.4,
-      "detail": "VIX/VIX3M = 0.939 (CONTANGO) \u2014 below 1.0 = calm",
-      "interpretation": "CALM"
+      "value": 1.015,
+      "value_label": "Ratio 1.015",
+      "score": 44.8,
+      "detail": "VIX/VIX3M = 1.015 (BACKWARDATION) \u2014 below 1.0 = calm",
+      "interpretation": "NEUTRAL"
     },
     {
       "name": "Market Breadth",
-      "value": 72.7,
-      "value_label": "8/11 sectors above 200MA",
-      "score": 85.5,
-      "detail": "8 of 11 SPDR sector ETFs above their 200-day SMA (73%)",
-      "interpretation": "BROAD"
+      "value": 45.5,
+      "value_label": "5/11 sectors above 200MA",
+      "score": 30.9,
+      "detail": "5 of 11 SPDR sector ETFs above their 200-day SMA (45%)",
+      "interpretation": "NARROW"
     },
     {
       "name": "Credit Spreads",
-      "value": 0.27,
-      "value_label": "Z-score +0.27",
-      "score": 43.3,
-      "detail": "HYG/TLT ratio z-score +0.27 vs 1-year avg (negative = tight = bullish)",
+      "value": -0.09,
+      "value_label": "Z-score -0.09",
+      "score": 52.3,
+      "detail": "HYG/TLT ratio z-score -0.09 vs 1-year avg (negative = tight = bullish)",
       "interpretation": "NORMAL"
     },
     {
       "name": "Put/Call Sentiment",
-      "value": 18.52,
-      "value_label": "VIX ROC +18.5%",
-      "score": 39.3,
-      "detail": "VIX 20-day rate of change +18.5% (rapidly rising = fear = low score)",
+      "value": 40.27,
+      "value_label": "VIX ROC +40.3%",
+      "score": 12.2,
+      "detail": "VIX 20-day rate of change +40.3% (rapidly rising = fear = low score)",
       "interpretation": "FEARFUL"
     },
     {
       "name": "SPX Trend",
-      "value": -1.56,
-      "value_label": "SPX -1.6% vs 200MA",
+      "value": -4.43,
+      "value_label": "SPX -4.4% vs 200MA",
       "score": 20,
-      "detail": "S&P 500 $7,258 \u2014 MA50 above MA200 (Golden cross)",
+      "detail": "S&P 500 $7,047 \u2014 MA50 above MA200 (Golden cross)",
       "interpretation": "MIXED"
     }
   ],
-  "us_composite": 46.4,
+  "us_composite": 27.7,
   "asx_signals": [
     {
       "name": "ASX Trend",
       "score": 100,
-      "value": 9128.0,
-      "value_label": "XJO 9,128",
+      "value": 8903.0,
+      "value_label": "XJO 8,903",
       "detail": "XJO vs MA50(\u2713) MA200(\u2713)",
       "interpretation": "UPTREND"
     },
     {
       "name": "ASX Breadth",
-      "score": 100,
-      "value": 89.0,
-      "value_label": "89% above 50MA",
-      "detail": "8/9 ASX sectors above 50-day MA",
-      "interpretation": "BROAD"
+      "score": 73.3,
+      "value": 67.0,
+      "value_label": "67% above 50MA",
+      "detail": "6/9 ASX sectors above 50-day MA",
+      "interpretation": "MIXED"
     },
     {
       "name": "ASX Volatility",
-      "score": 19.6,
-      "value": 20.7,
-      "value_label": "XVI 20.7",
-      "detail": "Lower than 20% of past year",
+      "score": 5.9,
+      "value": 26.2,
+      "value_label": "XVI 26.2",
+      "detail": "Lower than 6% of past year",
       "interpretation": "FEARFUL"
     }
   ],
-  "asx_composite": 73.2,
-  "zone": "CAUTION",
-  "zone_desc": "Elevated risk \u2014 minimal deployment, hold cash",
-  "zone_color": "#ff6600",
-  "scanned_at": "2026-12-10T00:25:17.346322"
+  "asx_composite": 59.7,
+  "zone": "RISK OFF",
+  "zone_desc": "Defensive \u2014 avoid new longs, preserve capital",
+  "zone_color": "#cc0000",
+  "scanned_at": "2026-12-11T02:57:02.148704"
 }
