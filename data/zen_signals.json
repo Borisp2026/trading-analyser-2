@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T02:56:55",
+  "generated_at": "2026-12-12T02:56:38",
   "watchlist_count": 33,
   "candidates": [],
   "avoid_alerts": [
     {
       "ticker": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 347.87,
-      "detail": "Heiken-Ashi trend BEARISH for 5 bars"
+      "price": 349.17,
+      "detail": "Heiken-Ashi trend BEARISH for 6 bars"
     },
     {
       "ticker": "GLN.AX",
@@ -18,37 +18,37 @@
     {
       "ticker": "CU6.AX",
       "name": "Clarity Pharmaceuticals Ltd",
-      "price": 1.607,
+      "price": 1.605,
       "detail": "Heiken-Ashi trend BEARISH for 7 bars"
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA Corporation",
-      "price": 125.57,
-      "detail": "Heiken-Ashi trend BEARISH for 7 bars"
-    },
-    {
-      "ticker": "PLS.AX",
-      "name": "PLS Group Limited",
-      "price": 2.39,
-      "detail": "Heiken-Ashi trend BEARISH for 5 bars"
-    },
-    {
-      "ticker": "TLX.AX",
-      "name": "Telix Pharmaceuticals Limited",
-      "price": 12.7,
-      "detail": "Heiken-Ashi trend BEARISH for 5 bars"
     },
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices, Inc.",
-      "price": 407.45,
-      "detail": "Heiken-Ashi trend BEARISH for 5 bars"
+      "price": 420.28,
+      "detail": "Heiken-Ashi trend BEARISH for 6 bars"
     },
     {
       "ticker": "PNV.AX",
       "name": "PolyNovo Limited",
-      "price": 0.815,
+      "price": 0.805,
+      "detail": "Heiken-Ashi trend BEARISH for 5 bars"
+    },
+    {
+      "ticker": "PLS.AX",
+      "name": "PLS Group Limited",
+      "price": 2.4,
+      "detail": "Heiken-Ashi trend BEARISH for 5 bars"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corporation",
+      "price": 127.53,
+      "detail": "Heiken-Ashi trend BEARISH for 8 bars"
+    },
+    {
+      "ticker": "TLX.AX",
+      "name": "Telix Pharmaceuticals Limited",
+      "price": 12.71,
       "detail": "Heiken-Ashi trend BEARISH for 5 bars"
     }
   ],
@@ -292,26 +292,10 @@
     "drawdown_pct": 2.31,
     "halted": false
   },
-  "macro_zone": "CAUTION",
-  "macro_halted": false,
+  "macro_zone": "RISK OFF",
+  "macro_halted": true,
   "actions_this_run": {
-    "closed": [
-      {
-        "ticker": "WDS.AX",
-        "reason": "TREND_REVERSAL",
-        "exit_price": 33.2
-      },
-      {
-        "ticker": "NWH.AX",
-        "reason": "TREND_REVERSAL",
-        "exit_price": 7.09
-      },
-      {
-        "ticker": "CMM.AX",
-        "reason": "TREND_REVERSAL",
-        "exit_price": 15.07
-      }
-    ],
+    "closed": [],
     "opened": []
   }
 }

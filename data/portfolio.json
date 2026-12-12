@@ -2453,7 +2453,7 @@
       "buy_date": "2026-11-30",
       "signal": "CYCLE_BUY",
       "reason": "90% confirmation: close above HCH resistance + 10D SMA, no trendline break; RIGHT-translated cycle (Daily Cycle #1 of IC)",
-      "status": "open",
+      "status": "closed",
       "type": "paper",
       "stop_price": 331.387,
       "target_price": 411.7908,
@@ -2463,7 +2463,12 @@
         "sector": "Consumer Cyclical",
         "entered_dc_num": 2,
         "entered_score": 80
-      }
+      },
+      "sell_price": 349.17,
+      "sell_date": "2026-12-12",
+      "pnl": -78.4,
+      "pnl_pct": -15.6,
+      "close_reason": "FAILED_CYCLE"
     },
     {
       "ticker": "IOZ.AX",
@@ -2791,6 +2796,6 @@
     }
   ],
   "cash_balance": 10000,
-  "paper_cash": 15123.177889382636,
+  "paper_cash": 15547.209937382635,
   "notes": "Add your holdings in this format: {ticker, shares, buy_price, buy_date, exchange}"
 }
