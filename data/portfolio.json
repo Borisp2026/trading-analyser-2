@@ -2793,9 +2793,46 @@
       "pnl": -68.0,
       "pnl_pct": -5.75,
       "close_reason": "TREND_REVERSAL"
+    },
+    {
+      "ticker": "CAR.AX",
+      "shares": 14.806,
+      "buy_price": 27.53,
+      "buy_date": "2026-12-15",
+      "signal": "CYCLE_BUY",
+      "reason": "90% confirmation: close above HCH resistance + 10D SMA, no trendline break; LEFT-translated cycle (Daily Cycle #2 of IC)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 20.776,
+      "target_price": 28.9951,
+      "meta": {
+        "strategy": "cycle_trading",
+        "entry_zone": "CONFIRMED_ABOVE_IC_RESISTANCE",
+        "sector": "Communication Services",
+        "entered_dc_num": 3,
+        "entered_score": 55
+      }
+    },
+    {
+      "ticker": "CAR.AX",
+      "shares": 72.648,
+      "buy_price": 27.53,
+      "buy_date": "2026-12-15",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 6 bars; Breakout above 20-bar high ($27.38)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 26.1836,
+      "target_price": 30.2228,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Communication Services",
+        "entered_score": 86,
+        "entered_reward_risk": 2.0
+      }
     }
   ],
   "cash_balance": 10000,
-  "paper_cash": 15547.209937382635,
+  "paper_cash": 13139.601317382636,
   "notes": "Add your holdings in this format: {ticker, shares, buy_price, buy_date, exchange}"
 }
