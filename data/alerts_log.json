@@ -1,96 +1,5 @@
 [
   {
-    "ticker": "IPX.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -6.94% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-15",
-    "time": "01:50:48"
-  },
-  {
-    "ticker": "GLN.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -6.38% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-15",
-    "time": "01:50:48"
-  },
-  {
-    "ticker": "CU6.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -4.27% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-15",
-    "time": "01:50:49"
-  },
-  {
-    "ticker": "MSB.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -3.77% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-15",
-    "time": "01:50:49"
-  },
-  {
-    "ticker": "TLX.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -3.06% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-15",
-    "time": "01:50:50"
-  },
-  {
-    "ticker": "NXT.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -7.31% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-15",
-    "time": "01:50:50"
-  },
-  {
-    "ticker": "NWH.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -5.69% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-15",
-    "time": "01:50:51"
-  },
-  {
-    "ticker": "PNV.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -3.06% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-15",
-    "time": "01:50:51"
-  },
-  {
-    "ticker": "ILU.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -4.75% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-15",
-    "time": "01:50:52"
-  },
-  {
-    "ticker": "TEA.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -8.55% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-15",
-    "time": "01:50:52"
-  },
-  {
-    "ticker": "PLS.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -4.73% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-15",
-    "time": "01:50:53"
-  },
-  {
-    "ticker": "SS1.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -4.02% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-15",
-    "time": "01:50:53"
-  },
-  {
-    "ticker": "VTEK.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -3.08% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-15",
-    "time": "01:50:55"
-  },
-  {
     "ticker": "AMD",
     "signal_type": "GAP_DOWN",
     "message": "Gap down -3.75% \u2014 possible reversal opportunity OR continued sell",
@@ -3498,5 +3407,96 @@
     "message": "Gap up +5.29% from previous close",
     "date": "2026-12-16",
     "time": "17:12:44"
+  },
+  {
+    "ticker": "TOR.AX",
+    "signal_type": "GAP_DOWN",
+    "message": "Gap down -4.0% \u2014 possible reversal opportunity OR continued sell",
+    "date": "2026-12-16",
+    "time": "23:26:17"
+  },
+  {
+    "ticker": "IPX.AX",
+    "signal_type": "GAP_DOWN",
+    "message": "Gap down -3.4% \u2014 possible reversal opportunity OR continued sell",
+    "date": "2026-12-16",
+    "time": "23:26:18"
+  },
+  {
+    "ticker": "GLN.AX",
+    "signal_type": "VOLUME_BREAKOUT_UP",
+    "message": "Volume spike 2.52x avg + price +5.88%",
+    "date": "2026-12-16",
+    "time": "23:26:18"
+  },
+  {
+    "ticker": "GLN.AX",
+    "signal_type": "GAP_UP",
+    "message": "Gap up +5.88% from previous close",
+    "date": "2026-12-16",
+    "time": "23:26:18"
+  },
+  {
+    "ticker": "CU6.AX",
+    "signal_type": "RSI_OVERBOUGHT",
+    "message": "RSI overbought: RSI=78.6 \u2014 consider taking profit",
+    "date": "2026-12-16",
+    "time": "23:26:19"
+  },
+  {
+    "ticker": "CU6.AX",
+    "signal_type": "GAP_UP",
+    "message": "Gap up +3.76% from previous close",
+    "date": "2026-12-16",
+    "time": "23:26:19"
+  },
+  {
+    "ticker": "TLX.AX",
+    "signal_type": "RSI_OVERSOLD_REVERSAL",
+    "message": "RSI oversold reversal: RSI=31.1 turning up",
+    "date": "2026-12-16",
+    "time": "23:26:19"
+  },
+  {
+    "ticker": "APA.AX",
+    "signal_type": "MACD_BULLISH_CROSS",
+    "message": "MACD bullish crossover on 5-min chart",
+    "date": "2026-12-16",
+    "time": "23:26:20"
+  },
+  {
+    "ticker": "MMI.AX",
+    "signal_type": "MACD_BULLISH_CROSS",
+    "message": "MACD bullish crossover on 5-min chart",
+    "date": "2026-12-16",
+    "time": "23:26:20"
+  },
+  {
+    "ticker": "MMI.AX",
+    "signal_type": "INTRADAY_BREAKOUT",
+    "message": "Breaking above 20-bar intraday high ($0.950)",
+    "date": "2026-12-16",
+    "time": "23:26:20"
+  },
+  {
+    "ticker": "TEA.AX",
+    "signal_type": "RSI_OVERBOUGHT",
+    "message": "RSI overbought: RSI=69.0 \u2014 consider taking profit",
+    "date": "2026-12-16",
+    "time": "23:26:22"
+  },
+  {
+    "ticker": "IOZ.AX",
+    "signal_type": "RSI_OVERBOUGHT",
+    "message": "RSI overbought: RSI=73.3 \u2014 consider taking profit",
+    "date": "2026-12-16",
+    "time": "23:26:25"
+  },
+  {
+    "ticker": "VGS.AX",
+    "signal_type": "RSI_OVERBOUGHT",
+    "message": "RSI overbought: RSI=89.1 \u2014 consider taking profit",
+    "date": "2026-12-16",
+    "time": "23:26:26"
   }
 ]
