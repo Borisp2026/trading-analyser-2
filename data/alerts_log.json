@@ -1,40 +1,5 @@
 [
   {
-    "ticker": "AMD",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -3.75% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-15",
-    "time": "17:30:31"
-  },
-  {
-    "ticker": "EOS.AX",
-    "signal_type": "VOLUME_SELLOFF",
-    "message": "Volume spike 5.75x avg + price -8.07% \u2014 selling pressure",
-    "date": "2026-10-15",
-    "time": "23:11:40"
-  },
-  {
-    "ticker": "TOR.AX",
-    "signal_type": "MACD_DEATH_CROSS",
-    "message": "MACD death cross on 5-min chart",
-    "date": "2026-10-15",
-    "time": "23:11:41"
-  },
-  {
-    "ticker": "TOR.AX",
-    "signal_type": "VOLUME_SELLOFF",
-    "message": "Volume spike 4.88x avg + price -5.41% \u2014 selling pressure",
-    "date": "2026-10-15",
-    "time": "23:11:41"
-  },
-  {
-    "ticker": "TOR.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -5.41% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-15",
-    "time": "23:11:41"
-  },
-  {
     "ticker": "MIN.AX",
     "signal_type": "VOLUME_SELLOFF",
     "message": "Volume spike 11.42x avg + price -4.85% \u2014 selling pressure",
@@ -3498,5 +3463,40 @@
     "message": "RSI overbought: RSI=89.1 \u2014 consider taking profit",
     "date": "2026-12-16",
     "time": "23:26:26"
+  },
+  {
+    "ticker": "EOS.AX",
+    "signal_type": "GAP_DOWN",
+    "message": "Gap down -3.54% \u2014 possible reversal opportunity OR continued sell",
+    "date": "2026-12-17",
+    "time": "03:23:30"
+  },
+  {
+    "ticker": "TOR.AX",
+    "signal_type": "GAP_DOWN",
+    "message": "Gap down -4.0% \u2014 possible reversal opportunity OR continued sell",
+    "date": "2026-12-17",
+    "time": "03:23:30"
+  },
+  {
+    "ticker": "CU6.AX",
+    "signal_type": "GAP_UP",
+    "message": "Gap up +8.5% from previous close",
+    "date": "2026-12-17",
+    "time": "03:23:32"
+  },
+  {
+    "ticker": "TEA.AX",
+    "signal_type": "GAP_UP",
+    "message": "Gap up +5.51% from previous close",
+    "date": "2026-12-17",
+    "time": "03:23:34"
+  },
+  {
+    "ticker": "NST.AX",
+    "signal_type": "MACD_BULLISH_CROSS",
+    "message": "MACD bullish crossover on 5-min chart",
+    "date": "2026-12-17",
+    "time": "03:23:35"
   }
 ]
