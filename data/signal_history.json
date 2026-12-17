@@ -1,20 +1,6 @@
 {
   "IPX.AX": [
     {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 32.0,
-      "price": 2.13,
-      "entry_price": null,
-      "stop_loss": 1.8588,
-      "take_profit": 2.6724,
-      "confidence": "MEDIUM",
-      "actual_next_day_pct": 0.0,
-      "actual_direction": "DOWN",
-      "signal_correct": true,
-      "outcome": "CORRECT"
-    },
-    {
       "date": "2026-11-04",
       "recommendation": "WEAK / REDUCE",
       "blended_score": 32.0,
@@ -415,6 +401,20 @@
       "stop_loss": 1.538,
       "take_profit": 2.2189,
       "confidence": "MEDIUM",
+      "actual_next_day_pct": -0.57,
+      "actual_direction": "DOWN",
+      "signal_correct": true,
+      "outcome": "CORRECT"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "WEAK / REDUCE",
+      "blended_score": 30.0,
+      "price": 1.755,
+      "entry_price": null,
+      "stop_loss": 1.5352,
+      "take_profit": 2.1945,
+      "confidence": "HIGH",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -422,20 +422,6 @@
     }
   ],
   "NXT.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 33.6,
-      "price": 6.27,
-      "entry_price": null,
-      "stop_loss": 5.4408,
-      "take_profit": 7.9284,
-      "confidence": "MEDIUM",
-      "actual_next_day_pct": 4.15,
-      "actual_direction": "UP",
-      "signal_correct": false,
-      "outcome": "WRONG"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "WEAK / REDUCE",
@@ -837,6 +823,20 @@
       "stop_loss": 11.5758,
       "take_profit": 14.2285,
       "confidence": "LOW",
+      "actual_next_day_pct": 1.12,
+      "actual_direction": "UP",
+      "signal_correct": null,
+      "outcome": "NEUTRAL"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "HOLD / WATCH",
+      "blended_score": 51.8,
+      "price": 12.6,
+      "entry_price": 12.222,
+      "stop_loss": 11.7351,
+      "take_profit": 14.3298,
+      "confidence": "LOW",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -844,20 +844,6 @@
     }
   ],
   "TOR.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 30.0,
-      "price": 0.17,
-      "entry_price": null,
-      "stop_loss": 0.1526,
-      "take_profit": 0.2048,
-      "confidence": "HIGH",
-      "actual_next_day_pct": -5.88,
-      "actual_direction": "DOWN",
-      "signal_correct": true,
-      "outcome": "CORRECT"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "WEAK / REDUCE",
@@ -1259,6 +1245,20 @@
       "stop_loss": 0.106,
       "take_profit": 0.1631,
       "confidence": "LOW",
+      "actual_next_day_pct": 0.0,
+      "actual_direction": "DOWN",
+      "signal_correct": true,
+      "outcome": "CORRECT"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "WEAK / REDUCE",
+      "blended_score": 36.8,
+      "price": 0.125,
+      "entry_price": null,
+      "stop_loss": 0.1067,
+      "take_profit": 0.1616,
+      "confidence": "MEDIUM",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -1266,20 +1266,6 @@
     }
   ],
   "GLN.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 36.0,
-      "price": 0.205,
-      "entry_price": null,
-      "stop_loss": 0.1801,
-      "take_profit": 0.2548,
-      "confidence": "MEDIUM",
-      "actual_next_day_pct": 0.0,
-      "actual_direction": "DOWN",
-      "signal_correct": true,
-      "outcome": "CORRECT"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "WEAK / REDUCE",
@@ -1681,6 +1667,20 @@
       "stop_loss": 0.1609,
       "take_profit": 0.2181,
       "confidence": "LOW",
+      "actual_next_day_pct": 0.0,
+      "actual_direction": "DOWN",
+      "signal_correct": true,
+      "outcome": "CORRECT"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "WEAK / REDUCE",
+      "blended_score": 31.2,
+      "price": 0.18,
+      "entry_price": null,
+      "stop_loss": 0.1606,
+      "take_profit": 0.2187,
+      "confidence": "MEDIUM",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -1688,20 +1688,6 @@
     }
   ],
   "MSB.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "HOLD / WATCH",
-      "blended_score": 48.2,
-      "price": 2.16,
-      "entry_price": 2.0952,
-      "stop_loss": 1.9662,
-      "take_profit": 2.5476,
-      "confidence": "LOW",
-      "actual_next_day_pct": -2.78,
-      "actual_direction": "DOWN",
-      "signal_correct": null,
-      "outcome": "NEUTRAL"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "HOLD / WATCH",
@@ -2103,6 +2089,20 @@
       "stop_loss": 1.5944,
       "take_profit": 1.9711,
       "confidence": "MEDIUM",
+      "actual_next_day_pct": -2.62,
+      "actual_direction": "DOWN",
+      "signal_correct": true,
+      "outcome": "CORRECT"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "WEAK / REDUCE",
+      "blended_score": 31.2,
+      "price": 1.675,
+      "entry_price": null,
+      "stop_loss": 1.5499,
+      "take_profit": 1.9252,
+      "confidence": "MEDIUM",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -2110,20 +2110,6 @@
     }
   ],
   "AFG.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "AVOID / SELL",
-      "blended_score": 19.8,
-      "price": 1.535,
-      "entry_price": null,
-      "stop_loss": 1.4398,
-      "take_profit": 1.6685,
-      "confidence": "HIGH",
-      "actual_next_day_pct": 0.98,
-      "actual_direction": "UP",
-      "signal_correct": false,
-      "outcome": "WRONG"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "AVOID / SELL",
@@ -2525,6 +2511,20 @@
       "stop_loss": 1.4112,
       "take_profit": 1.5876,
       "confidence": "LOW",
+      "actual_next_day_pct": -1.02,
+      "actual_direction": "DOWN",
+      "signal_correct": true,
+      "outcome": "CORRECT"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "WEAK / REDUCE",
+      "blended_score": 40.2,
+      "price": 1.455,
+      "entry_price": null,
+      "stop_loss": 1.3971,
+      "take_profit": 1.5708,
+      "confidence": "LOW",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -2532,20 +2532,6 @@
     }
   ],
   "CU6.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 33.0,
-      "price": 1.47,
-      "entry_price": null,
-      "stop_loss": 1.2999,
-      "take_profit": 1.8102,
-      "confidence": "MEDIUM",
-      "actual_next_day_pct": -6.12,
-      "actual_direction": "DOWN",
-      "signal_correct": true,
-      "outcome": "CORRECT"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "WEAK / REDUCE",
@@ -2947,6 +2933,20 @@
       "stop_loss": 1.5203,
       "take_profit": 2.1494,
       "confidence": "MEDIUM",
+      "actual_next_day_pct": 9.25,
+      "actual_direction": "UP",
+      "signal_correct": false,
+      "outcome": "WRONG"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "WEAK / REDUCE",
+      "blended_score": 44.0,
+      "price": 1.89,
+      "entry_price": null,
+      "stop_loss": 1.677,
+      "take_profit": 2.316,
+      "confidence": "LOW",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -2954,20 +2954,6 @@
     }
   ],
   "TLX.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 42.0,
-      "price": 13.0,
-      "entry_price": null,
-      "stop_loss": 11.941,
-      "take_profit": 15.118,
-      "confidence": "LOW",
-      "actual_next_day_pct": 2.46,
-      "actual_direction": "UP",
-      "signal_correct": false,
-      "outcome": "WRONG"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "HOLD / WATCH",
@@ -3369,6 +3355,20 @@
       "stop_loss": 12.556,
       "take_profit": 14.8181,
       "confidence": "HIGH",
+      "actual_next_day_pct": -0.3,
+      "actual_direction": "DOWN",
+      "signal_correct": true,
+      "outcome": "CORRECT"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "WEAK / REDUCE",
+      "blended_score": 35.4,
+      "price": 13.27,
+      "entry_price": null,
+      "stop_loss": 12.529,
+      "take_profit": 14.752,
+      "confidence": "MEDIUM",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -3376,20 +3376,6 @@
     }
   ],
   "EOS.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "HOLD / WATCH",
-      "blended_score": 48.0,
-      "price": 7.85,
-      "entry_price": 7.6145,
-      "stop_loss": 6.752,
-      "take_profit": 10.046,
-      "confidence": "LOW",
-      "actual_next_day_pct": -7.77,
-      "actual_direction": "DOWN",
-      "signal_correct": null,
-      "outcome": "NEUTRAL"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "HOLD / WATCH",
@@ -3791,6 +3777,20 @@
       "stop_loss": 5.9229,
       "take_profit": 8.4942,
       "confidence": "HIGH",
+      "actual_next_day_pct": -3.24,
+      "actual_direction": "DOWN",
+      "signal_correct": true,
+      "outcome": "CORRECT"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "AVOID / SELL",
+      "blended_score": 25.2,
+      "price": 6.56,
+      "entry_price": null,
+      "stop_loss": 5.7191,
+      "take_profit": 8.2418,
+      "confidence": "HIGH",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -3798,20 +3798,6 @@
     }
   ],
   "GMD.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 37.4,
-      "price": 6.4,
-      "entry_price": null,
-      "stop_loss": 5.9821,
-      "take_profit": 7.2358,
-      "confidence": "MEDIUM",
-      "actual_next_day_pct": -0.78,
-      "actual_direction": "DOWN",
-      "signal_correct": true,
-      "outcome": "CORRECT"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "WEAK / REDUCE",
@@ -4213,6 +4199,20 @@
       "stop_loss": 7.2545,
       "take_profit": 9.041,
       "confidence": "LOW",
+      "actual_next_day_pct": 1.53,
+      "actual_direction": "UP",
+      "signal_correct": false,
+      "outcome": "WRONG"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "HOLD / WATCH",
+      "blended_score": 48.6,
+      "price": 7.97,
+      "entry_price": 7.7309,
+      "stop_loss": 7.3844,
+      "take_profit": 9.1412,
+      "confidence": "LOW",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -4220,20 +4220,6 @@
     }
   ],
   "IOZ.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 44.8,
-      "price": 35.52,
-      "entry_price": null,
-      "stop_loss": 35.055,
-      "take_profit": 36.45,
-      "confidence": "LOW",
-      "actual_next_day_pct": -0.42,
-      "actual_direction": "DOWN",
-      "signal_correct": true,
-      "outcome": "CORRECT"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "WEAK / REDUCE",
@@ -4635,6 +4621,20 @@
       "stop_loss": 34.5312,
       "take_profit": 36.1811,
       "confidence": "MEDIUM",
+      "actual_next_day_pct": 0.11,
+      "actual_direction": "UP",
+      "signal_correct": false,
+      "outcome": "WRONG"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "WEAK / REDUCE",
+      "blended_score": 42.4,
+      "price": 35.07,
+      "entry_price": null,
+      "stop_loss": 34.5312,
+      "take_profit": 36.1881,
+      "confidence": "LOW",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -4642,20 +4642,6 @@
     }
   ],
   "APA.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "HOLD / WATCH",
-      "blended_score": 47.2,
-      "price": 11.21,
-      "entry_price": 10.8737,
-      "stop_loss": 10.9492,
-      "take_profit": 11.7317,
-      "confidence": "LOW",
-      "actual_next_day_pct": 0.54,
-      "actual_direction": "UP",
-      "signal_correct": null,
-      "outcome": "NEUTRAL"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "HOLD / WATCH",
@@ -5057,6 +5043,20 @@
       "stop_loss": 9.8984,
       "take_profit": 10.9532,
       "confidence": "LOW",
+      "actual_next_day_pct": -1.37,
+      "actual_direction": "DOWN",
+      "signal_correct": false,
+      "outcome": "WRONG"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "BUY",
+      "blended_score": 58.2,
+      "price": 10.11,
+      "entry_price": 10.0089,
+      "stop_loss": 9.7524,
+      "take_profit": 10.8252,
+      "confidence": "LOW",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -5064,20 +5064,6 @@
     }
   ],
   "AAPL": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "HOLD / WATCH",
-      "blended_score": 46.2,
-      "price": 331.315,
-      "entry_price": 321.3755,
-      "stop_loss": 306.801,
-      "take_profit": 353.6473,
-      "confidence": "LOW",
-      "actual_next_day_pct": 6.28,
-      "actual_direction": "UP",
-      "signal_correct": null,
-      "outcome": "NEUTRAL"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "WEAK / REDUCE",
@@ -5479,6 +5465,20 @@
       "stop_loss": 316.2508,
       "take_profit": 348.6783,
       "confidence": "LOW",
+      "actual_next_day_pct": 0.3,
+      "actual_direction": "UP",
+      "signal_correct": false,
+      "outcome": "WRONG"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "HOLD / WATCH",
+      "blended_score": 45.6,
+      "price": 327.44,
+      "entry_price": 317.6168,
+      "stop_loss": 317.0549,
+      "take_profit": 348.2102,
+      "confidence": "LOW",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -5486,20 +5486,6 @@
     }
   ],
   "AMD": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 37.8,
-      "price": 492.7107,
-      "entry_price": null,
-      "stop_loss": 432.8577,
-      "take_profit": 584.7048,
-      "confidence": "MEDIUM",
-      "actual_next_day_pct": 0.52,
-      "actual_direction": "UP",
-      "signal_correct": false,
-      "outcome": "WRONG"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "HOLD / WATCH",
@@ -5901,6 +5887,20 @@
       "stop_loss": 396.8821,
       "take_profit": 559.3559,
       "confidence": "LOW",
+      "actual_next_day_pct": 7.98,
+      "actual_direction": "UP",
+      "signal_correct": null,
+      "outcome": "NEUTRAL"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "WEAK / REDUCE",
+      "blended_score": 40.8,
+      "price": 490.7861,
+      "entry_price": null,
+      "stop_loss": 436.3265,
+      "take_profit": 599.7053,
+      "confidence": "LOW",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -5908,20 +5908,6 @@
     }
   ],
   "TSLA": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "STRONG BUY",
-      "blended_score": 63.0,
-      "price": 397.3899,
-      "entry_price": 393.416,
-      "stop_loss": 377.3324,
-      "take_profit": 437.505,
-      "confidence": "MEDIUM",
-      "actual_next_day_pct": -2.45,
-      "actual_direction": "DOWN",
-      "signal_correct": false,
-      "outcome": "WRONG"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "HOLD / WATCH",
@@ -6323,6 +6309,20 @@
       "stop_loss": 338.5258,
       "take_profit": 421.7133,
       "confidence": "LOW",
+      "actual_next_day_pct": 3.47,
+      "actual_direction": "UP",
+      "signal_correct": null,
+      "outcome": "NEUTRAL"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "HOLD / WATCH",
+      "blended_score": 45.8,
+      "price": 376.08,
+      "entry_price": 364.7976,
+      "stop_loss": 348.4502,
+      "take_profit": 431.3397,
+      "confidence": "LOW",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -6330,20 +6330,6 @@
     }
   ],
   "MSFT": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 34.8,
-      "price": 516.775,
-      "entry_price": null,
-      "stop_loss": 497.8842,
-      "take_profit": 554.5567,
-      "confidence": "MEDIUM",
-      "actual_next_day_pct": 6.5,
-      "actual_direction": "UP",
-      "signal_correct": false,
-      "outcome": "WRONG"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "AVOID / SELL",
@@ -6745,6 +6731,20 @@
       "stop_loss": 401.4212,
       "take_profit": 469.8775,
       "confidence": "LOW",
+      "actual_next_day_pct": 3.81,
+      "actual_direction": "UP",
+      "signal_correct": null,
+      "outcome": "NEUTRAL"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "WEAK / REDUCE",
+      "blended_score": 36.6,
+      "price": 438.36,
+      "entry_price": null,
+      "stop_loss": 415.3689,
+      "take_profit": 484.3422,
+      "confidence": "MEDIUM",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -6752,20 +6752,6 @@
     }
   ],
   "NVDA": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 31.8,
-      "price": 208.62,
-      "entry_price": null,
-      "stop_loss": 198.9864,
-      "take_profit": 227.8872,
-      "confidence": "MEDIUM",
-      "actual_next_day_pct": -1.71,
-      "actual_direction": "DOWN",
-      "signal_correct": true,
-      "outcome": "CORRECT"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "WEAK / REDUCE",
@@ -7167,6 +7153,20 @@
       "stop_loss": 108.5266,
       "take_profit": 149.6517,
       "confidence": "MEDIUM",
+      "actual_next_day_pct": 9.01,
+      "actual_direction": "UP",
+      "signal_correct": false,
+      "outcome": "WRONG"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "WEAK / REDUCE",
+      "blended_score": 39.0,
+      "price": 134.4,
+      "entry_price": null,
+      "stop_loss": 120.3459,
+      "take_profit": 162.5082,
+      "confidence": "MEDIUM",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -7174,20 +7174,6 @@
     }
   ],
   "GWA.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "HOLD / WATCH",
-      "blended_score": 54.6,
-      "price": 2.1,
-      "entry_price": 2.037,
-      "stop_loss": 1.9256,
-      "take_profit": 2.2581,
-      "confidence": "LOW",
-      "actual_next_day_pct": -0.95,
-      "actual_direction": "DOWN",
-      "signal_correct": null,
-      "outcome": "NEUTRAL"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "HOLD / WATCH",
@@ -7589,6 +7575,20 @@
       "stop_loss": 1.9305,
       "take_profit": 2.2061,
       "confidence": "MEDIUM",
+      "actual_next_day_pct": -0.49,
+      "actual_direction": "DOWN",
+      "signal_correct": true,
+      "outcome": "CORRECT"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "WEAK / REDUCE",
+      "blended_score": 40.2,
+      "price": 2.05,
+      "entry_price": null,
+      "stop_loss": 1.9305,
+      "take_profit": 2.1919,
+      "confidence": "LOW",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -7596,20 +7596,6 @@
     }
   ],
   "MMI.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "HOLD / WATCH",
-      "blended_score": 47.6,
-      "price": 0.82,
-      "entry_price": 0.7954,
-      "stop_loss": 0.7439,
-      "take_profit": 0.9721,
-      "confidence": "LOW",
-      "actual_next_day_pct": -3.05,
-      "actual_direction": "DOWN",
-      "signal_correct": null,
-      "outcome": "NEUTRAL"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "WEAK / REDUCE",
@@ -8011,6 +7997,20 @@
       "stop_loss": 0.9014,
       "take_profit": 1.1071,
       "confidence": "MEDIUM",
+      "actual_next_day_pct": 0.0,
+      "actual_direction": "DOWN",
+      "signal_correct": false,
+      "outcome": "WRONG"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "BUY",
+      "blended_score": 59.2,
+      "price": 0.97,
+      "entry_price": 0.9603,
+      "stop_loss": 0.9026,
+      "take_profit": 1.1047,
+      "confidence": "LOW",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -8018,20 +8018,6 @@
     }
   ],
   "AMP.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 42.2,
-      "price": 2.13,
-      "entry_price": null,
-      "stop_loss": 1.974,
-      "take_profit": 2.442,
-      "confidence": "LOW",
-      "actual_next_day_pct": 0.0,
-      "actual_direction": "DOWN",
-      "signal_correct": true,
-      "outcome": "CORRECT"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "HOLD / WATCH",
@@ -8433,6 +8419,20 @@
       "stop_loss": 1.9372,
       "take_profit": 2.2157,
       "confidence": "LOW",
+      "actual_next_day_pct": 0.49,
+      "actual_direction": "UP",
+      "signal_correct": null,
+      "outcome": "NEUTRAL"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "BUY",
+      "blended_score": 60.6,
+      "price": 2.04,
+      "entry_price": 2.0196,
+      "stop_loss": 2.0097,
+      "take_profit": 2.2212,
+      "confidence": "MEDIUM",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -8440,20 +8440,6 @@
     }
   ],
   "NWH.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 33.0,
-      "price": 6.47,
-      "entry_price": null,
-      "stop_loss": 6.0755,
-      "take_profit": 7.259,
-      "confidence": "MEDIUM",
-      "actual_next_day_pct": -2.16,
-      "actual_direction": "DOWN",
-      "signal_correct": true,
-      "outcome": "CORRECT"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "WEAK / REDUCE",
@@ -8855,6 +8841,20 @@
       "stop_loss": 6.8032,
       "take_profit": 7.9336,
       "confidence": "LOW",
+      "actual_next_day_pct": 1.39,
+      "actual_direction": "UP",
+      "signal_correct": null,
+      "outcome": "NEUTRAL"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "WEAK / REDUCE",
+      "blended_score": 42.8,
+      "price": 7.28,
+      "entry_price": null,
+      "stop_loss": 6.9098,
+      "take_profit": 8.0204,
+      "confidence": "LOW",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -8862,20 +8862,6 @@
     }
   ],
   "ILU.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 32.2,
-      "price": 5.78,
-      "entry_price": null,
-      "stop_loss": 5.443,
-      "take_profit": 6.4541,
-      "confidence": "MEDIUM",
-      "actual_next_day_pct": -1.56,
-      "actual_direction": "DOWN",
-      "signal_correct": true,
-      "outcome": "CORRECT"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "WEAK / REDUCE",
@@ -9277,6 +9263,20 @@
       "stop_loss": 5.5888,
       "take_profit": 6.7925,
       "confidence": "LOW",
+      "actual_next_day_pct": -0.83,
+      "actual_direction": "DOWN",
+      "signal_correct": false,
+      "outcome": "WRONG"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "HOLD / WATCH",
+      "blended_score": 56.2,
+      "price": 5.94,
+      "entry_price": 5.7618,
+      "stop_loss": 5.5466,
+      "take_profit": 6.7269,
+      "confidence": "LOW",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -9284,20 +9284,6 @@
     }
   ],
   "PNV.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 39.8,
-      "price": 0.925,
-      "entry_price": null,
-      "stop_loss": 0.871,
-      "take_profit": 1.033,
-      "confidence": "MEDIUM",
-      "actual_next_day_pct": -5.41,
-      "actual_direction": "DOWN",
-      "signal_correct": true,
-      "outcome": "CORRECT"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "WEAK / REDUCE",
@@ -9699,6 +9685,20 @@
       "stop_loss": 0.8054,
       "take_profit": 0.9692,
       "confidence": "MEDIUM",
+      "actual_next_day_pct": -1.16,
+      "actual_direction": "DOWN",
+      "signal_correct": true,
+      "outcome": "CORRECT"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "WEAK / REDUCE",
+      "blended_score": 31.2,
+      "price": 0.85,
+      "entry_price": null,
+      "stop_loss": 0.7972,
+      "take_profit": 0.9556,
+      "confidence": "MEDIUM",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -9706,20 +9706,6 @@
     }
   ],
   "TEA.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "AVOID / SELL",
-      "blended_score": 28.2,
-      "price": 9.21,
-      "entry_price": null,
-      "stop_loss": 8.3517,
-      "take_profit": 10.9266,
-      "confidence": "HIGH",
-      "actual_next_day_pct": 0.11,
-      "actual_direction": "UP",
-      "signal_correct": false,
-      "outcome": "WRONG"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "WEAK / REDUCE",
@@ -10121,6 +10107,20 @@
       "stop_loss": 8.3457,
       "take_profit": 10.3711,
       "confidence": "LOW",
+      "actual_next_day_pct": 5.96,
+      "actual_direction": "UP",
+      "signal_correct": null,
+      "outcome": "NEUTRAL"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "HOLD / WATCH",
+      "blended_score": 52.6,
+      "price": 9.42,
+      "entry_price": 9.1374,
+      "stop_loss": 8.3457,
+      "take_profit": 10.9326,
+      "confidence": "LOW",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -10128,20 +10128,6 @@
     }
   ],
   "CMM.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 44.0,
-      "price": 12.64,
-      "entry_price": null,
-      "stop_loss": 11.8006,
-      "take_profit": 14.3188,
-      "confidence": "LOW",
-      "actual_next_day_pct": 0.55,
-      "actual_direction": "UP",
-      "signal_correct": false,
-      "outcome": "WRONG"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "HOLD / WATCH",
@@ -10543,6 +10529,20 @@
       "stop_loss": 14.302,
       "take_profit": 17.2959,
       "confidence": "MEDIUM",
+      "actual_next_day_pct": -1.44,
+      "actual_direction": "DOWN",
+      "signal_correct": true,
+      "outcome": "CORRECT"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "WEAK / REDUCE",
+      "blended_score": 38.0,
+      "price": 15.08,
+      "entry_price": null,
+      "stop_loss": 14.1018,
+      "take_profit": 17.0363,
+      "confidence": "MEDIUM",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -10550,20 +10550,6 @@
     }
   ],
   "PLS.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 43.8,
-      "price": 2.63,
-      "entry_price": null,
-      "stop_loss": 2.3499,
-      "take_profit": 3.1901,
-      "confidence": "LOW",
-      "actual_next_day_pct": -1.14,
-      "actual_direction": "DOWN",
-      "signal_correct": true,
-      "outcome": "CORRECT"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "WEAK / REDUCE",
@@ -10965,6 +10951,20 @@
       "stop_loss": 2.4158,
       "take_profit": 3.1484,
       "confidence": "LOW",
+      "actual_next_day_pct": -2.63,
+      "actual_direction": "DOWN",
+      "signal_correct": null,
+      "outcome": "NEUTRAL"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "WEAK / REDUCE",
+      "blended_score": 39.2,
+      "price": 2.59,
+      "entry_price": null,
+      "stop_loss": 2.3472,
+      "take_profit": 3.0757,
+      "confidence": "MEDIUM",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -10972,20 +10972,6 @@
     }
   ],
   "SS1.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 40.0,
-      "price": 0.77,
-      "entry_price": null,
-      "stop_loss": 0.7025,
-      "take_profit": 0.905,
-      "confidence": "MEDIUM",
-      "actual_next_day_pct": 1.3,
-      "actual_direction": "UP",
-      "signal_correct": false,
-      "outcome": "WRONG"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "WEAK / REDUCE",
@@ -11387,6 +11373,20 @@
       "stop_loss": 0.6534,
       "take_profit": 0.8532,
       "confidence": "HIGH",
+      "actual_next_day_pct": 0.69,
+      "actual_direction": "UP",
+      "signal_correct": false,
+      "outcome": "WRONG"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "AVOID / SELL",
+      "blended_score": 28.8,
+      "price": 0.725,
+      "entry_price": null,
+      "stop_loss": 0.6611,
+      "take_profit": 0.8528,
+      "confidence": "HIGH",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -11394,20 +11394,6 @@
     }
   ],
   "WDS.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 43.2,
-      "price": 32.24,
-      "entry_price": null,
-      "stop_loss": 31.0496,
-      "take_profit": 34.6208,
-      "confidence": "LOW",
-      "actual_next_day_pct": 0.96,
-      "actual_direction": "UP",
-      "signal_correct": false,
-      "outcome": "WRONG"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "HOLD / WATCH",
@@ -11809,6 +11795,20 @@
       "stop_loss": 30.0959,
       "take_profit": 33.4682,
       "confidence": "MEDIUM",
+      "actual_next_day_pct": 0.9,
+      "actual_direction": "UP",
+      "signal_correct": false,
+      "outcome": "WRONG"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "WEAK / REDUCE",
+      "blended_score": 34.8,
+      "price": 31.5,
+      "entry_price": null,
+      "stop_loss": 30.394,
+      "take_profit": 33.7119,
+      "confidence": "MEDIUM",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -11816,20 +11816,6 @@
     }
   ],
   "STO.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "HOLD / WATCH",
-      "blended_score": 45.2,
-      "price": 8.96,
-      "entry_price": 8.6912,
-      "stop_loss": 7.8111,
-      "take_profit": 9.6008,
-      "confidence": "LOW",
-      "actual_next_day_pct": 1.0,
-      "actual_direction": "UP",
-      "signal_correct": null,
-      "outcome": "NEUTRAL"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "HOLD / WATCH",
@@ -12231,6 +12217,20 @@
       "stop_loss": 8.712,
       "take_profit": 9.8616,
       "confidence": "LOW",
+      "actual_next_day_pct": 2.91,
+      "actual_direction": "UP",
+      "signal_correct": null,
+      "outcome": "NEUTRAL"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "HOLD / WATCH",
+      "blended_score": 45.6,
+      "price": 9.2,
+      "entry_price": 8.924,
+      "stop_loss": 8.712,
+      "take_profit": 10.1246,
+      "confidence": "LOW",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -12238,20 +12238,6 @@
     }
   ],
   "QBE.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 42.0,
-      "price": 25.74,
-      "entry_price": null,
-      "stop_loss": 21.225,
-      "take_profit": 27.2835,
-      "confidence": "LOW",
-      "actual_next_day_pct": 0.82,
-      "actual_direction": "UP",
-      "signal_correct": false,
-      "outcome": "WRONG"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "HOLD / WATCH",
@@ -12653,6 +12639,20 @@
       "stop_loss": 22.4235,
       "take_profit": 29.1453,
       "confidence": "MEDIUM",
+      "actual_next_day_pct": -0.11,
+      "actual_direction": "DOWN",
+      "signal_correct": false,
+      "outcome": "WRONG"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "HOLD / WATCH",
+      "blended_score": 57.2,
+      "price": 27.45,
+      "entry_price": 26.6265,
+      "stop_loss": 22.4235,
+      "take_profit": 29.1165,
+      "confidence": "LOW",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -12660,20 +12660,6 @@
     }
   ],
   "CAR.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "HOLD / WATCH",
-      "blended_score": 57.8,
-      "price": 25.29,
-      "entry_price": 24.5313,
-      "stop_loss": 24.1974,
-      "take_profit": 27.4752,
-      "confidence": "LOW",
-      "actual_next_day_pct": -1.94,
-      "actual_direction": "DOWN",
-      "signal_correct": null,
-      "outcome": "NEUTRAL"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "BUY",
@@ -13075,6 +13061,20 @@
       "stop_loss": 26.3943,
       "take_profit": 29.4714,
       "confidence": "LOW",
+      "actual_next_day_pct": -0.07,
+      "actual_direction": "DOWN",
+      "signal_correct": null,
+      "outcome": "NEUTRAL"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "HOLD / WATCH",
+      "blended_score": 53.2,
+      "price": 27.4,
+      "entry_price": 26.578,
+      "stop_loss": 26.4004,
+      "take_profit": 29.3992,
+      "confidence": "LOW",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -13082,20 +13082,6 @@
     }
   ],
   "NST.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "HOLD / WATCH",
-      "blended_score": 45.0,
-      "price": 24.07,
-      "entry_price": 23.3479,
-      "stop_loss": 23.3739,
-      "take_profit": 26.5582,
-      "confidence": "LOW",
-      "actual_next_day_pct": -1.95,
-      "actual_direction": "DOWN",
-      "signal_correct": null,
-      "outcome": "NEUTRAL"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "WEAK / REDUCE",
@@ -13497,6 +13483,20 @@
       "stop_loss": 23.364,
       "take_profit": 27.7888,
       "confidence": "LOW",
+      "actual_next_day_pct": -2.19,
+      "actual_direction": "DOWN",
+      "signal_correct": true,
+      "outcome": "CORRECT"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "WEAK / REDUCE",
+      "blended_score": 38.2,
+      "price": 24.1,
+      "entry_price": null,
+      "stop_loss": 23.364,
+      "take_profit": 27.178,
+      "confidence": "MEDIUM",
       "actual_next_day_pct": null,
       "actual_direction": null,
       "signal_correct": null,
@@ -13504,20 +13504,6 @@
     }
   ],
   "MIN.AX": [
-    {
-      "date": "2026-11-03",
-      "recommendation": "WEAK / REDUCE",
-      "blended_score": 40.4,
-      "price": 44.79,
-      "entry_price": null,
-      "stop_loss": 42.032,
-      "take_profit": 50.3061,
-      "confidence": "LOW",
-      "actual_next_day_pct": -3.19,
-      "actual_direction": "DOWN",
-      "signal_correct": true,
-      "outcome": "CORRECT"
-    },
     {
       "date": "2026-11-04",
       "recommendation": "WEAK / REDUCE",
@@ -13918,6 +13904,20 @@
       "entry_price": 41.0553,
       "stop_loss": 38.5936,
       "take_profit": 47.2228,
+      "confidence": "MEDIUM",
+      "actual_next_day_pct": 0.19,
+      "actual_direction": "UP",
+      "signal_correct": true,
+      "outcome": "CORRECT"
+    },
+    {
+      "date": "2026-12-17",
+      "recommendation": "BUY",
+      "blended_score": 60.8,
+      "price": 41.55,
+      "entry_price": 41.1345,
+      "stop_loss": 38.6991,
+      "take_profit": 47.2518,
       "confidence": "MEDIUM",
       "actual_next_day_pct": null,
       "actual_direction": null,

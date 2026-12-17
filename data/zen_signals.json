@@ -1,91 +1,75 @@
 {
-  "generated_at": "2026-12-16T19:42:50",
+  "generated_at": "2026-12-17T16:08:32",
   "watchlist_count": 33,
-  "candidates": [],
+  "candidates": [
+    {
+      "ticker": "NXT.AX",
+      "name": "NEXTDC Limited",
+      "price": 12.6,
+      "sector": "Technology",
+      "zen_score": 94,
+      "trend": {
+        "direction": "BULLISH",
+        "consecutive_bars": 7,
+        "last_bullish": true
+      },
+      "breakout": {
+        "bullish_breakout": true,
+        "bearish_breakout": false,
+        "resistance": 12.58,
+        "support": 8.74
+      },
+      "stop_price": 11.4714,
+      "target_price": 16.44,
+      "reward_risk": 3.4,
+      "position_size": 1116.43,
+      "already_held_real": true,
+      "cooldown_days_remaining": 0,
+      "reasons": [
+        "Heiken-Ashi trend BULLISH for 7 bars",
+        "Breakout above 20-bar high ($12.58)",
+        "Reward:risk 3.4:1 (meets 2.0:1 minimum)"
+      ],
+      "rank": 1,
+      "paper_trade_status": "SKIPPED_ALREADY_HELD_REAL"
+    }
+  ],
   "avoid_alerts": [
     {
       "ticker": "QBE.AX",
-      "name": "QBE.AX",
-      "price": 27.48,
-      "detail": "Heiken-Ashi trend BEARISH for 5 bars"
-    },
-    {
-      "ticker": "MSFT",
-      "name": "MSFT",
-      "price": 424.24,
-      "detail": "Heiken-Ashi trend BEARISH for 6 bars"
-    },
-    {
-      "ticker": "AMP.AX",
-      "name": "AMP.AX",
-      "price": 2.03,
-      "detail": "Heiken-Ashi trend BEARISH for 5 bars"
-    },
-    {
-      "ticker": "NWH.AX",
-      "name": "NWH.AX",
-      "price": 7.18,
-      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
-    },
-    {
-      "ticker": "STO.AX",
-      "name": "STO.AX",
-      "price": 8.94,
-      "detail": "Heiken-Ashi trend BEARISH for 6 bars"
-    },
-    {
-      "ticker": "TOR.AX",
-      "name": "TOR.AX",
-      "price": 0.125,
+      "name": "QBE Insurance Group Limited",
+      "price": 27.45,
       "detail": "Heiken-Ashi trend BEARISH for 6 bars"
     },
     {
       "ticker": "AAPL",
-      "name": "AAPL",
-      "price": 327.06,
-      "detail": "Heiken-Ashi trend BEARISH for 5 bars"
+      "name": "Apple Inc.",
+      "price": 327.44,
+      "detail": "Heiken-Ashi trend BEARISH for 6 bars"
     },
     {
       "ticker": "IOZ.AX",
-      "name": "IOZ.AX",
-      "price": 35.03,
+      "name": "iShares Core S&P/ASX 200 ETF",
+      "price": 35.07,
+      "detail": "Heiken-Ashi trend BEARISH for 7 bars"
+    },
+    {
+      "ticker": "GWA.AX",
+      "name": "GWA Group Limited",
+      "price": 2.05,
+      "detail": "Heiken-Ashi trend BEARISH for 6 bars"
+    },
+    {
+      "ticker": "WDS.AX",
+      "name": "Woodside Energy Group Ltd",
+      "price": 31.5,
       "detail": "Heiken-Ashi trend BEARISH for 6 bars"
     },
     {
       "ticker": "IPX.AX",
-      "name": "IPX.AX",
-      "price": 1.765,
-      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
-    },
-    {
-      "ticker": "GWA.AX",
-      "name": "GWA.AX",
-      "price": 2.06,
+      "name": "IperionX Limited",
+      "price": 1.755,
       "detail": "Heiken-Ashi trend BEARISH for 5 bars"
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVDA",
-      "price": 122.235,
-      "detail": "Heiken-Ashi trend BEARISH for 11 bars"
-    },
-    {
-      "ticker": "WDS.AX",
-      "name": "WDS.AX",
-      "price": 31.22,
-      "detail": "Heiken-Ashi trend BEARISH for 5 bars"
-    },
-    {
-      "ticker": "EOS.AX",
-      "name": "EOS.AX",
-      "price": 6.78,
-      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
-    },
-    {
-      "ticker": "SS1.AX",
-      "name": "SS1.AX",
-      "price": 0.72,
-      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
     }
   ],
   "open_trades": [
@@ -106,7 +90,7 @@
         "entered_score": 86,
         "entered_reward_risk": 2.0
       },
-      "_current_price": 27.42
+      "_current_price": 27.4
     }
   ],
   "closed_trades": [
@@ -343,9 +327,9 @@
   ],
   "drawdown": {
     "realized_pnl": -231.29,
-    "unrealized_pnl": -7.99,
-    "total_pnl": -239.28,
-    "drawdown_pct": 2.39,
+    "unrealized_pnl": -9.44,
+    "total_pnl": -240.73,
+    "drawdown_pct": 2.41,
     "halted": false
   },
   "macro_zone": "CAUTION",
