@@ -730,7 +730,7 @@
       "buy_date": "2026-08-25",
       "signal": "CYCLE_CYCLE_CAUTION",
       "reason": "90% confirmation: close above HCH resistance + 10D SMA, no trendline break; LEFT-translated cycle (Daily Cycle #4 of IC)",
-      "status": "open",
+      "status": "closed",
       "type": "paper",
       "stop_price": 10,
       "target_price": 11,
@@ -740,7 +740,12 @@
         "confidence": null,
         "blended_score": 47,
         "source": "cycle_trading_idea"
-      }
+      },
+      "sell_price": 9.949999809265137,
+      "sell_date": "2026-12-18",
+      "pnl": -56.87,
+      "pnl_pct": -5.69,
+      "close_reason": "HARD_STOP_INTRADAY"
     },
     {
       "ticker": "SS1",
@@ -2833,6 +2838,6 @@
     }
   ],
   "cash_balance": 10000,
-  "paper_cash": 13139.601317382636,
+  "paper_cash": 14082.728964303507,
   "notes": "Add your holdings in this format: {ticker, shares, buy_price, buy_date, exchange}"
 }
