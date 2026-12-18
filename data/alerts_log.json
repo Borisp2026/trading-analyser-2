@@ -1,82 +1,5 @@
 [
   {
-    "ticker": "CU6.AX",
-    "signal_type": "VOLUME_SELLOFF",
-    "message": "Volume spike 2.16x avg + price -5.21% \u2014 selling pressure",
-    "date": "2026-10-15",
-    "time": "23:11:43"
-  },
-  {
-    "ticker": "MSB.AX",
-    "signal_type": "VOLUME_SELLOFF",
-    "message": "Volume spike 8.61x avg + price -2.51% \u2014 selling pressure",
-    "date": "2026-10-15",
-    "time": "23:11:43"
-  },
-  {
-    "ticker": "TLX.AX",
-    "signal_type": "VOLUME_SELLOFF",
-    "message": "Volume spike 12.77x avg + price -1.69% \u2014 selling pressure",
-    "date": "2026-10-15",
-    "time": "23:11:43"
-  },
-  {
-    "ticker": "NXT.AX",
-    "signal_type": "MACD_BULLISH_CROSS",
-    "message": "MACD bullish crossover on 5-min chart",
-    "date": "2026-10-15",
-    "time": "23:11:43"
-  },
-  {
-    "ticker": "NXT.AX",
-    "signal_type": "VOLUME_SELLOFF",
-    "message": "Volume spike 10.53x avg + price -7.42% \u2014 selling pressure",
-    "date": "2026-10-15",
-    "time": "23:11:43"
-  },
-  {
-    "ticker": "MMI.AX",
-    "signal_type": "VOLUME_SELLOFF",
-    "message": "Volume spike 10.19x avg + price -2.3% \u2014 selling pressure",
-    "date": "2026-10-15",
-    "time": "23:11:44"
-  },
-  {
-    "ticker": "NWH.AX",
-    "signal_type": "VOLUME_SELLOFF",
-    "message": "Volume spike 12.15x avg + price -6.31% \u2014 selling pressure",
-    "date": "2026-10-15",
-    "time": "23:11:45"
-  },
-  {
-    "ticker": "PNV.AX",
-    "signal_type": "VOLUME_SELLOFF",
-    "message": "Volume spike 8.38x avg + price -2.19% \u2014 selling pressure",
-    "date": "2026-10-15",
-    "time": "23:11:45"
-  },
-  {
-    "ticker": "ILU.AX",
-    "signal_type": "VOLUME_SELLOFF",
-    "message": "Volume spike 12.99x avg + price -5.77% \u2014 selling pressure",
-    "date": "2026-10-15",
-    "time": "23:11:46"
-  },
-  {
-    "ticker": "TEA.AX",
-    "signal_type": "VOLUME_SELLOFF",
-    "message": "Volume spike 11.68x avg + price -10.21% \u2014 selling pressure",
-    "date": "2026-10-15",
-    "time": "23:11:46"
-  },
-  {
-    "ticker": "CMM.AX",
-    "signal_type": "VOLUME_SELLOFF",
-    "message": "Volume spike 16.03x avg + price -3.43% \u2014 selling pressure",
-    "date": "2026-10-15",
-    "time": "23:11:46"
-  },
-  {
     "ticker": "CMM.AX",
     "signal_type": "GAP_DOWN",
     "message": "Gap down -3.43% \u2014 possible reversal opportunity OR continued sell",
@@ -3498,5 +3421,82 @@
     "message": "Gap up +3.65% from previous close",
     "date": "2026-12-17",
     "time": "18:09:12"
+  },
+  {
+    "ticker": "MIN.AX",
+    "signal_type": "GAP_UP",
+    "message": "Gap up +4.12% from previous close",
+    "date": "2026-12-18",
+    "time": "01:16:49"
+  },
+  {
+    "ticker": "IPX.AX",
+    "signal_type": "GAP_UP",
+    "message": "Gap up +3.99% from previous close",
+    "date": "2026-12-18",
+    "time": "01:16:49"
+  },
+  {
+    "ticker": "GLN.AX",
+    "signal_type": "MACD_DEATH_CROSS",
+    "message": "MACD death cross on 5-min chart",
+    "date": "2026-12-18",
+    "time": "01:16:49"
+  },
+  {
+    "ticker": "CU6.AX",
+    "signal_type": "GAP_UP",
+    "message": "Gap up +4.07% from previous close",
+    "date": "2026-12-18",
+    "time": "01:16:50"
+  },
+  {
+    "ticker": "MSB.AX",
+    "signal_type": "GAP_UP",
+    "message": "Gap up +4.3% from previous close",
+    "date": "2026-12-18",
+    "time": "01:16:50"
+  },
+  {
+    "ticker": "AMP.AX",
+    "signal_type": "MACD_DEATH_CROSS",
+    "message": "MACD death cross on 5-min chart",
+    "date": "2026-12-18",
+    "time": "01:16:52"
+  },
+  {
+    "ticker": "PLS.AX",
+    "signal_type": "GAP_UP",
+    "message": "Gap up +4.44% from previous close",
+    "date": "2026-12-18",
+    "time": "01:16:53"
+  },
+  {
+    "ticker": "NST.AX",
+    "signal_type": "GAP_DOWN",
+    "message": "Gap down -3.15% \u2014 possible reversal opportunity OR continued sell",
+    "date": "2026-12-18",
+    "time": "01:16:53"
+  },
+  {
+    "ticker": "NDQ.AX",
+    "signal_type": "RSI_OVERBOUGHT",
+    "message": "RSI overbought: RSI=70.5 \u2014 consider taking profit",
+    "date": "2026-12-18",
+    "time": "01:16:55"
+  },
+  {
+    "ticker": "IVV.AX",
+    "signal_type": "RSI_OVERBOUGHT",
+    "message": "RSI overbought: RSI=71.0 \u2014 consider taking profit",
+    "date": "2026-12-18",
+    "time": "01:16:55"
+  },
+  {
+    "ticker": "VGS.AX",
+    "signal_type": "RSI_OVERBOUGHT",
+    "message": "RSI overbought: RSI=68.8 \u2014 consider taking profit",
+    "date": "2026-12-18",
+    "time": "01:16:55"
   }
 ]
