@@ -1,36 +1,98 @@
 {
-  "generated_at": "2026-12-18T15:58:42",
+  "generated_at": "2026-12-21T19:35:56",
   "watchlist_count": 33,
   "candidates": [
     {
       "ticker": "NXT.AX",
       "name": "NEXTDC Limited",
-      "price": 13.16,
+      "price": 13.37,
       "sector": "Technology",
-      "zen_score": 95,
+      "zen_score": 97,
       "trend": {
         "direction": "BULLISH",
-        "consecutive_bars": 8,
+        "consecutive_bars": 9,
         "last_bullish": true
       },
       "breakout": {
         "bullish_breakout": true,
         "bearish_breakout": false,
-        "resistance": 12.79,
+        "resistance": 13.16,
         "support": 8.74
       },
-      "stop_price": 12.0257,
-      "target_price": 17.21,
-      "reward_risk": 3.57,
-      "position_size": 1160.19,
+      "stop_price": 12.1957,
+      "target_price": 17.79,
+      "reward_risk": 3.76,
+      "position_size": 1138.55,
       "already_held_real": true,
       "cooldown_days_remaining": 0,
       "reasons": [
-        "Heiken-Ashi trend BULLISH for 8 bars",
-        "Breakout above 20-bar high ($12.79)",
-        "Reward:risk 3.57:1 (meets 2.0:1 minimum)"
+        "Heiken-Ashi trend BULLISH for 9 bars",
+        "Breakout above 20-bar high ($13.16)",
+        "Reward:risk 3.76:1 (meets 2.0:1 minimum)"
       ],
       "rank": 1,
+      "paper_trade_status": "SKIPPED_ALREADY_HELD_REAL"
+    },
+    {
+      "ticker": "CAR.AX",
+      "name": "CAR Group Limited",
+      "price": 27.99,
+      "sector": "Communication Services",
+      "zen_score": 92,
+      "trend": {
+        "direction": "BULLISH",
+        "consecutive_bars": 10,
+        "last_bullish": true
+      },
+      "breakout": {
+        "bullish_breakout": true,
+        "bearish_breakout": false,
+        "resistance": 27.79,
+        "support": 24.71
+      },
+      "stop_price": 26.7171,
+      "target_price": 31.07,
+      "reward_risk": 2.42,
+      "position_size": 2000.0,
+      "already_held_real": false,
+      "cooldown_days_remaining": 0,
+      "reasons": [
+        "Heiken-Ashi trend BULLISH for 10 bars",
+        "Breakout above 20-bar high ($27.79)",
+        "Reward:risk 2.42:1 (meets 2.0:1 minimum)"
+      ],
+      "rank": 2,
+      "paper_trade_status": "ALREADY_OPEN"
+    },
+    {
+      "ticker": "MIN.AX",
+      "name": "Mineral Resources Limited",
+      "price": 44.44,
+      "sector": "Basic Materials",
+      "zen_score": 85,
+      "trend": {
+        "direction": "BULLISH",
+        "consecutive_bars": 5,
+        "last_bullish": true
+      },
+      "breakout": {
+        "bullish_breakout": true,
+        "bearish_breakout": false,
+        "resistance": 44.23,
+        "support": 37.29
+      },
+      "stop_price": 40.9743,
+      "target_price": 51.38,
+      "reward_risk": 2.0,
+      "position_size": 1282.28,
+      "already_held_real": true,
+      "cooldown_days_remaining": 0,
+      "reasons": [
+        "Heiken-Ashi trend BULLISH for 5 bars",
+        "Breakout above 20-bar high ($44.23)",
+        "Reward:risk 2.0:1 (meets 2.0:1 minimum)"
+      ],
+      "rank": 3,
       "paper_trade_status": "SKIPPED_ALREADY_HELD_REAL"
     }
   ],
@@ -38,20 +100,20 @@
     {
       "ticker": "APA.AX",
       "name": "APA Group",
-      "price": 9.95,
-      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
+      "price": 10.15,
+      "detail": "Heiken-Ashi trend BEARISH for 5 bars"
     },
     {
       "ticker": "GWA.AX",
       "name": "GWA Group Limited",
-      "price": 2.02,
-      "detail": "Heiken-Ashi trend BEARISH for 7 bars"
+      "price": 2.09,
+      "detail": "Heiken-Ashi trend BEARISH for 8 bars"
     },
     {
-      "ticker": "WDS.AX",
-      "name": "Woodside Energy Group Ltd",
-      "price": 31.5,
-      "detail": "Heiken-Ashi trend BEARISH for 7 bars"
+      "ticker": "AFG.AX",
+      "name": "Australian Finance Group Limited",
+      "price": 1.45,
+      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
     }
   ],
   "open_trades": [
@@ -72,7 +134,7 @@
         "entered_score": 86,
         "entered_reward_risk": 2.0
       },
-      "_current_price": 27.56
+      "_current_price": 27.99
     }
   ],
   "closed_trades": [
@@ -309,12 +371,12 @@
   ],
   "drawdown": {
     "realized_pnl": -231.29,
-    "unrealized_pnl": 2.18,
-    "total_pnl": -229.11,
-    "drawdown_pct": 2.29,
+    "unrealized_pnl": 33.42,
+    "total_pnl": -197.87,
+    "drawdown_pct": 1.98,
     "halted": false
   },
-  "macro_zone": "CAUTION",
+  "macro_zone": "SELECTIVE",
   "macro_halted": false,
   "actions_this_run": {
     "closed": [],

@@ -2843,7 +2843,7 @@
       "buy_date": "2026-12-18",
       "signal": "CYCLE_BUY",
       "reason": "90% confirmation: close above HCH resistance + 10D SMA, no trendline break; LEFT-translated cycle (Daily Cycle #2 of IC)",
-      "status": "open",
+      "status": "closed",
       "type": "paper",
       "stop_price": 394.058,
       "target_price": 535.7277,
@@ -2853,10 +2853,53 @@
         "sector": "Technology",
         "entered_dc_num": 3,
         "entered_score": 55
+      },
+      "sell_price": 499.915,
+      "sell_date": "2026-12-21",
+      "pnl": -1.99,
+      "pnl_pct": -0.43,
+      "close_reason": "FAILED_CYCLE"
+    },
+    {
+      "ticker": "TEA.AX",
+      "shares": 42.1546,
+      "buy_price": 9.83,
+      "buy_date": "2026-12-21",
+      "signal": "CYCLE_BUY",
+      "reason": "90% confirmation: close above HCH resistance + 10D SMA, no trendline break; RIGHT-translated cycle (Daily Cycle #1 of IC)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 7.4578,
+      "target_price": 10.467,
+      "meta": {
+        "strategy": "cycle_trading",
+        "entry_zone": "CONFIRMED_ABOVE_IC_RESISTANCE",
+        "sector": "Industrials",
+        "entered_dc_num": 2,
+        "entered_score": 80
+      }
+    },
+    {
+      "ticker": "CMM.AX",
+      "shares": 24.059,
+      "buy_price": 15.25,
+      "buy_date": "2026-12-21",
+      "signal": "CYCLE_BUY",
+      "reason": "1st Daily Cycle of IC, price recovering >2.0% off DCL; RIGHT-translated cycle (Daily Cycle #5 of IC)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 11.0936,
+      "target_price": 13.7307,
+      "meta": {
+        "strategy": "cycle_trading",
+        "entry_zone": "DC1_RECOVERY",
+        "sector": "Basic Materials",
+        "entered_dc_num": 1,
+        "entered_score": 45
       }
     }
   ],
   "cash_balance": 10000,
-  "paper_cash": 13617.871610303508,
+  "paper_cash": 13299.463440803507,
   "notes": "Add your holdings in this format: {ticker, shares, buy_price, buy_date, exchange}"
 }
