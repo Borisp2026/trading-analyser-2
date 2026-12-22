@@ -1,74 +1,43 @@
 {
-  "generated_at": "2026-12-21T19:35:56",
+  "generated_at": "2026-12-22T17:17:53",
   "watchlist_count": 33,
   "candidates": [
     {
-      "ticker": "NXT.AX",
-      "name": "NEXTDC Limited",
-      "price": 13.37,
-      "sector": "Technology",
-      "zen_score": 97,
+      "ticker": "PNV.AX",
+      "name": "PolyNovo Limited",
+      "price": 0.92,
+      "sector": "Healthcare",
+      "zen_score": 86,
       "trend": {
         "direction": "BULLISH",
-        "consecutive_bars": 9,
+        "consecutive_bars": 6,
         "last_bullish": true
       },
       "breakout": {
         "bullish_breakout": true,
         "bearish_breakout": false,
-        "resistance": 13.16,
-        "support": 8.74
+        "resistance": 0.915,
+        "support": 0.785
       },
-      "stop_price": 12.1957,
-      "target_price": 17.79,
-      "reward_risk": 3.76,
-      "position_size": 1138.55,
-      "already_held_real": true,
-      "cooldown_days_remaining": 0,
-      "reasons": [
-        "Heiken-Ashi trend BULLISH for 9 bars",
-        "Breakout above 20-bar high ($13.16)",
-        "Reward:risk 3.76:1 (meets 2.0:1 minimum)"
-      ],
-      "rank": 1,
-      "paper_trade_status": "SKIPPED_ALREADY_HELD_REAL"
-    },
-    {
-      "ticker": "CAR.AX",
-      "name": "CAR Group Limited",
-      "price": 27.99,
-      "sector": "Communication Services",
-      "zen_score": 92,
-      "trend": {
-        "direction": "BULLISH",
-        "consecutive_bars": 10,
-        "last_bullish": true
-      },
-      "breakout": {
-        "bullish_breakout": true,
-        "bearish_breakout": false,
-        "resistance": 27.79,
-        "support": 24.71
-      },
-      "stop_price": 26.7171,
-      "target_price": 31.07,
-      "reward_risk": 2.42,
-      "position_size": 2000.0,
+      "stop_price": 0.8482,
+      "target_price": 1.0636,
+      "reward_risk": 2.0,
+      "position_size": 1281.34,
       "already_held_real": false,
       "cooldown_days_remaining": 0,
       "reasons": [
-        "Heiken-Ashi trend BULLISH for 10 bars",
-        "Breakout above 20-bar high ($27.79)",
-        "Reward:risk 2.42:1 (meets 2.0:1 minimum)"
+        "Heiken-Ashi trend BULLISH for 6 bars",
+        "Breakout above 20-bar high ($0.915)",
+        "Reward:risk 2.0:1 (meets 2.0:1 minimum)"
       ],
-      "rank": 2,
-      "paper_trade_status": "ALREADY_OPEN"
+      "rank": 1,
+      "paper_trade_status": "OPENED_THIS_RUN"
     },
     {
-      "ticker": "MIN.AX",
-      "name": "Mineral Resources Limited",
-      "price": 44.44,
-      "sector": "Basic Materials",
+      "ticker": "CU6.AX",
+      "name": "Clarity Pharmaceuticals Ltd",
+      "price": 2.12,
+      "sector": "Healthcare",
       "zen_score": 85,
       "trend": {
         "direction": "BULLISH",
@@ -78,44 +47,56 @@
       "breakout": {
         "bullish_breakout": true,
         "bearish_breakout": false,
-        "resistance": 44.23,
-        "support": 37.29
+        "resistance": 2.09,
+        "support": 1.56
       },
-      "stop_price": 40.9743,
-      "target_price": 51.38,
-      "reward_risk": 2.0,
-      "position_size": 1282.28,
+      "stop_price": 1.8711,
+      "target_price": 2.65,
+      "reward_risk": 2.13,
+      "position_size": 851.75,
       "already_held_real": true,
       "cooldown_days_remaining": 0,
       "reasons": [
         "Heiken-Ashi trend BULLISH for 5 bars",
-        "Breakout above 20-bar high ($44.23)",
+        "Breakout above 20-bar high ($2.09)",
+        "Reward:risk 2.13:1 (meets 2.0:1 minimum)"
+      ],
+      "rank": 2,
+      "paper_trade_status": "SKIPPED_ALREADY_HELD_REAL"
+    },
+    {
+      "ticker": "AMP.AX",
+      "name": "AMP Limited",
+      "price": 2.15,
+      "sector": "Financial Services",
+      "zen_score": 84,
+      "trend": {
+        "direction": "BULLISH",
+        "consecutive_bars": 4,
+        "last_bullish": true
+      },
+      "breakout": {
+        "bullish_breakout": true,
+        "bearish_breakout": false,
+        "resistance": 2.14,
+        "support": 1.99
+      },
+      "stop_price": 2.04,
+      "target_price": 2.37,
+      "reward_risk": 2.0,
+      "position_size": 1954.55,
+      "already_held_real": false,
+      "cooldown_days_remaining": 0,
+      "reasons": [
+        "Heiken-Ashi trend BULLISH for 4 bars",
+        "Breakout above 20-bar high ($2.14)",
         "Reward:risk 2.0:1 (meets 2.0:1 minimum)"
       ],
       "rank": 3,
-      "paper_trade_status": "SKIPPED_ALREADY_HELD_REAL"
+      "paper_trade_status": "OPENED_THIS_RUN"
     }
   ],
-  "avoid_alerts": [
-    {
-      "ticker": "APA.AX",
-      "name": "APA Group",
-      "price": 10.15,
-      "detail": "Heiken-Ashi trend BEARISH for 5 bars"
-    },
-    {
-      "ticker": "GWA.AX",
-      "name": "GWA Group Limited",
-      "price": 2.09,
-      "detail": "Heiken-Ashi trend BEARISH for 8 bars"
-    },
-    {
-      "ticker": "AFG.AX",
-      "name": "Australian Finance Group Limited",
-      "price": 1.45,
-      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
-    }
-  ],
+  "avoid_alerts": [],
   "open_trades": [
     {
       "ticker": "CAR.AX",
@@ -134,7 +115,45 @@
         "entered_score": 86,
         "entered_reward_risk": 2.0
       },
-      "_current_price": 27.99
+      "_current_price": 28.23
+    },
+    {
+      "ticker": "PNV.AX",
+      "shares": 1392.7609,
+      "buy_price": 0.92,
+      "buy_date": "2026-12-22",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 6 bars; Breakout above 20-bar high ($0.915)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 0.8482,
+      "target_price": 1.0636,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Healthcare",
+        "entered_score": 86,
+        "entered_reward_risk": 2.0
+      },
+      "_current_price": 0.92
+    },
+    {
+      "ticker": "AMP.AX",
+      "shares": 909.093,
+      "buy_price": 2.15,
+      "buy_date": "2026-12-22",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 4 bars; Breakout above 20-bar high ($2.14)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 2.04,
+      "target_price": 2.37,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Financial Services",
+        "entered_score": 84,
+        "entered_reward_risk": 2.0
+      },
+      "_current_price": 2.15
     }
   ],
   "closed_trades": [
@@ -371,15 +390,34 @@
   ],
   "drawdown": {
     "realized_pnl": -231.29,
-    "unrealized_pnl": 33.42,
-    "total_pnl": -197.87,
-    "drawdown_pct": 1.98,
+    "unrealized_pnl": 50.85,
+    "total_pnl": -180.44,
+    "drawdown_pct": 1.8,
     "halted": false
   },
   "macro_zone": "SELECTIVE",
   "macro_halted": false,
   "actions_this_run": {
     "closed": [],
-    "opened": []
+    "opened": [
+      {
+        "ticker": "PNV.AX",
+        "entry_price": 0.92,
+        "shares": 1392.7609,
+        "position_cost": 1281.34,
+        "sector": "Healthcare",
+        "stop_price": 0.8482,
+        "target_price": 1.0636
+      },
+      {
+        "ticker": "AMP.AX",
+        "entry_price": 2.15,
+        "shares": 909.093,
+        "position_cost": 1954.55,
+        "sector": "Financial Services",
+        "stop_price": 2.04,
+        "target_price": 2.37
+      }
+    ]
   }
 }

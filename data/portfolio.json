@@ -2886,7 +2886,7 @@
       "buy_date": "2026-12-21",
       "signal": "CYCLE_BUY",
       "reason": "1st Daily Cycle of IC, price recovering >2.0% off DCL; RIGHT-translated cycle (Daily Cycle #5 of IC)",
-      "status": "open",
+      "status": "closed",
       "type": "paper",
       "stop_price": 11.0936,
       "target_price": 13.7307,
@@ -2896,10 +2896,51 @@
         "sector": "Basic Materials",
         "entered_dc_num": 1,
         "entered_score": 45
+      },
+      "sell_price": 15.32,
+      "sell_date": "2026-12-22",
+      "pnl": 1.68,
+      "pnl_pct": 0.46,
+      "close_reason": "FAILED_CYCLE"
+    },
+    {
+      "ticker": "PNV.AX",
+      "shares": 1392.7609,
+      "buy_price": 0.92,
+      "buy_date": "2026-12-22",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 6 bars; Breakout above 20-bar high ($0.915)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 0.8482,
+      "target_price": 1.0636,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Healthcare",
+        "entered_score": 86,
+        "entered_reward_risk": 2.0
+      }
+    },
+    {
+      "ticker": "AMP.AX",
+      "shares": 909.093,
+      "buy_price": 2.15,
+      "buy_date": "2026-12-22",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 4 bars; Breakout above 20-bar high ($2.14)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 2.04,
+      "target_price": 2.37,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Financial Services",
+        "entered_score": 84,
+        "entered_reward_risk": 2.0
       }
     }
   ],
   "cash_balance": 10000,
-  "paper_cash": 13299.463440803507,
+  "paper_cash": 10432.157342803506,
   "notes": "Add your holdings in this format: {ticker, shares, buy_price, buy_date, exchange}"
 }
