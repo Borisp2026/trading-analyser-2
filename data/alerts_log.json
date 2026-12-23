@@ -1,61 +1,5 @@
 [
   {
-    "ticker": "CU6.AX",
-    "signal_type": "MACD_BULLISH_CROSS",
-    "message": "MACD bullish crossover on 5-min chart",
-    "date": "2026-10-20",
-    "time": "01:16:31"
-  },
-  {
-    "ticker": "CU6.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -5.31% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-20",
-    "time": "01:16:31"
-  },
-  {
-    "ticker": "NWH.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -3.17% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-20",
-    "time": "01:16:33"
-  },
-  {
-    "ticker": "AMP.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -3.04% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-20",
-    "time": "01:16:34"
-  },
-  {
-    "ticker": "SS1.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -4.65% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-20",
-    "time": "01:16:35"
-  },
-  {
-    "ticker": "NDQ.AX",
-    "signal_type": "RSI_OVERSOLD_REVERSAL",
-    "message": "RSI oversold reversal: RSI=29.7 turning up",
-    "date": "2026-10-20",
-    "time": "01:16:38"
-  },
-  {
-    "ticker": "NVDA",
-    "signal_type": "MACD_BULLISH_CROSS",
-    "message": "MACD bullish crossover on 5-min chart",
-    "date": "2026-10-20",
-    "time": "17:37:59"
-  },
-  {
-    "ticker": "EOS.AX",
-    "signal_type": "MACD_BULLISH_CROSS",
-    "message": "MACD bullish crossover on 5-min chart",
-    "date": "2026-10-20",
-    "time": "23:32:41"
-  },
-  {
     "ticker": "TOR.AX",
     "signal_type": "MACD_DEATH_CROSS",
     "message": "MACD death cross on 5-min chart",
@@ -3498,5 +3442,61 @@
     "message": "Gap down -5.38% \u2014 possible reversal opportunity OR continued sell",
     "date": "2026-12-23",
     "time": "19:24:17"
+  },
+  {
+    "ticker": "TOR.AX",
+    "signal_type": "VOLUME_BREAKOUT_UP",
+    "message": "Volume spike 2.14x avg + price +4.35%",
+    "date": "2026-12-23",
+    "time": "23:47:33"
+  },
+  {
+    "ticker": "TOR.AX",
+    "signal_type": "INTRADAY_BREAKOUT",
+    "message": "Breaking above 20-bar intraday high ($0.115)",
+    "date": "2026-12-23",
+    "time": "23:47:33"
+  },
+  {
+    "ticker": "TOR.AX",
+    "signal_type": "GAP_UP",
+    "message": "Gap up +4.35% from previous close",
+    "date": "2026-12-23",
+    "time": "23:47:33"
+  },
+  {
+    "ticker": "IPX.AX",
+    "signal_type": "RSI_OVERSOLD_REVERSAL",
+    "message": "RSI oversold reversal: RSI=31.9 turning up",
+    "date": "2026-12-23",
+    "time": "23:47:34"
+  },
+  {
+    "ticker": "IPX.AX",
+    "signal_type": "GAP_DOWN",
+    "message": "Gap down -3.86% \u2014 possible reversal opportunity OR continued sell",
+    "date": "2026-12-23",
+    "time": "23:47:34"
+  },
+  {
+    "ticker": "NDQ.AX",
+    "signal_type": "RSI_OVERBOUGHT",
+    "message": "RSI overbought: RSI=86.1 \u2014 consider taking profit",
+    "date": "2026-12-23",
+    "time": "23:47:40"
+  },
+  {
+    "ticker": "VTEK.AX",
+    "signal_type": "RSI_OVERBOUGHT",
+    "message": "RSI overbought: RSI=76.1 \u2014 consider taking profit",
+    "date": "2026-12-23",
+    "time": "23:47:41"
+  },
+  {
+    "ticker": "VGS.AX",
+    "signal_type": "RSI_OVERBOUGHT",
+    "message": "RSI overbought: RSI=88.5 \u2014 consider taking profit",
+    "date": "2026-12-23",
+    "time": "23:47:41"
   }
 ]
