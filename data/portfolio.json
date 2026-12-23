@@ -2938,9 +2938,46 @@
         "entered_score": 84,
         "entered_reward_risk": 2.0
       }
+    },
+    {
+      "ticker": "AMP.AX",
+      "shares": 421.9401,
+      "buy_price": 2.17,
+      "buy_date": "2026-12-23",
+      "signal": "CYCLE_BUY",
+      "reason": "90% confirmation: close above HCH resistance + 10D SMA, no trendline break; RIGHT-translated cycle (Daily Cycle #1 of IC)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 1.933,
+      "target_price": 2.1807,
+      "meta": {
+        "strategy": "cycle_trading",
+        "entry_zone": "CONFIRMED_ABOVE_IC_RESISTANCE",
+        "sector": "Financial Services",
+        "entered_dc_num": 2,
+        "entered_score": 80
+      }
+    },
+    {
+      "ticker": "ILU.AX",
+      "shares": 183.487,
+      "buy_price": 6.53,
+      "buy_date": "2026-12-23",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 8 bars; Breakout above 20-bar high ($6.43)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 5.985,
+      "target_price": 7.79,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Basic Materials",
+        "entered_score": 89,
+        "entered_reward_risk": 2.31
+      }
     }
   ],
   "cash_balance": 10000,
-  "paper_cash": 10432.157342803506,
+  "paper_cash": 8318.377215803506,
   "notes": "Add your holdings in this format: {ticker, shares, buy_price, buy_date, exchange}"
 }

@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-22T17:17:53",
+  "generated_at": "2026-12-23T16:55:50",
   "watchlist_count": 33,
   "candidates": [
     {
-      "ticker": "PNV.AX",
-      "name": "PolyNovo Limited",
-      "price": 0.92,
-      "sector": "Healthcare",
-      "zen_score": 86,
+      "ticker": "ILU.AX",
+      "name": "Iluka Resources Limited",
+      "price": 6.53,
+      "sector": "Basic Materials",
+      "zen_score": 89,
       "trend": {
         "direction": "BULLISH",
-        "consecutive_bars": 6,
+        "consecutive_bars": 8,
         "last_bullish": true
       },
       "breakout": {
         "bullish_breakout": true,
         "bearish_breakout": false,
-        "resistance": 0.915,
-        "support": 0.785
+        "resistance": 6.43,
+        "support": 5.17
       },
-      "stop_price": 0.8482,
-      "target_price": 1.0636,
-      "reward_risk": 2.0,
-      "position_size": 1281.34,
+      "stop_price": 5.985,
+      "target_price": 7.79,
+      "reward_risk": 2.31,
+      "position_size": 1198.17,
       "already_held_real": false,
       "cooldown_days_remaining": 0,
       "reasons": [
-        "Heiken-Ashi trend BULLISH for 6 bars",
-        "Breakout above 20-bar high ($0.915)",
-        "Reward:risk 2.0:1 (meets 2.0:1 minimum)"
+        "Heiken-Ashi trend BULLISH for 8 bars",
+        "Breakout above 20-bar high ($6.43)",
+        "Reward:risk 2.31:1 (meets 2.0:1 minimum)"
       ],
       "rank": 1,
       "paper_trade_status": "OPENED_THIS_RUN"
     },
     {
-      "ticker": "CU6.AX",
-      "name": "Clarity Pharmaceuticals Ltd",
-      "price": 2.12,
-      "sector": "Healthcare",
+      "ticker": "AMP.AX",
+      "name": "AMP Limited",
+      "price": 2.17,
+      "sector": "Financial Services",
       "zen_score": 85,
       "trend": {
         "direction": "BULLISH",
@@ -47,56 +47,44 @@
       "breakout": {
         "bullish_breakout": true,
         "bearish_breakout": false,
-        "resistance": 2.09,
-        "support": 1.56
-      },
-      "stop_price": 1.8711,
-      "target_price": 2.65,
-      "reward_risk": 2.13,
-      "position_size": 851.75,
-      "already_held_real": true,
-      "cooldown_days_remaining": 0,
-      "reasons": [
-        "Heiken-Ashi trend BULLISH for 5 bars",
-        "Breakout above 20-bar high ($2.09)",
-        "Reward:risk 2.13:1 (meets 2.0:1 minimum)"
-      ],
-      "rank": 2,
-      "paper_trade_status": "SKIPPED_ALREADY_HELD_REAL"
-    },
-    {
-      "ticker": "AMP.AX",
-      "name": "AMP Limited",
-      "price": 2.15,
-      "sector": "Financial Services",
-      "zen_score": 84,
-      "trend": {
-        "direction": "BULLISH",
-        "consecutive_bars": 4,
-        "last_bullish": true
-      },
-      "breakout": {
-        "bullish_breakout": true,
-        "bearish_breakout": false,
-        "resistance": 2.14,
+        "resistance": 2.165,
         "support": 1.99
       },
-      "stop_price": 2.04,
-      "target_price": 2.37,
+      "stop_price": 2.06,
+      "target_price": 2.39,
       "reward_risk": 2.0,
-      "position_size": 1954.55,
+      "position_size": 1972.73,
       "already_held_real": false,
       "cooldown_days_remaining": 0,
       "reasons": [
-        "Heiken-Ashi trend BULLISH for 4 bars",
-        "Breakout above 20-bar high ($2.14)",
+        "Heiken-Ashi trend BULLISH for 5 bars",
+        "Breakout above 20-bar high ($2.165)",
         "Reward:risk 2.0:1 (meets 2.0:1 minimum)"
       ],
-      "rank": 3,
-      "paper_trade_status": "OPENED_THIS_RUN"
+      "rank": 2,
+      "paper_trade_status": "ALREADY_OPEN"
     }
   ],
-  "avoid_alerts": [],
+  "avoid_alerts": [
+    {
+      "ticker": "NST.AX",
+      "name": "Northern Star Resources Limited",
+      "price": 22.31,
+      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
+    },
+    {
+      "ticker": "GMD.AX",
+      "name": "Genesis Minerals Limited",
+      "price": 7.61,
+      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
+    },
+    {
+      "ticker": "SS1.AX",
+      "name": "Sun Silver Limited",
+      "price": 0.7,
+      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
+    }
+  ],
   "open_trades": [
     {
       "ticker": "CAR.AX",
@@ -115,7 +103,7 @@
         "entered_score": 86,
         "entered_reward_risk": 2.0
       },
-      "_current_price": 28.23
+      "_current_price": 28.41
     },
     {
       "ticker": "PNV.AX",
@@ -134,7 +122,7 @@
         "entered_score": 86,
         "entered_reward_risk": 2.0
       },
-      "_current_price": 0.92
+      "_current_price": 0.9
     },
     {
       "ticker": "AMP.AX",
@@ -153,7 +141,26 @@
         "entered_score": 84,
         "entered_reward_risk": 2.0
       },
-      "_current_price": 2.15
+      "_current_price": 2.17
+    },
+    {
+      "ticker": "ILU.AX",
+      "shares": 183.487,
+      "buy_price": 6.53,
+      "buy_date": "2026-12-23",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 8 bars; Breakout above 20-bar high ($6.43)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 5.985,
+      "target_price": 7.79,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Basic Materials",
+        "entered_score": 89,
+        "entered_reward_risk": 2.31
+      },
+      "_current_price": 6.53
     }
   ],
   "closed_trades": [
@@ -390,9 +397,9 @@
   ],
   "drawdown": {
     "realized_pnl": -231.29,
-    "unrealized_pnl": 50.85,
-    "total_pnl": -180.44,
-    "drawdown_pct": 1.8,
+    "unrealized_pnl": 54.26,
+    "total_pnl": -177.03,
+    "drawdown_pct": 1.77,
     "halted": false
   },
   "macro_zone": "SELECTIVE",
@@ -401,22 +408,13 @@
     "closed": [],
     "opened": [
       {
-        "ticker": "PNV.AX",
-        "entry_price": 0.92,
-        "shares": 1392.7609,
-        "position_cost": 1281.34,
-        "sector": "Healthcare",
-        "stop_price": 0.8482,
-        "target_price": 1.0636
-      },
-      {
-        "ticker": "AMP.AX",
-        "entry_price": 2.15,
-        "shares": 909.093,
-        "position_cost": 1954.55,
-        "sector": "Financial Services",
-        "stop_price": 2.04,
-        "target_price": 2.37
+        "ticker": "ILU.AX",
+        "entry_price": 6.53,
+        "shares": 183.487,
+        "position_cost": 1198.17,
+        "sector": "Basic Materials",
+        "stop_price": 5.985,
+        "target_price": 7.79
       }
     ]
   }
