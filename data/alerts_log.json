@@ -1,19 +1,5 @@
 [
   {
-    "ticker": "IPX.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -4.9% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-20",
-    "time": "01:16:30"
-  },
-  {
-    "ticker": "GMD.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -3.55% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-20",
-    "time": "01:16:31"
-  },
-  {
     "ticker": "CU6.AX",
     "signal_type": "MACD_BULLISH_CROSS",
     "message": "MACD bullish crossover on 5-min chart",
@@ -3498,5 +3484,19 @@
     "message": "Gap up +3.48% from previous close",
     "date": "2026-12-23",
     "time": "04:47:42"
+  },
+  {
+    "ticker": "NVDA",
+    "signal_type": "VOLUME_SELLOFF",
+    "message": "Volume spike 15.2x avg + price -2.0% \u2014 selling pressure",
+    "date": "2026-12-23",
+    "time": "19:24:17"
+  },
+  {
+    "ticker": "AMD",
+    "signal_type": "GAP_DOWN",
+    "message": "Gap down -5.38% \u2014 possible reversal opportunity OR continued sell",
+    "date": "2026-12-23",
+    "time": "19:24:17"
   }
 ]
