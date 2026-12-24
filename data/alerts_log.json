@@ -1,19 +1,5 @@
 [
   {
-    "ticker": "NXT.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -38.34% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-21",
-    "time": "02:00:47"
-  },
-  {
-    "ticker": "GWA.AX",
-    "signal_type": "VOLUME_SELLOFF",
-    "message": "Volume spike 2.69x avg + price -1.96% \u2014 selling pressure",
-    "date": "2026-10-21",
-    "time": "02:00:48"
-  },
-  {
     "ticker": "MMI.AX",
     "signal_type": "GAP_DOWN",
     "message": "Gap down -3.05% \u2014 possible reversal opportunity OR continued sell",
@@ -3498,5 +3484,19 @@
     "message": "MACD bullish crossover on 5-min chart",
     "date": "2026-12-24",
     "time": "04:09:46"
+  },
+  {
+    "ticker": "AAPL",
+    "signal_type": "MACD_BULLISH_CROSS",
+    "message": "MACD bullish crossover on 5-min chart",
+    "date": "2026-12-24",
+    "time": "19:19:31"
+  },
+  {
+    "ticker": "AMD",
+    "signal_type": "RSI_OVERSOLD_REVERSAL",
+    "message": "RSI oversold reversal: RSI=26.0 turning up",
+    "date": "2026-12-24",
+    "time": "19:19:32"
   }
 ]
