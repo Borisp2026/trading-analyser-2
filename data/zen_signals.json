@@ -1,90 +1,8 @@
 {
-  "generated_at": "2026-12-23T16:55:50",
+  "generated_at": "2026-12-24T16:54:34",
   "watchlist_count": 33,
-  "candidates": [
-    {
-      "ticker": "ILU.AX",
-      "name": "Iluka Resources Limited",
-      "price": 6.53,
-      "sector": "Basic Materials",
-      "zen_score": 89,
-      "trend": {
-        "direction": "BULLISH",
-        "consecutive_bars": 8,
-        "last_bullish": true
-      },
-      "breakout": {
-        "bullish_breakout": true,
-        "bearish_breakout": false,
-        "resistance": 6.43,
-        "support": 5.17
-      },
-      "stop_price": 5.985,
-      "target_price": 7.79,
-      "reward_risk": 2.31,
-      "position_size": 1198.17,
-      "already_held_real": false,
-      "cooldown_days_remaining": 0,
-      "reasons": [
-        "Heiken-Ashi trend BULLISH for 8 bars",
-        "Breakout above 20-bar high ($6.43)",
-        "Reward:risk 2.31:1 (meets 2.0:1 minimum)"
-      ],
-      "rank": 1,
-      "paper_trade_status": "OPENED_THIS_RUN"
-    },
-    {
-      "ticker": "AMP.AX",
-      "name": "AMP Limited",
-      "price": 2.17,
-      "sector": "Financial Services",
-      "zen_score": 85,
-      "trend": {
-        "direction": "BULLISH",
-        "consecutive_bars": 5,
-        "last_bullish": true
-      },
-      "breakout": {
-        "bullish_breakout": true,
-        "bearish_breakout": false,
-        "resistance": 2.165,
-        "support": 1.99
-      },
-      "stop_price": 2.06,
-      "target_price": 2.39,
-      "reward_risk": 2.0,
-      "position_size": 1972.73,
-      "already_held_real": false,
-      "cooldown_days_remaining": 0,
-      "reasons": [
-        "Heiken-Ashi trend BULLISH for 5 bars",
-        "Breakout above 20-bar high ($2.165)",
-        "Reward:risk 2.0:1 (meets 2.0:1 minimum)"
-      ],
-      "rank": 2,
-      "paper_trade_status": "ALREADY_OPEN"
-    }
-  ],
-  "avoid_alerts": [
-    {
-      "ticker": "NST.AX",
-      "name": "Northern Star Resources Limited",
-      "price": 22.31,
-      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
-    },
-    {
-      "ticker": "GMD.AX",
-      "name": "Genesis Minerals Limited",
-      "price": 7.61,
-      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
-    },
-    {
-      "ticker": "SS1.AX",
-      "name": "Sun Silver Limited",
-      "price": 0.7,
-      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
-    }
-  ],
+  "candidates": [],
+  "avoid_alerts": [],
   "open_trades": [
     {
       "ticker": "CAR.AX",
@@ -103,26 +21,7 @@
         "entered_score": 86,
         "entered_reward_risk": 2.0
       },
-      "_current_price": 28.41
-    },
-    {
-      "ticker": "PNV.AX",
-      "shares": 1392.7609,
-      "buy_price": 0.92,
-      "buy_date": "2026-12-22",
-      "signal": "ZEN_BUY",
-      "reason": "Heiken-Ashi trend BULLISH for 6 bars; Breakout above 20-bar high ($0.915)",
-      "status": "open",
-      "type": "paper",
-      "stop_price": 0.8482,
-      "target_price": 1.0636,
-      "meta": {
-        "strategy": "zen_trading",
-        "sector": "Healthcare",
-        "entered_score": 86,
-        "entered_reward_risk": 2.0
-      },
-      "_current_price": 0.9
+      "_current_price": 28.49
     },
     {
       "ticker": "AMP.AX",
@@ -141,7 +40,7 @@
         "entered_score": 84,
         "entered_reward_risk": 2.0
       },
-      "_current_price": 2.17
+      "_current_price": 2.18
     },
     {
       "ticker": "ILU.AX",
@@ -160,33 +59,10 @@
         "entered_score": 89,
         "entered_reward_risk": 2.31
       },
-      "_current_price": 6.53
+      "_current_price": 6.38
     }
   ],
   "closed_trades": [
-    {
-      "ticker": "GWA.AX",
-      "shares": 897.6651,
-      "buy_price": 2.12,
-      "buy_date": "2026-11-06",
-      "signal": "ZEN_BUY",
-      "reason": "Heiken-Ashi trend BULLISH for 6 bars; Breakout above 20-bar high ($2.1)",
-      "status": "closed",
-      "type": "paper",
-      "stop_price": 2.0086,
-      "target_price": 2.3428,
-      "meta": {
-        "strategy": "zen_trading",
-        "sector": "Industrials",
-        "entered_score": 86,
-        "entered_reward_risk": 2.0
-      },
-      "sell_price": 2.09,
-      "sell_date": "2026-11-13",
-      "pnl": -26.93,
-      "pnl_pct": -1.42,
-      "close_reason": "TREND_REVERSAL"
-    },
     {
       "ticker": "IOZ.AX",
       "shares": 54.6448,
@@ -393,29 +269,48 @@
       "pnl": -68.0,
       "pnl_pct": -5.75,
       "close_reason": "TREND_REVERSAL"
+    },
+    {
+      "ticker": "PNV.AX",
+      "shares": 1392.7609,
+      "buy_price": 0.92,
+      "buy_date": "2026-12-22",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 6 bars; Breakout above 20-bar high ($0.915)",
+      "status": "closed",
+      "type": "paper",
+      "stop_price": 0.8482,
+      "target_price": 1.0636,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Healthcare",
+        "entered_score": 86,
+        "entered_reward_risk": 2.0
+      },
+      "sell_price": 0.85,
+      "sell_date": "2026-12-24",
+      "pnl": -97.49,
+      "pnl_pct": -7.61,
+      "close_reason": "TREND_REVERSAL"
     }
   ],
   "drawdown": {
-    "realized_pnl": -231.29,
-    "unrealized_pnl": 54.26,
-    "total_pnl": -177.03,
-    "drawdown_pct": 1.77,
+    "realized_pnl": -328.78,
+    "unrealized_pnl": 69.49,
+    "total_pnl": -259.29,
+    "drawdown_pct": 2.59,
     "halted": false
   },
   "macro_zone": "SELECTIVE",
   "macro_halted": false,
   "actions_this_run": {
-    "closed": [],
-    "opened": [
+    "closed": [
       {
-        "ticker": "ILU.AX",
-        "entry_price": 6.53,
-        "shares": 183.487,
-        "position_cost": 1198.17,
-        "sector": "Basic Materials",
-        "stop_price": 5.985,
-        "target_price": 7.79
+        "ticker": "PNV.AX",
+        "reason": "TREND_REVERSAL",
+        "exit_price": 0.85
       }
-    ]
+    ],
+    "opened": []
   }
 }

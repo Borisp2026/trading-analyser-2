@@ -2910,7 +2910,7 @@
       "buy_date": "2026-12-22",
       "signal": "ZEN_BUY",
       "reason": "Heiken-Ashi trend BULLISH for 6 bars; Breakout above 20-bar high ($0.915)",
-      "status": "open",
+      "status": "closed",
       "type": "paper",
       "stop_price": 0.8482,
       "target_price": 1.0636,
@@ -2919,7 +2919,12 @@
         "sector": "Healthcare",
         "entered_score": 86,
         "entered_reward_risk": 2.0
-      }
+      },
+      "sell_price": 0.85,
+      "sell_date": "2026-12-24",
+      "pnl": -97.49,
+      "pnl_pct": -7.61,
+      "close_reason": "TREND_REVERSAL"
     },
     {
       "ticker": "AMP.AX",
@@ -2978,6 +2983,6 @@
     }
   ],
   "cash_balance": 10000,
-  "paper_cash": 8318.377215803506,
+  "paper_cash": 9502.223980803506,
   "notes": "Add your holdings in this format: {ticker, shares, buy_price, buy_date, exchange}"
 }
