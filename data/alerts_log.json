@@ -1,12 +1,5 @@
 [
   {
-    "ticker": "MMI.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -3.05% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-21",
-    "time": "02:00:48"
-  },
-  {
     "ticker": "NST.AX",
     "signal_type": "GAP_UP",
     "message": "Gap up +3.74% from previous close",
@@ -3498,5 +3491,12 @@
     "message": "RSI oversold reversal: RSI=26.0 turning up",
     "date": "2026-12-24",
     "time": "19:19:32"
+  },
+  {
+    "ticker": "EOS.AX",
+    "signal_type": "VOLUME_SELLOFF",
+    "message": "Volume spike 8.03x avg + price -4.45% \u2014 selling pressure",
+    "date": "2026-12-24",
+    "time": "23:39:15"
   }
 ]
