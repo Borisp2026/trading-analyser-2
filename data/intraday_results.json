@@ -5677,21 +5677,21 @@
       "ticker": "AAPL",
       "date": "2026-12-24",
       "open": 343.62,
-      "high": 345.16,
+      "high": 345.83,
       "low": 342.6,
-      "close": 344.72,
-      "volume": 12129970,
+      "close": 345.74,
+      "volume": 8862899,
       "yesterday_close": 342.34,
       "gap_pct": 0.37,
       "gap_type": "FLAT",
-      "vwap": 344.443,
+      "vwap": 344.616,
       "vs_vwap": "ABOVE",
-      "rsi_15m": 50.0,
-      "momentum_pct": 0.32,
+      "rsi_15m": null,
+      "momentum_pct": 0.62,
       "signal": "WATCH",
       "score": 60,
       "reasons": [
-        "Price above VWAP $344.443"
+        "Price above VWAP $344.616"
       ],
       "candles": [
         {
@@ -5762,7 +5762,35 @@
           "open": 344.78,
           "high": 344.83,
           "low": 344.54,
-          "close": 344.72
+          "close": 344.64
+        },
+        {
+          "time": 1798131600,
+          "open": 344.65,
+          "high": 344.92,
+          "low": 344.65,
+          "close": 344.79
+        },
+        {
+          "time": 1798132500,
+          "open": 344.785,
+          "high": 345.1,
+          "low": 344.785,
+          "close": 344.97
+        },
+        {
+          "time": 1798133400,
+          "open": 344.96,
+          "high": 345.03,
+          "low": 344.46,
+          "close": 344.85
+        },
+        {
+          "time": 1798134300,
+          "open": 344.86,
+          "high": 345.83,
+          "low": 344.75,
+          "close": 345.74
         }
       ],
       "vwap_line": [
@@ -5780,31 +5808,47 @@
         },
         {
           "time": 1798125300,
-          "value": 344.18
+          "value": 343.846
         },
         {
           "time": 1798126200,
-          "value": 344.211
+          "value": 343.945
         },
         {
           "time": 1798127100,
-          "value": 344.268
+          "value": 344.084
         },
         {
           "time": 1798128000,
-          "value": 344.409
+          "value": 344.139
         },
         {
           "time": 1798128900,
-          "value": 344.424
+          "value": 344.194
         },
         {
           "time": 1798129800,
-          "value": 344.438
+          "value": 344.245
         },
         {
           "time": 1798130700,
-          "value": 344.443
+          "value": 344.272
+        },
+        {
+          "time": 1798131600,
+          "value": 344.304
+        },
+        {
+          "time": 1798132500,
+          "value": 344.359
+        },
+        {
+          "time": 1798133400,
+          "value": 344.391
+        },
+        {
+          "time": 1798134300,
+          "value": 344.616
         }
       ],
       "error": null
@@ -5813,21 +5857,21 @@
       "ticker": "MSFT",
       "date": "2026-12-24",
       "open": 464.74,
-      "high": 465.98,
+      "high": 466.84,
       "low": 462.58,
-      "close": 464.41,
-      "volume": 3169275,
+      "close": 466.81,
+      "volume": 5000331,
       "yesterday_close": 460.1,
       "gap_pct": 1.01,
       "gap_type": "GAP UP",
-      "vwap": 464.035,
+      "vwap": 464.462,
       "vs_vwap": "ABOVE",
-      "rsi_15m": 50.0,
-      "momentum_pct": -0.07,
+      "rsi_15m": null,
+      "momentum_pct": 0.45,
       "signal": "DAY BUY",
       "score": 70,
       "reasons": [
-        "Price above VWAP $464.035",
+        "Price above VWAP $464.462",
         "Gap up +1.0% from prev close"
       ],
       "candles": [
@@ -5899,7 +5943,35 @@
           "open": 464.15,
           "high": 464.5,
           "low": 463.97,
-          "close": 464.41
+          "close": 464.28
+        },
+        {
+          "time": 1798131600,
+          "open": 464.31,
+          "high": 464.8,
+          "low": 463.56,
+          "close": 463.725
+        },
+        {
+          "time": 1798132500,
+          "open": 463.77,
+          "high": 464.46,
+          "low": 463.7,
+          "close": 463.93
+        },
+        {
+          "time": 1798133400,
+          "open": 463.93,
+          "high": 464.39,
+          "low": 463.45,
+          "close": 464.39
+        },
+        {
+          "time": 1798134300,
+          "open": 464.35,
+          "high": 466.84,
+          "low": 464.29,
+          "close": 466.81
         }
       ],
       "vwap_line": [
@@ -5941,7 +6013,23 @@
         },
         {
           "time": 1798130700,
-          "value": 464.035
+          "value": 464.037
+        },
+        {
+          "time": 1798131600,
+          "value": 464.036
+        },
+        {
+          "time": 1798132500,
+          "value": 464.036
+        },
+        {
+          "time": 1798133400,
+          "value": 464.039
+        },
+        {
+          "time": 1798134300,
+          "value": 464.462
         }
       ],
       "error": null
@@ -5952,20 +6040,20 @@
       "open": 140.03,
       "high": 143.568,
       "low": 139.885,
-      "close": 142.485,
-      "volume": 188989683,
+      "close": 141.83,
+      "volume": 123936026,
       "yesterday_close": 140.72,
       "gap_pct": -0.49,
       "gap_type": "FLAT",
-      "vwap": 142.449,
-      "vs_vwap": "ABOVE",
-      "rsi_15m": 50.0,
-      "momentum_pct": 1.75,
-      "signal": "DAY BUY",
-      "score": 70,
+      "vwap": 142.344,
+      "vs_vwap": "BELOW",
+      "rsi_15m": null,
+      "momentum_pct": 1.29,
+      "signal": "NEUTRAL",
+      "score": 50,
       "reasons": [
-        "Price above VWAP $142.449",
-        "Strong momentum +1.8% today"
+        "Price below VWAP $142.344",
+        "Strong momentum +1.3% today"
       ],
       "candles": [
         {
@@ -6036,7 +6124,35 @@
           "open": 142.27,
           "high": 142.58,
           "low": 141.96,
-          "close": 142.485
+          "close": 142.465
+        },
+        {
+          "time": 1798131600,
+          "open": 142.47,
+          "high": 142.78,
+          "low": 142.2,
+          "close": 142.37
+        },
+        {
+          "time": 1798132500,
+          "open": 142.369,
+          "high": 142.54,
+          "low": 142.29,
+          "close": 142.37
+        },
+        {
+          "time": 1798133400,
+          "open": 142.37,
+          "high": 142.379,
+          "low": 141.23,
+          "close": 141.46
+        },
+        {
+          "time": 1798134300,
+          "open": 141.45,
+          "high": 141.9,
+          "low": 141.09,
+          "close": 141.83
         }
       ],
       "vwap_line": [
@@ -6046,39 +6162,55 @@
         },
         {
           "time": 1798123500,
-          "value": 142.22
+          "value": 142.262
         },
         {
           "time": 1798124400,
-          "value": 142.482
+          "value": 142.332
         },
         {
           "time": 1798125300,
-          "value": 142.49
+          "value": 142.357
         },
         {
           "time": 1798126200,
-          "value": 142.401
+          "value": 142.347
         },
         {
           "time": 1798127100,
-          "value": 142.404
+          "value": 142.356
         },
         {
           "time": 1798128000,
-          "value": 142.421
+          "value": 142.396
         },
         {
           "time": 1798128900,
-          "value": 142.441
+          "value": 142.439
         },
         {
           "time": 1798129800,
-          "value": 142.451
+          "value": 142.457
         },
         {
           "time": 1798130700,
-          "value": 142.449
+          "value": 142.452
+        },
+        {
+          "time": 1798131600,
+          "value": 142.451
+        },
+        {
+          "time": 1798132500,
+          "value": 142.45
+        },
+        {
+          "time": 1798133400,
+          "value": 142.406
+        },
+        {
+          "time": 1798134300,
+          "value": 142.344
         }
       ],
       "error": null
@@ -6088,20 +6220,20 @@
       "date": "2026-12-24",
       "open": 484.44,
       "high": 492.169,
-      "low": 481.76,
-      "close": 486.78,
-      "volume": 5592539,
+      "low": 478.03,
+      "close": 481.12,
+      "volume": 7836409,
       "yesterday_close": 487.37,
       "gap_pct": -0.6,
       "gap_type": "GAP DOWN",
-      "vwap": 488.478,
+      "vwap": 486.927,
       "vs_vwap": "BELOW",
-      "rsi_15m": 50.0,
-      "momentum_pct": 0.48,
+      "rsi_15m": null,
+      "momentum_pct": -0.69,
       "signal": "AVOID",
       "score": 30,
       "reasons": [
-        "Price below VWAP $488.478",
+        "Price below VWAP $486.927",
         "Gap down -0.6% from prev close"
       ],
       "candles": [
@@ -6173,7 +6305,35 @@
           "open": 486.82,
           "high": 487.298,
           "low": 486.39,
-          "close": 486.78
+          "close": 487.0
+        },
+        {
+          "time": 1798131600,
+          "open": 487.0,
+          "high": 488.1,
+          "low": 485.9,
+          "close": 486.4
+        },
+        {
+          "time": 1798132500,
+          "open": 486.485,
+          "high": 486.79,
+          "low": 485.9,
+          "close": 486.47
+        },
+        {
+          "time": 1798133400,
+          "open": 486.445,
+          "high": 486.445,
+          "low": 482.01,
+          "close": 482.52
+        },
+        {
+          "time": 1798134300,
+          "open": 482.41,
+          "high": 483.037,
+          "low": 478.03,
+          "close": 481.12
         }
       ],
       "vwap_line": [
@@ -6215,7 +6375,23 @@
         },
         {
           "time": 1798130700,
-          "value": 488.478
+          "value": 488.454
+        },
+        {
+          "time": 1798131600,
+          "value": 488.36
+        },
+        {
+          "time": 1798132500,
+          "value": 488.292
+        },
+        {
+          "time": 1798133400,
+          "value": 487.975
+        },
+        {
+          "time": 1798134300,
+          "value": 486.927
         }
       ],
       "error": null
@@ -6225,22 +6401,22 @@
       "date": "2026-12-24",
       "open": 399.0,
       "high": 399.41,
-      "low": 393.03,
-      "close": 394.71,
-      "volume": 28235817,
+      "low": 393.0,
+      "close": 393.37,
+      "volume": 12049268,
       "yesterday_close": 393.96,
       "gap_pct": 1.28,
       "gap_type": "GAP UP",
-      "vwap": 394.927,
+      "vwap": 394.96,
       "vs_vwap": "BELOW",
-      "rsi_15m": 50.0,
-      "momentum_pct": -1.08,
+      "rsi_15m": null,
+      "momentum_pct": -1.41,
       "signal": "NEUTRAL",
       "score": 40,
       "reasons": [
-        "Price below VWAP $394.927",
+        "Price below VWAP $394.960",
         "Gap up +1.3% from prev close",
-        "Weak momentum -1.1% today"
+        "Weak momentum -1.4% today"
       ],
       "candles": [
         {
@@ -6311,7 +6487,35 @@
           "open": 394.415,
           "high": 394.92,
           "low": 394.12,
-          "close": 394.71
+          "close": 394.4
+        },
+        {
+          "time": 1798131600,
+          "open": 394.445,
+          "high": 394.96,
+          "low": 393.99,
+          "close": 394.795
+        },
+        {
+          "time": 1798132500,
+          "open": 394.78,
+          "high": 395.359,
+          "low": 394.45,
+          "close": 395.18
+        },
+        {
+          "time": 1798133400,
+          "open": 395.14,
+          "high": 395.176,
+          "low": 393.17,
+          "close": 393.42
+        },
+        {
+          "time": 1798134300,
+          "open": 393.41,
+          "high": 394.51,
+          "low": 393.0,
+          "close": 393.37
         }
       ],
       "vwap_line": [
@@ -6321,39 +6525,55 @@
         },
         {
           "time": 1798123500,
-          "value": 395.866
+          "value": 395.776
         },
         {
           "time": 1798124400,
-          "value": 395.835
+          "value": 395.741
         },
         {
           "time": 1798125300,
-          "value": 395.802
+          "value": 395.701
         },
         {
           "time": 1798126200,
-          "value": 395.225
+          "value": 395.554
         },
         {
           "time": 1798127100,
-          "value": 395.155
+          "value": 395.362
         },
         {
           "time": 1798128000,
-          "value": 395.12
+          "value": 395.269
         },
         {
           "time": 1798128900,
-          "value": 395.108
+          "value": 395.235
         },
         {
           "time": 1798129800,
-          "value": 394.929
+          "value": 395.212
         },
         {
           "time": 1798130700,
-          "value": 394.927
+          "value": 395.186
+        },
+        {
+          "time": 1798131600,
+          "value": 395.161
+        },
+        {
+          "time": 1798132500,
+          "value": 395.155
+        },
+        {
+          "time": 1798133400,
+          "value": 395.085
+        },
+        {
+          "time": 1798134300,
+          "value": 394.96
         }
       ],
       "error": null
@@ -7677,7 +7897,7 @@
       "error": null
     }
   ],
-  "scanned_at": "2026-12-24T16:54:52.528189",
+  "scanned_at": "2026-12-25T16:55:56.788231",
   "total_scanned": 38,
   "results_count": 38
 }

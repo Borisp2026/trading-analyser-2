@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:54:33",
+  "generated_at": "2026-12-25T16:55:37",
   "watchlist_count": 33,
   "candidates": [
     {
@@ -720,7 +720,7 @@
     {
       "ticker": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 394.68,
+      "price": 393.52,
       "type": "completed_cycle_failed",
       "dcl0_price": 343.6,
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
@@ -734,19 +734,19 @@
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
     },
     {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "price": 345.67,
+      "type": "completed_cycle_failed",
+      "dcl0_price": 323.2,
+      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
+    },
+    {
       "ticker": "PLS.AX",
       "name": "PLS Group Limited",
       "price": 2.84,
       "type": "completed_cycle_failed",
       "dcl0_price": 2.37,
-      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple Inc.",
-      "price": 344.715,
-      "type": "completed_cycle_failed",
-      "dcl0_price": 323.2,
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
     },
     {
@@ -763,14 +763,6 @@
       "price": 33.09,
       "type": "completed_cycle_failed",
       "dcl0_price": 29.3,
-      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
-    },
-    {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices, Inc.",
-      "price": 486.555,
-      "type": "completed_cycle_failed",
-      "dcl0_price": 370.4,
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
     },
     {
@@ -806,6 +798,14 @@
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
     },
     {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "price": 481.1,
+      "type": "completed_cycle_failed",
+      "dcl0_price": 370.4,
+      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
+    },
+    {
       "ticker": "TOR.AX",
       "name": "Torque Metals Limited",
       "price": 0.12,
@@ -820,14 +820,6 @@
       "type": "live_cycle_failing",
       "dcl0_price": 11.045,
       "detail": "Live cycle printed a lower low than its own DCL0 (-9.91% below)"
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft Corporation",
-      "price": 464.35,
-      "type": "completed_cycle_failed",
-      "dcl0_price": 418.67,
-      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
     },
     {
       "ticker": "AFG.AX",
@@ -854,9 +846,17 @@
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
     },
     {
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "price": 466.63,
+      "type": "completed_cycle_failed",
+      "dcl0_price": 418.67,
+      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
+    },
+    {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 142.49,
+      "price": 141.83,
       "type": "completed_cycle_failed",
       "dcl0_price": 118.25,
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
@@ -882,7 +882,7 @@
     {
       "ticker": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 394.68,
+      "price": 393.52,
       "dc_num_in_ic": 3,
       "detail": "Daily Cycle 3 of Intermediate Cycle \u2014 high-risk zone, no new longs"
     },
@@ -903,7 +903,7 @@
     {
       "ticker": "AAPL",
       "name": "Apple Inc.",
-      "price": 344.715,
+      "price": 345.67,
       "dc_num_in_ic": 5,
       "detail": "Daily Cycle 5 of Intermediate Cycle \u2014 high-risk zone, no new longs"
     },
@@ -922,13 +922,6 @@
       "detail": "Daily Cycle 5 of Intermediate Cycle \u2014 high-risk zone, no new longs"
     },
     {
-      "ticker": "MSFT",
-      "name": "Microsoft Corporation",
-      "price": 464.35,
-      "dc_num_in_ic": 4,
-      "detail": "Daily Cycle 4 of Intermediate Cycle \u2014 high-risk zone, no new longs"
-    },
-    {
       "ticker": "EOS.AX",
       "name": "Electro Optic Systems Holdings Limited",
       "price": 7.52,
@@ -943,9 +936,16 @@
       "detail": "Daily Cycle 11 of Intermediate Cycle \u2014 high-risk zone, no new longs"
     },
     {
+      "ticker": "MSFT",
+      "name": "Microsoft Corporation",
+      "price": 466.63,
+      "dc_num_in_ic": 4,
+      "detail": "Daily Cycle 4 of Intermediate Cycle \u2014 high-risk zone, no new longs"
+    },
+    {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 142.49,
+      "price": 141.83,
       "dc_num_in_ic": 4,
       "detail": "Daily Cycle 4 of Intermediate Cycle \u2014 high-risk zone, no new longs"
     }
@@ -2296,7 +2296,7 @@
     "drawdown_pct": 0.16,
     "halted": false
   },
-  "macro_zone": "SELECTIVE",
+  "macro_zone": "DEPLOY",
   "macro_halted": false,
   "actions_this_run": {
     "closed": [],
