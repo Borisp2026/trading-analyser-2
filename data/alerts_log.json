@@ -1,19 +1,5 @@
 [
   {
-    "ticker": "NXT.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -5.57% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-22",
-    "time": "23:47:03"
-  },
-  {
-    "ticker": "MMI.AX",
-    "signal_type": "RSI_OVERSOLD_REVERSAL",
-    "message": "RSI oversold reversal: RSI=28.3 turning up",
-    "date": "2026-10-22",
-    "time": "23:47:04"
-  },
-  {
     "ticker": "MMI.AX",
     "signal_type": "GAP_DOWN",
     "message": "Gap down -5.33% \u2014 possible reversal opportunity OR continued sell",
@@ -3498,5 +3484,19 @@
     "message": "MACD bullish crossover on 5-min chart",
     "date": "2026-12-28",
     "time": "03:56:05"
+  },
+  {
+    "ticker": "NWH.AX",
+    "signal_type": "MACD_DEATH_CROSS",
+    "message": "MACD death cross on 5-min chart",
+    "date": "2026-12-28",
+    "time": "23:07:06"
+  },
+  {
+    "ticker": "ILU.AX",
+    "signal_type": "MACD_BULLISH_CROSS",
+    "message": "MACD bullish crossover on 5-min chart",
+    "date": "2026-12-28",
+    "time": "23:07:07"
   }
 ]
