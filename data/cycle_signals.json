@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:55:37",
+  "generated_at": "2026-12-28T20:25:58",
   "watchlist_count": 33,
   "candidates": [
     {
@@ -613,8 +613,8 @@
         "target_price": 36.5339,
         "target_basis": "Prior Daily Cycle amplitude 6.7% projected from new DCL0",
         "prior_cycle_amplitude_pct": 6.7,
-        "bars_to_dc3_estimate": 62,
-        "est_date_dc3": "2027-03-22"
+        "bars_to_dc3_estimate": 61,
+        "est_date_dc3": "2027-03-19"
       },
       "stop_price": 34.1922,
       "position_size": 1761.59,
@@ -639,7 +639,7 @@
           },
           {
             "date": "2026-12-24",
-            "price": 35.0812
+            "price": 35.1194
           }
         ],
         "daily_resistance_line": [
@@ -702,14 +702,6 @@
   ],
   "failed_cycle_alerts": [
     {
-      "ticker": "GWA.AX",
-      "name": "GWA Group Limited",
-      "price": 2.1,
-      "type": "live_cycle_failing",
-      "dcl0_price": 2.05,
-      "detail": "Live cycle printed a lower low than its own DCL0 (-1.46% below)"
-    },
-    {
       "ticker": "IOZ.AX",
       "name": "iShares Core S&P/ASX 200 ETF",
       "price": 36.25,
@@ -718,9 +710,17 @@
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
     },
     {
+      "ticker": "GWA.AX",
+      "name": "GWA Group Limited",
+      "price": 2.1,
+      "type": "live_cycle_failing",
+      "dcl0_price": 2.05,
+      "detail": "Live cycle printed a lower low than its own DCL0 (-1.46% below)"
+    },
+    {
       "ticker": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 393.52,
+      "price": 384.62,
       "type": "completed_cycle_failed",
       "dcl0_price": 343.6,
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
@@ -731,14 +731,6 @@
       "price": 0.18,
       "type": "completed_cycle_failed",
       "dcl0_price": 0.16,
-      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple Inc.",
-      "price": 345.67,
-      "type": "completed_cycle_failed",
-      "dcl0_price": 323.2,
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
     },
     {
@@ -798,14 +790,6 @@
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
     },
     {
-      "ticker": "AMD",
-      "name": "Advanced Micro Devices, Inc.",
-      "price": 481.1,
-      "type": "completed_cycle_failed",
-      "dcl0_price": 370.4,
-      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
-    },
-    {
       "ticker": "TOR.AX",
       "name": "Torque Metals Limited",
       "price": 0.12,
@@ -846,9 +830,17 @@
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
     },
     {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "price": 344.45,
+      "type": "completed_cycle_failed",
+      "dcl0_price": 323.2,
+      "detail": "Most recent completed cycle printed a lower low than its own DCL0"
+    },
+    {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 466.63,
+      "price": 464.58,
       "type": "completed_cycle_failed",
       "dcl0_price": 418.67,
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
@@ -856,7 +848,7 @@
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 141.83,
+      "price": 142.25,
       "type": "completed_cycle_failed",
       "dcl0_price": 118.25,
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
@@ -880,9 +872,16 @@
   ],
   "high_risk_alerts": [
     {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "price": 480.52,
+      "dc_num_in_ic": 3,
+      "detail": "Daily Cycle 3 of Intermediate Cycle \u2014 high-risk zone, no new longs"
+    },
+    {
       "ticker": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 393.52,
+      "price": 384.62,
       "dc_num_in_ic": 3,
       "detail": "Daily Cycle 3 of Intermediate Cycle \u2014 high-risk zone, no new longs"
     },
@@ -899,13 +898,6 @@
       "price": 6.38,
       "dc_num_in_ic": 3,
       "detail": "Daily Cycle 3 of Intermediate Cycle \u2014 high-risk zone, no new longs"
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple Inc.",
-      "price": 345.67,
-      "dc_num_in_ic": 5,
-      "detail": "Daily Cycle 5 of Intermediate Cycle \u2014 high-risk zone, no new longs"
     },
     {
       "ticker": "WDS.AX",
@@ -936,16 +928,23 @@
       "detail": "Daily Cycle 11 of Intermediate Cycle \u2014 high-risk zone, no new longs"
     },
     {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "price": 344.45,
+      "dc_num_in_ic": 5,
+      "detail": "Daily Cycle 5 of Intermediate Cycle \u2014 high-risk zone, no new longs"
+    },
+    {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 466.63,
+      "price": 464.58,
       "dc_num_in_ic": 4,
       "detail": "Daily Cycle 4 of Intermediate Cycle \u2014 high-risk zone, no new longs"
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 141.83,
+      "price": 142.25,
       "dc_num_in_ic": 4,
       "detail": "Daily Cycle 4 of Intermediate Cycle \u2014 high-risk zone, no new longs"
     }
@@ -1467,6 +1466,14 @@
           {
             "date": "2026-11-05",
             "price": 338.15
+          },
+          {
+            "date": "2026-12-11",
+            "price": 343.6
+          },
+          {
+            "date": "2026-12-28",
+            "price": 345.78
           }
         ],
         "intermediate_resistance_line": [
@@ -1501,6 +1508,10 @@
           "hch": {
             "date": "2026-12-03",
             "price": 430.5
+          },
+          "hcl": {
+            "date": "2026-12-11",
+            "price": 343.6
           },
           "dch": {
             "date": "2026-12-03",
@@ -1547,7 +1558,7 @@
           },
           {
             "date": "2026-12-24",
-            "price": 35.0812
+            "price": 35.1194
           }
         ],
         "daily_resistance_line": [
@@ -2100,30 +2111,14 @@
       "chart_overlay": {
         "daily_support_line": [
           {
-            "date": "2026-11-25",
-            "price": 370.4
-          },
-          {
-            "date": "2026-12-11",
-            "price": 402.69
-          },
-          {
-            "date": "2026-12-24",
-            "price": 429.1091
+            "date": "2026-12-22",
+            "price": 463.0
           }
         ],
         "daily_resistance_line": [
           {
-            "date": "2026-12-03",
-            "price": 492.77
-          },
-          {
-            "date": "2026-12-18",
-            "price": 515.64
-          },
-          {
             "date": "2026-12-24",
-            "price": 523.9564
+            "price": 492.17
           }
         ],
         "intermediate_support_line": [
@@ -2140,20 +2135,12 @@
         ],
         "daily_markers": {
           "dcl0": {
-            "date": "2026-11-25",
-            "price": 370.4
-          },
-          "hch": {
-            "date": "2026-12-03",
-            "price": 492.77
-          },
-          "hcl": {
-            "date": "2026-12-11",
-            "price": 402.69
+            "date": "2026-12-22",
+            "price": 463.0
           },
           "dch": {
-            "date": "2026-12-18",
-            "price": 515.64
+            "date": "2026-12-24",
+            "price": 492.17
           }
         },
         "intermediate_markers": {
