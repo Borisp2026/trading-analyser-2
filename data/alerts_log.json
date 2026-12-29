@@ -1,61 +1,5 @@
 [
   {
-    "ticker": "MMI.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -5.33% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-22",
-    "time": "23:47:04"
-  },
-  {
-    "ticker": "NWH.AX",
-    "signal_type": "RSI_OVERSOLD_REVERSAL",
-    "message": "RSI oversold reversal: RSI=23.1 turning up",
-    "date": "2026-10-22",
-    "time": "23:47:04"
-  },
-  {
-    "ticker": "ILU.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -3.08% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-22",
-    "time": "23:47:05"
-  },
-  {
-    "ticker": "TEA.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -5.34% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-22",
-    "time": "23:47:05"
-  },
-  {
-    "ticker": "CMM.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -4.83% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-22",
-    "time": "23:47:05"
-  },
-  {
-    "ticker": "PLS.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -4.21% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-22",
-    "time": "23:47:06"
-  },
-  {
-    "ticker": "SS1.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -3.18% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-22",
-    "time": "23:47:06"
-  },
-  {
-    "ticker": "WDS.AX",
-    "signal_type": "RSI_OVERSOLD_REVERSAL",
-    "message": "RSI oversold reversal: RSI=31.1 turning up",
-    "date": "2026-10-22",
-    "time": "23:47:06"
-  },
-  {
     "ticker": "STO.AX",
     "signal_type": "RSI_OVERSOLD_REVERSAL",
     "message": "RSI oversold reversal: RSI=15.1 turning up",
@@ -3498,5 +3442,61 @@
     "message": "MACD bullish crossover on 5-min chart",
     "date": "2026-12-28",
     "time": "23:07:07"
+  },
+  {
+    "ticker": "EOS.AX",
+    "signal_type": "GAP_UP",
+    "message": "Gap up +4.79% from previous close",
+    "date": "2026-12-29",
+    "time": "04:38:09"
+  },
+  {
+    "ticker": "IPX.AX",
+    "signal_type": "GAP_UP",
+    "message": "Gap up +3.97% from previous close",
+    "date": "2026-12-29",
+    "time": "04:38:10"
+  },
+  {
+    "ticker": "NXT.AX",
+    "signal_type": "RSI_OVERBOUGHT",
+    "message": "RSI overbought: RSI=68.4 \u2014 consider taking profit",
+    "date": "2026-12-29",
+    "time": "04:38:11"
+  },
+  {
+    "ticker": "APA.AX",
+    "signal_type": "GAP_UP",
+    "message": "Gap up +3.11% from previous close",
+    "date": "2026-12-29",
+    "time": "04:38:11"
+  },
+  {
+    "ticker": "MMI.AX",
+    "signal_type": "MACD_DEATH_CROSS",
+    "message": "MACD death cross on 5-min chart",
+    "date": "2026-12-29",
+    "time": "04:38:12"
+  },
+  {
+    "ticker": "ILU.AX",
+    "signal_type": "GAP_UP",
+    "message": "Gap up +3.45% from previous close",
+    "date": "2026-12-29",
+    "time": "04:38:13"
+  },
+  {
+    "ticker": "TEA.AX",
+    "signal_type": "GAP_UP",
+    "message": "Gap up +5.13% from previous close",
+    "date": "2026-12-29",
+    "time": "04:38:13"
+  },
+  {
+    "ticker": "NST.AX",
+    "signal_type": "MACD_BULLISH_CROSS",
+    "message": "MACD bullish crossover on 5-min chart",
+    "date": "2026-12-29",
+    "time": "04:38:14"
   }
 ]
