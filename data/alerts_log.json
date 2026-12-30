@@ -1,61 +1,5 @@
 [
   {
-    "ticker": "STO.AX",
-    "signal_type": "RSI_OVERSOLD_REVERSAL",
-    "message": "RSI oversold reversal: RSI=15.1 turning up",
-    "date": "2026-10-22",
-    "time": "23:47:07"
-  },
-  {
-    "ticker": "EOS.AX",
-    "signal_type": "RSI_OVERSOLD_REVERSAL",
-    "message": "RSI oversold reversal: RSI=27.1 turning up",
-    "date": "2026-10-23",
-    "time": "02:34:52"
-  },
-  {
-    "ticker": "EOS.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -7.69% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-23",
-    "time": "02:34:52"
-  },
-  {
-    "ticker": "TOR.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -4.71% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-23",
-    "time": "02:34:52"
-  },
-  {
-    "ticker": "MIN.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -3.62% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-23",
-    "time": "02:34:52"
-  },
-  {
-    "ticker": "IPX.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -5.51% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-23",
-    "time": "02:34:52"
-  },
-  {
-    "ticker": "GLN.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -6.98% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-23",
-    "time": "02:34:52"
-  },
-  {
-    "ticker": "GMD.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -6.81% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-23",
-    "time": "02:34:53"
-  },
-  {
     "ticker": "CU6.AX",
     "signal_type": "GAP_DOWN",
     "message": "Gap down -8.96% \u2014 possible reversal opportunity OR continued sell",
@@ -3498,5 +3442,61 @@
     "message": "MACD bullish crossover on 5-min chart",
     "date": "2026-12-29",
     "time": "04:38:14"
+  },
+  {
+    "ticker": "CU6.AX",
+    "signal_type": "GAP_DOWN",
+    "message": "Gap down -3.26% \u2014 possible reversal opportunity OR continued sell",
+    "date": "2026-12-30",
+    "time": "01:39:38"
+  },
+  {
+    "ticker": "TLX.AX",
+    "signal_type": "MACD_DEATH_CROSS",
+    "message": "MACD death cross on 5-min chart",
+    "date": "2026-12-30",
+    "time": "01:39:38"
+  },
+  {
+    "ticker": "NXT.AX",
+    "signal_type": "GAP_DOWN",
+    "message": "Gap down -4.21% \u2014 possible reversal opportunity OR continued sell",
+    "date": "2026-12-30",
+    "time": "01:39:38"
+  },
+  {
+    "ticker": "MMI.AX",
+    "signal_type": "MACD_BULLISH_CROSS",
+    "message": "MACD bullish crossover on 5-min chart",
+    "date": "2026-12-30",
+    "time": "01:39:39"
+  },
+  {
+    "ticker": "PNV.AX",
+    "signal_type": "MACD_DEATH_CROSS",
+    "message": "MACD death cross on 5-min chart",
+    "date": "2026-12-30",
+    "time": "01:39:39"
+  },
+  {
+    "ticker": "ILU.AX",
+    "signal_type": "VOLUME_BREAKOUT_UP",
+    "message": "Volume spike 2.74x avg + price +3.36%",
+    "date": "2026-12-30",
+    "time": "01:39:39"
+  },
+  {
+    "ticker": "ILU.AX",
+    "signal_type": "GAP_UP",
+    "message": "Gap up +3.36% from previous close",
+    "date": "2026-12-30",
+    "time": "01:39:39"
+  },
+  {
+    "ticker": "SS1.AX",
+    "signal_type": "GAP_DOWN",
+    "message": "Gap down -3.89% \u2014 possible reversal opportunity OR continued sell",
+    "date": "2026-12-30",
+    "time": "01:39:40"
   }
 ]
