@@ -1,8 +1,78 @@
 {
-  "generated_at": "2026-12-29T17:37:11",
+  "generated_at": "2026-12-30T17:22:23",
   "watchlist_count": 33,
-  "candidates": [],
-  "avoid_alerts": [],
+  "candidates": [
+    {
+      "ticker": "QBE.AX",
+      "name": "QBE Insurance Group Limited",
+      "price": 29.66,
+      "sector": "Financial Services",
+      "zen_score": 92,
+      "trend": {
+        "direction": "BULLISH",
+        "consecutive_bars": 7,
+        "last_bullish": true
+      },
+      "breakout": {
+        "bullish_breakout": true,
+        "bearish_breakout": false,
+        "resistance": 29.41,
+        "support": 26.4
+      },
+      "stop_price": 28.68,
+      "target_price": 32.67,
+      "reward_risk": 3.07,
+      "position_size": 2000.0,
+      "already_held_real": false,
+      "cooldown_days_remaining": 0,
+      "reasons": [
+        "Heiken-Ashi trend BULLISH for 7 bars",
+        "Breakout above 20-bar high ($29.41)",
+        "Reward:risk 3.07:1 (meets 2.0:1 minimum)"
+      ],
+      "rank": 1,
+      "paper_trade_status": "OPENED_THIS_RUN"
+    },
+    {
+      "ticker": "ILU.AX",
+      "name": "Iluka Resources Limited",
+      "price": 6.78,
+      "sector": "Basic Materials",
+      "zen_score": 91,
+      "trend": {
+        "direction": "BULLISH",
+        "consecutive_bars": 11,
+        "last_bullish": true
+      },
+      "breakout": {
+        "bullish_breakout": true,
+        "bearish_breakout": false,
+        "resistance": 6.77,
+        "support": 5.59
+      },
+      "stop_price": 6.245,
+      "target_price": 7.96,
+      "reward_risk": 2.21,
+      "position_size": 1267.29,
+      "already_held_real": false,
+      "cooldown_days_remaining": 0,
+      "reasons": [
+        "Heiken-Ashi trend BULLISH for 11 bars",
+        "Breakout above 20-bar high ($6.77)",
+        "Reward:risk 2.21:1 (meets 2.0:1 minimum)"
+      ],
+      "rank": 2,
+      "paper_trade_status": "ALREADY_OPEN"
+    }
+  ],
+  "avoid_alerts": [
+    {
+      "ticker": "TLX.AX",
+      "name": "Telix Pharmaceuticals Limited",
+      "price": 13.26,
+      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
+    }
+  ],
   "open_trades": [
     {
       "ticker": "CAR.AX",
@@ -21,7 +91,7 @@
         "entered_score": 86,
         "entered_reward_risk": 2.0
       },
-      "_current_price": 28.58
+      "_current_price": 28.47
     },
     {
       "ticker": "AMP.AX",
@@ -40,7 +110,7 @@
         "entered_score": 84,
         "entered_reward_risk": 2.0
       },
-      "_current_price": 2.2
+      "_current_price": 2.21
     },
     {
       "ticker": "ILU.AX",
@@ -59,7 +129,26 @@
         "entered_score": 89,
         "entered_reward_risk": 2.31
       },
-      "_current_price": 6.54
+      "_current_price": 6.78
+    },
+    {
+      "ticker": "QBE.AX",
+      "shares": 67.4309,
+      "buy_price": 29.66,
+      "buy_date": "2026-12-30",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 7 bars; Breakout above 20-bar high ($29.41)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 28.68,
+      "target_price": 32.67,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Financial Services",
+        "entered_score": 92,
+        "entered_reward_risk": 3.07
+      },
+      "_current_price": 29.66
     }
   ],
   "closed_trades": [
@@ -296,15 +385,25 @@
   ],
   "drawdown": {
     "realized_pnl": -328.78,
-    "unrealized_pnl": 123.57,
-    "total_pnl": -205.21,
-    "drawdown_pct": 2.05,
+    "unrealized_pnl": 168.71,
+    "total_pnl": -160.07,
+    "drawdown_pct": 1.6,
     "halted": false
   },
-  "macro_zone": "DEPLOY",
+  "macro_zone": "SELECTIVE",
   "macro_halted": false,
   "actions_this_run": {
     "closed": [],
-    "opened": []
+    "opened": [
+      {
+        "ticker": "QBE.AX",
+        "entry_price": 29.66,
+        "shares": 67.4309,
+        "position_cost": 2000.0,
+        "sector": "Financial Services",
+        "stop_price": 28.68,
+        "target_price": 32.67
+      }
+    ]
   }
 }

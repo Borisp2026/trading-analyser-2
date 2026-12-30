@@ -2669,7 +2669,7 @@
       "buy_date": "2026-12-04",
       "signal": "CYCLE_BUY",
       "reason": "90% confirmation: close above HCH resistance + 10D SMA, no trendline break; RIGHT-translated cycle (Daily Cycle #1 of IC)",
-      "status": "open",
+      "status": "closed",
       "type": "paper",
       "stop_price": 0.6615,
       "target_price": 1.0943,
@@ -2679,7 +2679,12 @@
         "sector": "Basic Materials",
         "entered_dc_num": 2,
         "entered_score": 80
-      }
+      },
+      "sell_price": 0.97,
+      "sell_date": "2026-12-30",
+      "pnl": 5.11,
+      "pnl_pct": 1.57,
+      "close_reason": "TRENDLINE_BREAK"
     },
     {
       "ticker": "NST.AX",
@@ -2980,9 +2985,46 @@
         "entered_score": 89,
         "entered_reward_risk": 2.31
       }
+    },
+    {
+      "ticker": "NWH.AX",
+      "shares": 58.2067,
+      "buy_price": 7.5,
+      "buy_date": "2026-12-30",
+      "signal": "CYCLE_BUY",
+      "reason": "90% confirmation: close above HCH resistance + 10D SMA, no trendline break; RIGHT-translated cycle (Daily Cycle #1 of IC)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 5.782,
+      "target_price": 8.8256,
+      "meta": {
+        "strategy": "cycle_trading",
+        "entry_zone": "CONFIRMED_ABOVE_IC_RESISTANCE",
+        "sector": "Industrials",
+        "entered_dc_num": 2,
+        "entered_score": 80
+      }
+    },
+    {
+      "ticker": "QBE.AX",
+      "shares": 67.4309,
+      "buy_price": 29.66,
+      "buy_date": "2026-12-30",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 7 bars; Breakout above 20-bar high ($29.41)",
+      "status": "open",
+      "type": "paper",
+      "stop_price": 28.68,
+      "target_price": 32.67,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Financial Services",
+        "entered_score": 92,
+        "entered_reward_risk": 3.07
+      }
     }
   ],
   "cash_balance": 10000,
-  "paper_cash": 9502.223980803506,
+  "paper_cash": 7396.163876803506,
   "notes": "Add your holdings in this format: {ticker, shares, buy_price, buy_date, exchange}"
 }
