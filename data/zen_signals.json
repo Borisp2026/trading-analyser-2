@@ -1,117 +1,66 @@
 {
-  "generated_at": "2026-12-30T17:22:23",
+  "generated_at": "2026-12-31T17:35:16",
   "watchlist_count": 33,
   "candidates": [
     {
-      "ticker": "QBE.AX",
-      "name": "QBE Insurance Group Limited",
-      "price": 29.66,
-      "sector": "Financial Services",
-      "zen_score": 92,
-      "trend": {
-        "direction": "BULLISH",
-        "consecutive_bars": 7,
-        "last_bullish": true
-      },
-      "breakout": {
-        "bullish_breakout": true,
-        "bearish_breakout": false,
-        "resistance": 29.41,
-        "support": 26.4
-      },
-      "stop_price": 28.68,
-      "target_price": 32.67,
-      "reward_risk": 3.07,
-      "position_size": 2000.0,
-      "already_held_real": false,
-      "cooldown_days_remaining": 0,
-      "reasons": [
-        "Heiken-Ashi trend BULLISH for 7 bars",
-        "Breakout above 20-bar high ($29.41)",
-        "Reward:risk 3.07:1 (meets 2.0:1 minimum)"
-      ],
-      "rank": 1,
-      "paper_trade_status": "OPENED_THIS_RUN"
-    },
-    {
       "ticker": "ILU.AX",
       "name": "Iluka Resources Limited",
-      "price": 6.78,
+      "price": 6.9,
       "sector": "Basic Materials",
       "zen_score": 91,
       "trend": {
         "direction": "BULLISH",
-        "consecutive_bars": 11,
+        "consecutive_bars": 12,
         "last_bullish": true
       },
       "breakout": {
         "bullish_breakout": true,
         "bearish_breakout": false,
-        "resistance": 6.77,
+        "resistance": 6.845,
         "support": 5.59
       },
-      "stop_price": 6.245,
-      "target_price": 7.96,
-      "reward_risk": 2.21,
-      "position_size": 1267.29,
+      "stop_price": 6.3514,
+      "target_price": 8.155,
+      "reward_risk": 2.29,
+      "position_size": 1257.75,
       "already_held_real": false,
       "cooldown_days_remaining": 0,
       "reasons": [
-        "Heiken-Ashi trend BULLISH for 11 bars",
-        "Breakout above 20-bar high ($6.77)",
-        "Reward:risk 2.21:1 (meets 2.0:1 minimum)"
+        "Heiken-Ashi trend BULLISH for 12 bars",
+        "Breakout above 20-bar high ($6.845)",
+        "Reward:risk 2.29:1 (meets 2.0:1 minimum)"
       ],
-      "rank": 2,
+      "rank": 1,
       "paper_trade_status": "ALREADY_OPEN"
     }
   ],
   "avoid_alerts": [
     {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "price": 460.845,
+      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
+    },
+    {
+      "ticker": "MSB.AX",
+      "name": "Mesoblast Limited",
+      "price": 1.68,
+      "detail": "Heiken-Ashi trend BEARISH for 4 bars"
+    },
+    {
       "ticker": "TLX.AX",
       "name": "Telix Pharmaceuticals Limited",
-      "price": 13.26,
+      "price": 13.08,
+      "detail": "Heiken-Ashi trend BEARISH for 5 bars"
+    },
+    {
+      "ticker": "PNV.AX",
+      "name": "PolyNovo Limited",
+      "price": 0.84,
       "detail": "Heiken-Ashi trend BEARISH for 4 bars"
     }
   ],
   "open_trades": [
-    {
-      "ticker": "CAR.AX",
-      "shares": 72.648,
-      "buy_price": 27.53,
-      "buy_date": "2026-12-15",
-      "signal": "ZEN_BUY",
-      "reason": "Heiken-Ashi trend BULLISH for 6 bars; Breakout above 20-bar high ($27.38)",
-      "status": "open",
-      "type": "paper",
-      "stop_price": 26.1836,
-      "target_price": 30.2228,
-      "meta": {
-        "strategy": "zen_trading",
-        "sector": "Communication Services",
-        "entered_score": 86,
-        "entered_reward_risk": 2.0
-      },
-      "_current_price": 28.47
-    },
-    {
-      "ticker": "AMP.AX",
-      "shares": 909.093,
-      "buy_price": 2.15,
-      "buy_date": "2026-12-22",
-      "signal": "ZEN_BUY",
-      "reason": "Heiken-Ashi trend BULLISH for 4 bars; Breakout above 20-bar high ($2.14)",
-      "status": "open",
-      "type": "paper",
-      "stop_price": 2.04,
-      "target_price": 2.37,
-      "meta": {
-        "strategy": "zen_trading",
-        "sector": "Financial Services",
-        "entered_score": 84,
-        "entered_reward_risk": 2.0
-      },
-      "_current_price": 2.21
-    },
     {
       "ticker": "ILU.AX",
       "shares": 183.487,
@@ -129,7 +78,7 @@
         "entered_score": 89,
         "entered_reward_risk": 2.31
       },
-      "_current_price": 6.78
+      "_current_price": 6.9
     },
     {
       "ticker": "QBE.AX",
@@ -148,56 +97,10 @@
         "entered_score": 92,
         "entered_reward_risk": 3.07
       },
-      "_current_price": 29.66
+      "_current_price": 29.15
     }
   ],
   "closed_trades": [
-    {
-      "ticker": "IOZ.AX",
-      "shares": 54.6448,
-      "buy_price": 36.6,
-      "buy_date": "2026-11-10",
-      "signal": "ZEN_BUY",
-      "reason": "Heiken-Ashi trend BULLISH for 4 bars; Breakout above 20-bar high ($36.29)",
-      "status": "closed",
-      "type": "paper",
-      "stop_price": 35.8,
-      "target_price": 38.32,
-      "meta": {
-        "strategy": "zen_trading",
-        "sector": "Unknown",
-        "entered_score": 84,
-        "entered_reward_risk": 2.15
-      },
-      "sell_price": 36.46,
-      "sell_date": "2026-11-13",
-      "pnl": -7.65,
-      "pnl_pct": -0.38,
-      "close_reason": "TREND_REVERSAL"
-    },
-    {
-      "ticker": "NST.AX",
-      "shares": 52.0049,
-      "buy_price": 26.62,
-      "buy_date": "2026-11-10",
-      "signal": "ZEN_BUY",
-      "reason": "Heiken-Ashi trend BULLISH for 4 bars; Breakout above 20-bar high ($26.14)",
-      "status": "closed",
-      "type": "paper",
-      "stop_price": 24.6971,
-      "target_price": 30.4658,
-      "meta": {
-        "strategy": "zen_trading",
-        "sector": "Basic Materials",
-        "entered_score": 84,
-        "entered_reward_risk": 2.0
-      },
-      "sell_price": 25.39,
-      "sell_date": "2026-11-13",
-      "pnl": -63.97,
-      "pnl_pct": -4.62,
-      "close_reason": "TREND_REVERSAL"
-    },
     {
       "ticker": "WDS.AX",
       "shares": 59.4177,
@@ -360,6 +263,29 @@
       "close_reason": "TREND_REVERSAL"
     },
     {
+      "ticker": "CAR.AX",
+      "shares": 72.648,
+      "buy_price": 27.53,
+      "buy_date": "2026-12-15",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 6 bars; Breakout above 20-bar high ($27.38)",
+      "status": "closed",
+      "type": "paper",
+      "stop_price": 26.1836,
+      "target_price": 30.2228,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Communication Services",
+        "entered_score": 86,
+        "entered_reward_risk": 2.0
+      },
+      "sell_price": 28.21,
+      "sell_date": "2026-12-31",
+      "pnl": 49.4,
+      "pnl_pct": 2.47,
+      "close_reason": "TREND_REVERSAL"
+    },
+    {
       "ticker": "PNV.AX",
       "shares": 1392.7609,
       "buy_price": 0.92,
@@ -381,29 +307,53 @@
       "pnl": -97.49,
       "pnl_pct": -7.61,
       "close_reason": "TREND_REVERSAL"
+    },
+    {
+      "ticker": "AMP.AX",
+      "shares": 909.093,
+      "buy_price": 2.15,
+      "buy_date": "2026-12-22",
+      "signal": "ZEN_BUY",
+      "reason": "Heiken-Ashi trend BULLISH for 4 bars; Breakout above 20-bar high ($2.14)",
+      "status": "closed",
+      "type": "paper",
+      "stop_price": 2.04,
+      "target_price": 2.37,
+      "meta": {
+        "strategy": "zen_trading",
+        "sector": "Financial Services",
+        "entered_score": 84,
+        "entered_reward_risk": 2.0
+      },
+      "sell_price": 2.18,
+      "sell_date": "2026-12-31",
+      "pnl": 27.27,
+      "pnl_pct": 1.4,
+      "close_reason": "TREND_REVERSAL"
     }
   ],
   "drawdown": {
-    "realized_pnl": -328.78,
-    "unrealized_pnl": 168.71,
-    "total_pnl": -160.07,
-    "drawdown_pct": 1.6,
+    "realized_pnl": -252.11,
+    "unrealized_pnl": 33.5,
+    "total_pnl": -218.61,
+    "drawdown_pct": 2.19,
     "halted": false
   },
   "macro_zone": "SELECTIVE",
   "macro_halted": false,
   "actions_this_run": {
-    "closed": [],
-    "opened": [
+    "closed": [
       {
-        "ticker": "QBE.AX",
-        "entry_price": 29.66,
-        "shares": 67.4309,
-        "position_cost": 2000.0,
-        "sector": "Financial Services",
-        "stop_price": 28.68,
-        "target_price": 32.67
+        "ticker": "CAR.AX",
+        "reason": "TREND_REVERSAL",
+        "exit_price": 28.21
+      },
+      {
+        "ticker": "AMP.AX",
+        "reason": "TREND_REVERSAL",
+        "exit_price": 2.18
       }
-    ]
+    ],
+    "opened": []
   }
 }
