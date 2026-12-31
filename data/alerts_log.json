@@ -1,40 +1,5 @@
 [
   {
-    "ticker": "CU6.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -8.96% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-23",
-    "time": "02:34:53"
-  },
-  {
-    "ticker": "TLX.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -4.47% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-23",
-    "time": "02:34:53"
-  },
-  {
-    "ticker": "NXT.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -4.52% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-23",
-    "time": "02:34:54"
-  },
-  {
-    "ticker": "MMI.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -6.4% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-23",
-    "time": "02:34:54"
-  },
-  {
-    "ticker": "NWH.AX",
-    "signal_type": "MACD_BULLISH_CROSS",
-    "message": "MACD bullish crossover on 5-min chart",
-    "date": "2026-10-23",
-    "time": "02:34:55"
-  },
-  {
     "ticker": "NWH.AX",
     "signal_type": "GAP_DOWN",
     "message": "Gap down -5.38% \u2014 possible reversal opportunity OR continued sell",
@@ -3498,5 +3463,40 @@
     "message": "Gap down -3.89% \u2014 possible reversal opportunity OR continued sell",
     "date": "2026-12-30",
     "time": "01:39:40"
+  },
+  {
+    "ticker": "IPX.AX",
+    "signal_type": "GAP_DOWN",
+    "message": "Gap down -5.0% \u2014 possible reversal opportunity OR continued sell",
+    "date": "2026-12-31",
+    "time": "00:54:24"
+  },
+  {
+    "ticker": "GLN.AX",
+    "signal_type": "VOLUME_SELLOFF",
+    "message": "Volume spike 3.74x avg + price -2.63% \u2014 selling pressure",
+    "date": "2026-12-31",
+    "time": "00:54:25"
+  },
+  {
+    "ticker": "MMI.AX",
+    "signal_type": "VOLUME_BREAKOUT_UP",
+    "message": "Volume spike 3.56x avg + price +3.09%",
+    "date": "2026-12-31",
+    "time": "00:54:27"
+  },
+  {
+    "ticker": "MMI.AX",
+    "signal_type": "GAP_UP",
+    "message": "Gap up +3.09% from previous close",
+    "date": "2026-12-31",
+    "time": "00:54:27"
+  },
+  {
+    "ticker": "PNV.AX",
+    "signal_type": "MACD_BULLISH_CROSS",
+    "message": "MACD bullish crossover on 5-min chart",
+    "date": "2026-12-31",
+    "time": "00:54:28"
   }
 ]
