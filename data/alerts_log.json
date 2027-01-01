@@ -1,131 +1,5 @@
 [
   {
-    "ticker": "NWH.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -5.38% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-23",
-    "time": "02:34:55"
-  },
-  {
-    "ticker": "ILU.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -3.85% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-23",
-    "time": "02:34:55"
-  },
-  {
-    "ticker": "TEA.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -7.62% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-23",
-    "time": "02:34:56"
-  },
-  {
-    "ticker": "CMM.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -7.14% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-23",
-    "time": "02:34:56"
-  },
-  {
-    "ticker": "PLS.AX",
-    "signal_type": "MACD_DEATH_CROSS",
-    "message": "MACD death cross on 5-min chart",
-    "date": "2026-10-23",
-    "time": "02:34:56"
-  },
-  {
-    "ticker": "PLS.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -7.72% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-23",
-    "time": "02:34:56"
-  },
-  {
-    "ticker": "SS1.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -5.1% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-23",
-    "time": "02:34:56"
-  },
-  {
-    "ticker": "NST.AX",
-    "signal_type": "MACD_BULLISH_CROSS",
-    "message": "MACD bullish crossover on 5-min chart",
-    "date": "2026-10-23",
-    "time": "02:34:57"
-  },
-  {
-    "ticker": "NST.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -3.23% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-23",
-    "time": "02:34:57"
-  },
-  {
-    "ticker": "VAS.AX",
-    "signal_type": "MACD_BULLISH_CROSS",
-    "message": "MACD bullish crossover on 5-min chart",
-    "date": "2026-10-23",
-    "time": "02:34:58"
-  },
-  {
-    "ticker": "IOZ.AX",
-    "signal_type": "MACD_BULLISH_CROSS",
-    "message": "MACD bullish crossover on 5-min chart",
-    "date": "2026-10-23",
-    "time": "02:34:58"
-  },
-  {
-    "ticker": "EOS.AX",
-    "signal_type": "GAP_UP",
-    "message": "Gap up +3.9% from previous close",
-    "date": "2026-10-26",
-    "time": "02:21:01"
-  },
-  {
-    "ticker": "GLN.AX",
-    "signal_type": "GAP_UP",
-    "message": "Gap up +3.5% from previous close",
-    "date": "2026-10-26",
-    "time": "02:21:02"
-  },
-  {
-    "ticker": "NXT.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -3.74% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-26",
-    "time": "02:21:04"
-  },
-  {
-    "ticker": "GWA.AX",
-    "signal_type": "MACD_DEATH_CROSS",
-    "message": "MACD death cross on 5-min chart",
-    "date": "2026-10-26",
-    "time": "02:21:05"
-  },
-  {
-    "ticker": "PNV.AX",
-    "signal_type": "GAP_DOWN",
-    "message": "Gap down -3.41% \u2014 possible reversal opportunity OR continued sell",
-    "date": "2026-10-26",
-    "time": "02:21:06"
-  },
-  {
-    "ticker": "AMP.AX",
-    "signal_type": "MACD_DEATH_CROSS",
-    "message": "MACD death cross on 5-min chart",
-    "date": "2026-10-26",
-    "time": "02:21:06"
-  },
-  {
-    "ticker": "ILU.AX",
-    "signal_type": "GAP_UP",
-    "message": "Gap up +3.02% from previous close",
-    "date": "2026-10-26",
-    "time": "02:21:06"
-  },
-  {
     "ticker": "CMM.AX",
     "signal_type": "GAP_UP",
     "message": "Gap up +3.39% from previous close",
@@ -3498,5 +3372,131 @@
     "message": "MACD bullish crossover on 5-min chart",
     "date": "2026-12-31",
     "time": "00:54:28"
+  },
+  {
+    "ticker": "EOS.AX",
+    "signal_type": "MACD_DEATH_CROSS",
+    "message": "MACD death cross on 5-min chart",
+    "date": "2027-01-01",
+    "time": "01:29:34"
+  },
+  {
+    "ticker": "MIN.AX",
+    "signal_type": "RSI_OVERBOUGHT",
+    "message": "RSI overbought: RSI=68.2 \u2014 consider taking profit",
+    "date": "2027-01-01",
+    "time": "01:29:34"
+  },
+  {
+    "ticker": "IPX.AX",
+    "signal_type": "RSI_OVERBOUGHT",
+    "message": "RSI overbought: RSI=73.5 \u2014 consider taking profit",
+    "date": "2027-01-01",
+    "time": "01:29:34"
+  },
+  {
+    "ticker": "GLN.AX",
+    "signal_type": "VOLUME_BREAKOUT_UP",
+    "message": "Volume spike 3.68x avg + price +2.63%",
+    "date": "2027-01-01",
+    "time": "01:29:35"
+  },
+  {
+    "ticker": "GLN.AX",
+    "signal_type": "INTRADAY_BREAKOUT",
+    "message": "Breaking above 20-bar intraday high ($0.190)",
+    "date": "2027-01-01",
+    "time": "01:29:35"
+  },
+  {
+    "ticker": "CU6.AX",
+    "signal_type": "VOLUME_BREAKOUT_UP",
+    "message": "Volume spike 4.79x avg + price +1.94%",
+    "date": "2027-01-01",
+    "time": "01:29:35"
+  },
+  {
+    "ticker": "NXT.AX",
+    "signal_type": "MACD_DEATH_CROSS",
+    "message": "MACD death cross on 5-min chart",
+    "date": "2027-01-01",
+    "time": "01:29:36"
+  },
+  {
+    "ticker": "NXT.AX",
+    "signal_type": "VOLUME_SELLOFF",
+    "message": "Volume spike 13.12x avg + price -1.55% \u2014 selling pressure",
+    "date": "2027-01-01",
+    "time": "01:29:36"
+  },
+  {
+    "ticker": "APA.AX",
+    "signal_type": "MACD_BULLISH_CROSS",
+    "message": "MACD bullish crossover on 5-min chart",
+    "date": "2027-01-01",
+    "time": "01:29:36"
+  },
+  {
+    "ticker": "APA.AX",
+    "signal_type": "INTRADAY_BREAKOUT",
+    "message": "Breaking above 20-bar intraday high ($10.170)",
+    "date": "2027-01-01",
+    "time": "01:29:36"
+  },
+  {
+    "ticker": "GWA.AX",
+    "signal_type": "MACD_DEATH_CROSS",
+    "message": "MACD death cross on 5-min chart",
+    "date": "2027-01-01",
+    "time": "01:29:36"
+  },
+  {
+    "ticker": "MMI.AX",
+    "signal_type": "GAP_UP",
+    "message": "Gap up +5.15% from previous close",
+    "date": "2027-01-01",
+    "time": "01:29:37"
+  },
+  {
+    "ticker": "NWH.AX",
+    "signal_type": "MACD_DEATH_CROSS",
+    "message": "MACD death cross on 5-min chart",
+    "date": "2027-01-01",
+    "time": "01:29:37"
+  },
+  {
+    "ticker": "ILU.AX",
+    "signal_type": "RSI_OVERBOUGHT",
+    "message": "RSI overbought: RSI=72.8 \u2014 consider taking profit",
+    "date": "2027-01-01",
+    "time": "01:29:38"
+  },
+  {
+    "ticker": "ILU.AX",
+    "signal_type": "VOLUME_BREAKOUT_UP",
+    "message": "Volume spike 7.69x avg + price +1.77%",
+    "date": "2027-01-01",
+    "time": "01:29:38"
+  },
+  {
+    "ticker": "NST.AX",
+    "signal_type": "RSI_OVERBOUGHT",
+    "message": "RSI overbought: RSI=78.5 \u2014 consider taking profit",
+    "date": "2027-01-01",
+    "time": "01:29:39"
+  },
+  {
+    "ticker": "QBE.AX",
+    "signal_type": "VOLUME_SELLOFF",
+    "message": "Volume spike 16.33x avg + price -1.72% \u2014 selling pressure",
+    "date": "2027-01-01",
+    "time": "01:29:40"
+  },
+  {
+    "ticker": "VGS.AX",
+    "signal_type": "RSI_OVERSOLD_REVERSAL",
+    "message": "RSI oversold reversal: RSI=30.8 turning up",
+    "date": "2027-01-01",
+    "time": "01:29:41"
   }
 ]
