@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:35:16",
+  "generated_at": "2027-01-01T17:48:39",
   "watchlist_count": 33,
   "candidates": [
     {
@@ -38,7 +38,7 @@
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices, Inc.",
-      "price": 460.845,
+      "price": 466.37,
       "detail": "Heiken-Ashi trend BEARISH for 4 bars"
     },
     {
@@ -339,21 +339,10 @@
     "drawdown_pct": 2.19,
     "halted": false
   },
-  "macro_zone": "SELECTIVE",
+  "macro_zone": "CAUTION",
   "macro_halted": false,
   "actions_this_run": {
-    "closed": [
-      {
-        "ticker": "CAR.AX",
-        "reason": "TREND_REVERSAL",
-        "exit_price": 28.21
-      },
-      {
-        "ticker": "AMP.AX",
-        "reason": "TREND_REVERSAL",
-        "exit_price": 2.18
-      }
-    ],
+    "closed": [],
     "opened": []
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:35:15",
+  "generated_at": "2027-01-01T17:48:37",
   "watchlist_count": 33,
   "candidates": [
     {
@@ -101,7 +101,7 @@
       "stop_price": 0.931,
       "position_size": 1146.07,
       "already_held_real": false,
-      "cooldown_days_remaining": 2,
+      "cooldown_days_remaining": 1,
       "reasons": [
         "90% confirmation: close above HCH resistance + 10D SMA, no trendline break",
         "RIGHT-translated cycle (Daily Cycle #2 of IC)",
@@ -435,7 +435,7 @@
         "target_price": 7.1601
       },
       "rank": 5,
-      "paper_trade_status": "OPENED_THIS_RUN"
+      "paper_trade_status": "ALREADY_OPEN"
     },
     {
       "ticker": "CAR.AX",
@@ -619,10 +619,10 @@
     {
       "ticker": "AMD",
       "name": "Advanced Micro Devices, Inc.",
-      "price": 460.845,
+      "price": 466.37,
       "type": "live_cycle_failing",
       "dcl0_price": 463.0,
-      "detail": "Live cycle printed a lower low than its own DCL0 (-0.51% below)"
+      "detail": "Live cycle printed a lower low than its own DCL0 (-0.85% below)"
     },
     {
       "ticker": "IOZ.AX",
@@ -667,7 +667,7 @@
     {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 453.99,
+      "price": 457.31,
       "type": "completed_cycle_failed",
       "dcl0_price": 418.67,
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
@@ -707,7 +707,7 @@
     {
       "ticker": "AAPL",
       "name": "Apple Inc.",
-      "price": 336.075,
+      "price": 337.33,
       "type": "completed_cycle_failed",
       "dcl0_price": 323.2,
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
@@ -723,7 +723,7 @@
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 134.2998,
+      "price": 134.85,
       "type": "completed_cycle_failed",
       "dcl0_price": 118.25,
       "detail": "Most recent completed cycle printed a lower low than its own DCL0"
@@ -757,7 +757,7 @@
     {
       "ticker": "TSLA",
       "name": "Tesla, Inc.",
-      "price": 388.0,
+      "price": 389.99,
       "dc_num_in_ic": 4,
       "detail": "Daily Cycle 4 of Intermediate Cycle \u2014 high-risk zone, no new longs"
     },
@@ -799,7 +799,7 @@
     {
       "ticker": "AAPL",
       "name": "Apple Inc.",
-      "price": 336.075,
+      "price": 337.33,
       "dc_num_in_ic": 5,
       "detail": "Daily Cycle 5 of Intermediate Cycle \u2014 high-risk zone, no new longs"
     },
@@ -813,7 +813,7 @@
     {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 134.2998,
+      "price": 134.85,
       "dc_num_in_ic": 4,
       "detail": "Daily Cycle 4 of Intermediate Cycle \u2014 high-risk zone, no new longs"
     }
@@ -2068,26 +2068,10 @@
     "drawdown_pct": 0.08,
     "halted": false
   },
-  "macro_zone": "SELECTIVE",
+  "macro_zone": "CAUTION",
   "macro_halted": false,
   "actions_this_run": {
-    "closed": [
-      {
-        "ticker": "AMP.AX",
-        "reason": "TRENDLINE_BREAK",
-        "exit_price": 2.18
-      }
-    ],
-    "opened": [
-      {
-        "ticker": "ILU.AX",
-        "entry_price": 6.9,
-        "shares": 48.5725,
-        "position_cost": 335.15,
-        "sector": "Basic Materials",
-        "stop_price": 4.8412,
-        "target_price": 7.1601
-      }
-    ]
+    "closed": [],
+    "opened": []
   }
 }

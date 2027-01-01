@@ -2216,7 +2216,7 @@
         "ticker": "GLN.AX",
         "price": 0.195,
         "vwap": 0.184,
-        "vs_vwap_pct": 6.14,
+        "vs_vwap_pct": 6.13,
         "state": "ABOVE_VWAP",
         "window_days": 20,
         "signals": [
@@ -8392,7 +8392,7 @@
       "vwap": {
         "ticker": "AMP.AX",
         "price": 2.18,
-        "vwap": 2.087,
+        "vwap": 2.088,
         "vs_vwap_pct": 4.43,
         "state": "ABOVE_VWAP",
         "window_days": 20,
@@ -8860,8 +8860,8 @@
             "price": 5.23
           }
         ],
-        "total_signals": 31,
-        "win_rate": 67.7,
+        "total_signals": 32,
+        "win_rate": 65.6,
         "wins": 21
       },
       "ema": {
@@ -10958,7 +10958,7 @@
         "ticker": "SS1.AX",
         "price": 0.695,
         "vwap": 0.736,
-        "vs_vwap_pct": -5.6,
+        "vs_vwap_pct": -5.61,
         "state": "BELOW_VWAP",
         "window_days": 20,
         "signals": [
@@ -13052,7 +13052,7 @@
       "vwap": {
         "ticker": "CAR.AX",
         "price": 28.21,
-        "vwap": 27.107,
+        "vwap": 27.106,
         "vs_vwap_pct": 4.07,
         "state": "ABOVE_VWAP",
         "window_days": 20,
@@ -13945,15 +13945,15 @@
       },
       "momentum": {
         "ticker": "AAPL",
-        "ret_12m": 24.02,
-        "ret_1m": -4.27,
-        "momentum": 28.28,
+        "ret_12m": 24.51,
+        "ret_1m": -3.88,
+        "momentum": 28.4,
         "percentile": 80.6,
         "signal": "BUY"
       },
       "rsi_strategy": {
         "ticker": "AAPL",
-        "current_rsi": 43.9,
+        "current_rsi": 45.3,
         "signals": [
           {
             "date": "2026-09-21",
@@ -13987,9 +13987,9 @@
       },
       "macd": {
         "ticker": "AAPL",
-        "macd": -1.6499,
-        "signal": -1.8531,
-        "histogram": 0.2032,
+        "macd": -1.5422,
+        "signal": -1.8316,
+        "histogram": 0.2894,
         "state": "ABOVE_SIGNAL",
         "signals": [
           {
@@ -14018,14 +14018,14 @@
             "price": 345.67
           }
         ],
-        "total_signals": 20,
-        "win_rate": 70.0,
-        "wins": 14
+        "total_signals": 21,
+        "win_rate": 61.9,
+        "wins": 13
       },
       "stochastic": {
         "ticker": "AAPL",
-        "k": 51.6,
-        "d": 58.7,
+        "k": 57.0,
+        "d": 60.5,
         "state": "NEUTRAL",
         "signals": [
           {
@@ -14060,10 +14060,10 @@
       },
       "ema": {
         "ticker": "AAPL",
-        "price": 335.98,
-        "ema9": 340.211,
-        "ema21": 341.631,
-        "ema50": 341.87,
+        "price": 337.33,
+        "ema9": 340.481,
+        "ema21": 341.754,
+        "ema50": 341.923,
         "trend": "STRONG_DOWNTREND",
         "signals": [
           {
@@ -14092,15 +14092,15 @@
             "price": 341.43
           }
         ],
-        "total_signals": 10,
-        "win_rate": 40.0,
+        "total_signals": 11,
+        "win_rate": 36.4,
         "wins": 4
       },
       "vwap": {
         "ticker": "AAPL",
-        "price": 335.98,
-        "vwap": 338.853,
-        "vs_vwap_pct": -0.85,
+        "price": 337.33,
+        "vwap": 338.825,
+        "vs_vwap_pct": -0.44,
         "state": "BELOW_VWAP",
         "window_days": 20,
         "signals": [
@@ -14127,7 +14127,7 @@
           {
             "date": "2026-12-31",
             "type": "SELL",
-            "price": 335.98
+            "price": 337.33
           }
         ],
         "total_signals": 27,
@@ -14136,9 +14136,9 @@
       },
       "ma_strategy": {
         "ticker": "AAPL",
-        "price": 335.98,
-        "ma50": 345.509,
-        "ma200": 313.7,
+        "price": 337.33,
+        "ma50": 345.536,
+        "ma200": 313.707,
         "trend": "UPTREND",
         "cross_type": "NONE",
         "cross_date": null,
@@ -14149,17 +14149,17 @@
       },
       "monte_carlo": {
         "ticker": "AAPL",
-        "current_price": 335.98,
+        "current_price": 337.33,
         "horizon_days": 63,
         "n_sims": 300,
-        "p10": 295.689,
-        "p25": 320.751,
-        "p50": 352.613,
-        "p75": 382.502,
-        "p90": 419.927,
-        "prob_up": 64.7,
-        "mu_daily": 0.077,
-        "sigma_daily": 1.8368
+        "p10": 298.119,
+        "p25": 323.347,
+        "p50": 355.418,
+        "p75": 385.498,
+        "p90": 423.16,
+        "prob_up": 65.7,
+        "mu_daily": 0.0832,
+        "sigma_daily": 1.8342
       },
       "walk_forward": {
         "ticker": "AAPL",
@@ -14334,119 +14334,119 @@
             "rsi_period": 7,
             "ma_short": 20,
             "ma_long": 100,
-            "score": 70,
-            "rsi_val": 28.9
+            "score": 63,
+            "rsi_val": 31.9
           },
           {
             "rsi_period": 7,
             "ma_short": 20,
             "ma_long": 200,
-            "score": 70,
-            "rsi_val": 28.9
+            "score": 63,
+            "rsi_val": 31.9
           },
           {
             "rsi_period": 7,
             "ma_short": 50,
             "ma_long": 100,
-            "score": 70,
-            "rsi_val": 28.9
+            "score": 63,
+            "rsi_val": 31.9
           },
           {
             "rsi_period": 7,
             "ma_short": 50,
             "ma_long": 200,
-            "score": 70,
-            "rsi_val": 28.9
+            "score": 63,
+            "rsi_val": 31.9
           },
           {
             "rsi_period": 10,
             "ma_short": 20,
             "ma_long": 100,
             "score": 47,
-            "rsi_val": 65.8
+            "rsi_val": 69.0
           },
           {
             "rsi_period": 10,
             "ma_short": 20,
             "ma_long": 200,
             "score": 47,
-            "rsi_val": 65.8
+            "rsi_val": 69.0
           },
           {
             "rsi_period": 10,
             "ma_short": 50,
             "ma_long": 100,
             "score": 47,
-            "rsi_val": 65.8
+            "rsi_val": 69.0
           },
           {
             "rsi_period": 10,
             "ma_short": 50,
             "ma_long": 200,
             "score": 47,
-            "rsi_val": 65.8
+            "rsi_val": 69.0
           },
           {
             "rsi_period": 14,
             "ma_short": 20,
             "ma_long": 100,
             "score": 55,
-            "rsi_val": 43.9
+            "rsi_val": 45.3
           },
           {
             "rsi_period": 14,
             "ma_short": 20,
             "ma_long": 200,
             "score": 55,
-            "rsi_val": 43.9
+            "rsi_val": 45.3
           },
           {
             "rsi_period": 14,
             "ma_short": 50,
             "ma_long": 100,
             "score": 55,
-            "rsi_val": 43.9
+            "rsi_val": 45.3
           },
           {
             "rsi_period": 14,
             "ma_short": 50,
             "ma_long": 200,
             "score": 55,
-            "rsi_val": 43.9
+            "rsi_val": 45.3
           },
           {
             "rsi_period": 21,
             "ma_short": 20,
             "ma_long": 100,
-            "score": 63,
-            "rsi_val": 39.2
+            "score": 55,
+            "rsi_val": 40.0
           },
           {
             "rsi_period": 21,
             "ma_short": 20,
             "ma_long": 200,
-            "score": 63,
-            "rsi_val": 39.2
+            "score": 55,
+            "rsi_val": 40.0
           },
           {
             "rsi_period": 21,
             "ma_short": 50,
             "ma_long": 100,
-            "score": 63,
-            "rsi_val": 39.2
+            "score": 55,
+            "rsi_val": 40.0
           },
           {
             "rsi_period": 21,
             "ma_short": 50,
             "ma_long": 200,
-            "score": 63,
-            "rsi_val": 39.2
+            "score": 55,
+            "rsi_val": 40.0
           }
         ],
         "score_min": 47,
-        "score_max": 70,
-        "score_range": 23,
-        "score_mean": 58.8
+        "score_max": 63,
+        "score_range": 16,
+        "score_mean": 55.0
       }
     },
     "MSFT": {
@@ -14479,15 +14479,15 @@
       },
       "momentum": {
         "ticker": "MSFT",
-        "ret_12m": -5.39,
-        "ret_1m": -4.78,
+        "ret_12m": -4.66,
+        "ret_1m": -4.04,
         "momentum": -0.62,
         "percentile": 55.6,
         "signal": "WATCH"
       },
       "rsi_strategy": {
         "ticker": "MSFT",
-        "current_rsi": 57.9,
+        "current_rsi": 60.7,
         "signals": [
           {
             "date": "2026-11-03",
@@ -14521,9 +14521,9 @@
       },
       "macd": {
         "ticker": "MSFT",
-        "macd": -7.3379,
-        "signal": -11.2514,
-        "histogram": 3.9135,
+        "macd": -7.0559,
+        "signal": -11.195,
+        "histogram": 4.1391,
         "state": "ABOVE_SIGNAL",
         "signals": [
           {
@@ -14558,8 +14558,8 @@
       },
       "stochastic": {
         "ticker": "MSFT",
-        "k": 72.3,
-        "d": 81.5,
+        "k": 79.6,
+        "d": 84.0,
         "state": "NEUTRAL",
         "signals": [
           {
@@ -14594,10 +14594,10 @@
       },
       "ema": {
         "ticker": "MSFT",
-        "price": 453.775,
-        "ema9": 457.464,
-        "ema21": 461.215,
-        "ema50": 476.815,
+        "price": 457.31,
+        "ema9": 458.171,
+        "ema21": 461.536,
+        "ema50": 476.953,
         "trend": "STRONG_DOWNTREND",
         "signals": [
           {
@@ -14632,9 +14632,9 @@
       },
       "vwap": {
         "ticker": "MSFT",
-        "price": 453.775,
-        "vwap": 449.538,
-        "vs_vwap_pct": 0.94,
+        "price": 457.31,
+        "vwap": 449.722,
+        "vs_vwap_pct": 1.69,
         "state": "ABOVE_VWAP",
         "window_days": 20,
         "signals": [
@@ -14670,9 +14670,9 @@
       },
       "ma_strategy": {
         "ticker": "MSFT",
-        "price": 453.775,
-        "ma50": 489.381,
-        "ma200": 450.347,
+        "price": 457.31,
+        "ma50": 489.452,
+        "ma200": 450.365,
         "trend": "UPTREND",
         "cross_type": "GOLDEN",
         "cross_date": "2026-08-28",
@@ -14683,17 +14683,17 @@
       },
       "monte_carlo": {
         "ticker": "MSFT",
-        "current_price": 453.775,
+        "current_price": 457.31,
         "horizon_days": 63,
         "n_sims": 300,
-        "p10": 386.345,
-        "p25": 420.409,
-        "p50": 463.853,
-        "p75": 504.742,
-        "p90": 556.081,
-        "prob_up": 57.7,
-        "mu_daily": 0.0357,
-        "sigma_daily": 1.9071
+        "p10": 390.073,
+        "p25": 424.473,
+        "p50": 468.346,
+        "p75": 509.639,
+        "p90": 561.487,
+        "prob_up": 58.3,
+        "mu_daily": 0.0387,
+        "sigma_daily": 1.9076
       },
       "walk_forward": {
         "ticker": "MSFT",
@@ -14868,119 +14868,119 @@
             "rsi_period": 7,
             "ma_short": 20,
             "ma_long": 100,
-            "score": 53,
-            "rsi_val": 38.3
+            "score": 45,
+            "rsi_val": 45.9
           },
           {
             "rsi_period": 7,
             "ma_short": 20,
             "ma_long": 200,
-            "score": 73,
-            "rsi_val": 38.3
+            "score": 65,
+            "rsi_val": 45.9
           },
           {
             "rsi_period": 7,
             "ma_short": 50,
             "ma_long": 100,
-            "score": 43,
-            "rsi_val": 38.3
+            "score": 35,
+            "rsi_val": 45.9
           },
           {
             "rsi_period": 7,
             "ma_short": 50,
             "ma_long": 200,
-            "score": 63,
-            "rsi_val": 38.3
+            "score": 55,
+            "rsi_val": 45.9
           },
           {
             "rsi_period": 10,
             "ma_short": 20,
             "ma_long": 100,
             "score": 30,
-            "rsi_val": 77.2
+            "rsi_val": 82.2
           },
           {
             "rsi_period": 10,
             "ma_short": 20,
             "ma_long": 200,
             "score": 50,
-            "rsi_val": 77.2
+            "rsi_val": 82.2
           },
           {
             "rsi_period": 10,
             "ma_short": 50,
             "ma_long": 100,
             "score": 20,
-            "rsi_val": 77.2
+            "rsi_val": 82.2
           },
           {
             "rsi_period": 10,
             "ma_short": 50,
             "ma_long": 200,
             "score": 40,
-            "rsi_val": 77.2
+            "rsi_val": 82.2
           },
           {
             "rsi_period": 14,
             "ma_short": 20,
             "ma_long": 100,
-            "score": 45,
-            "rsi_val": 57.9
+            "score": 37,
+            "rsi_val": 60.7
           },
           {
             "rsi_period": 14,
             "ma_short": 20,
             "ma_long": 200,
-            "score": 65,
-            "rsi_val": 57.9
+            "score": 57,
+            "rsi_val": 60.7
           },
           {
             "rsi_period": 14,
             "ma_short": 50,
             "ma_long": 100,
-            "score": 35,
-            "rsi_val": 57.9
+            "score": 27,
+            "rsi_val": 60.7
           },
           {
             "rsi_period": 14,
             "ma_short": 50,
             "ma_long": 200,
-            "score": 55,
-            "rsi_val": 57.9
+            "score": 47,
+            "rsi_val": 60.7
           },
           {
             "rsi_period": 21,
             "ma_short": 20,
             "ma_long": 100,
             "score": 45,
-            "rsi_val": 43.5
+            "rsi_val": 44.4
           },
           {
             "rsi_period": 21,
             "ma_short": 20,
             "ma_long": 200,
             "score": 65,
-            "rsi_val": 43.5
+            "rsi_val": 44.4
           },
           {
             "rsi_period": 21,
             "ma_short": 50,
             "ma_long": 100,
             "score": 35,
-            "rsi_val": 43.5
+            "rsi_val": 44.4
           },
           {
             "rsi_period": 21,
             "ma_short": 50,
             "ma_long": 200,
             "score": 55,
-            "rsi_val": 43.5
+            "rsi_val": 44.4
           }
         ],
         "score_min": 20,
-        "score_max": 73,
-        "score_range": 53,
-        "score_mean": 48.2
+        "score_max": 65,
+        "score_range": 45,
+        "score_mean": 44.2
       }
     },
     "NVDA": {
@@ -15013,15 +15013,15 @@
       },
       "momentum": {
         "ticker": "NVDA",
-        "ret_12m": -27.7,
-        "ret_1m": -11.48,
-        "momentum": -16.22,
+        "ret_12m": -27.41,
+        "ret_1m": -11.12,
+        "momentum": -16.29,
         "percentile": 36.1,
         "signal": "NEUTRAL"
       },
       "rsi_strategy": {
         "ticker": "NVDA",
-        "current_rsi": 58.2,
+        "current_rsi": 58.8,
         "signals": [
           {
             "date": "2026-10-02",
@@ -15055,9 +15055,9 @@
       },
       "macd": {
         "ticker": "NVDA",
-        "macd": -5.5341,
-        "signal": -7.9929,
-        "histogram": 2.4588,
+        "macd": -5.491,
+        "signal": -7.9842,
+        "histogram": 2.4932,
         "state": "ABOVE_SIGNAL",
         "signals": [
           {
@@ -15092,8 +15092,8 @@
       },
       "stochastic": {
         "ticker": "NVDA",
-        "k": 58.0,
-        "d": 67.8,
+        "k": 60.0,
+        "d": 68.5,
         "state": "NEUTRAL",
         "signals": [
           {
@@ -15128,10 +15128,10 @@
       },
       "ema": {
         "ticker": "NVDA",
-        "price": 134.31,
-        "ema9": 137.342,
-        "ema21": 140.197,
-        "ema50": 157.713,
+        "price": 134.85,
+        "ema9": 137.45,
+        "ema21": 140.246,
+        "ema50": 157.734,
         "trend": "STRONG_DOWNTREND",
         "signals": [
           {
@@ -15166,9 +15166,9 @@
       },
       "vwap": {
         "ticker": "NVDA",
-        "price": 134.31,
-        "vwap": 133.801,
-        "vs_vwap_pct": 0.38,
+        "price": 134.85,
+        "vwap": 133.824,
+        "vs_vwap_pct": 0.77,
         "state": "ABOVE_VWAP",
         "window_days": 20,
         "signals": [
@@ -15204,9 +15204,9 @@
       },
       "ma_strategy": {
         "ticker": "NVDA",
-        "price": 134.31,
-        "ma50": 160.805,
-        "ma200": 196.697,
+        "price": 134.85,
+        "ma50": 160.815,
+        "ma200": 196.7,
         "trend": "DOWNTREND",
         "cross_type": "DEATH",
         "cross_date": "2026-11-27",
@@ -15217,17 +15217,17 @@
       },
       "monte_carlo": {
         "ticker": "NVDA",
-        "current_price": 134.31,
+        "current_price": 134.85,
         "horizon_days": 63,
         "n_sims": 300,
-        "p10": 99.737,
-        "p25": 115.722,
-        "p50": 136.995,
-        "p75": 158.517,
-        "p90": 186.902,
+        "p10": 99.812,
+        "p25": 115.812,
+        "p50": 137.105,
+        "p75": 158.647,
+        "p90": 187.06,
         "prob_up": 53.7,
-        "mu_daily": 0.0539,
-        "sigma_daily": 3.3021
+        "mu_daily": 0.0488,
+        "sigma_daily": 3.3024
       },
       "walk_forward": {
         "ticker": "NVDA",
@@ -15402,119 +15402,119 @@
             "rsi_period": 7,
             "ma_short": 20,
             "ma_long": 100,
-            "score": 43,
-            "rsi_val": 33.0
+            "score": 53,
+            "rsi_val": 33.9
           },
           {
             "rsi_period": 7,
             "ma_short": 20,
             "ma_long": 200,
-            "score": 43,
-            "rsi_val": 33.0
+            "score": 53,
+            "rsi_val": 33.9
           },
           {
             "rsi_period": 7,
             "ma_short": 50,
             "ma_long": 100,
             "score": 43,
-            "rsi_val": 33.0
+            "rsi_val": 33.9
           },
           {
             "rsi_period": 7,
             "ma_short": 50,
             "ma_long": 200,
             "score": 43,
-            "rsi_val": 33.0
+            "rsi_val": 33.9
           },
           {
             "rsi_period": 10,
             "ma_short": 20,
             "ma_long": 100,
-            "score": 27,
-            "rsi_val": 64.1
+            "score": 37,
+            "rsi_val": 65.0
           },
           {
             "rsi_period": 10,
             "ma_short": 20,
             "ma_long": 200,
-            "score": 27,
-            "rsi_val": 64.1
+            "score": 37,
+            "rsi_val": 65.0
           },
           {
             "rsi_period": 10,
             "ma_short": 50,
             "ma_long": 100,
             "score": 27,
-            "rsi_val": 64.1
+            "rsi_val": 65.0
           },
           {
             "rsi_period": 10,
             "ma_short": 50,
             "ma_long": 200,
             "score": 27,
-            "rsi_val": 64.1
+            "rsi_val": 65.0
           },
           {
             "rsi_period": 14,
             "ma_short": 20,
             "ma_long": 100,
-            "score": 35,
-            "rsi_val": 58.2
+            "score": 45,
+            "rsi_val": 58.8
           },
           {
             "rsi_period": 14,
             "ma_short": 20,
             "ma_long": 200,
-            "score": 35,
-            "rsi_val": 58.2
+            "score": 45,
+            "rsi_val": 58.8
           },
           {
             "rsi_period": 14,
             "ma_short": 50,
             "ma_long": 100,
             "score": 35,
-            "rsi_val": 58.2
+            "rsi_val": 58.8
           },
           {
             "rsi_period": 14,
             "ma_short": 50,
             "ma_long": 200,
             "score": 35,
-            "rsi_val": 58.2
+            "rsi_val": 58.8
           },
           {
             "rsi_period": 21,
             "ma_short": 20,
             "ma_long": 100,
-            "score": 43,
-            "rsi_val": 37.7
+            "score": 53,
+            "rsi_val": 38.0
           },
           {
             "rsi_period": 21,
             "ma_short": 20,
             "ma_long": 200,
-            "score": 43,
-            "rsi_val": 37.7
+            "score": 53,
+            "rsi_val": 38.0
           },
           {
             "rsi_period": 21,
             "ma_short": 50,
             "ma_long": 100,
             "score": 43,
-            "rsi_val": 37.7
+            "rsi_val": 38.0
           },
           {
             "rsi_period": 21,
             "ma_short": 50,
             "ma_long": 200,
             "score": 43,
-            "rsi_val": 37.7
+            "rsi_val": 38.0
           }
         ],
         "score_min": 27,
-        "score_max": 43,
-        "score_range": 16,
-        "score_mean": 37.0
+        "score_max": 53,
+        "score_range": 26,
+        "score_mean": 42.0
       }
     },
     "AMD": {
@@ -15547,15 +15547,15 @@
       },
       "momentum": {
         "ticker": "AMD",
-        "ret_12m": 115.01,
-        "ret_1m": 0.59,
-        "momentum": 114.42,
+        "ret_12m": 117.77,
+        "ret_1m": 1.88,
+        "momentum": 115.88,
         "percentile": 97.2,
         "signal": "BUY"
       },
       "rsi_strategy": {
         "ticker": "AMD",
-        "current_rsi": 62.5,
+        "current_rsi": 64.3,
         "signals": [
           {
             "date": "2026-09-18",
@@ -15589,9 +15589,9 @@
       },
       "macd": {
         "ticker": "AMD",
-        "macd": 1.0816,
-        "signal": -1.9224,
-        "histogram": 3.004,
+        "macd": 1.5531,
+        "signal": -1.8281,
+        "histogram": 3.3812,
         "state": "ABOVE_SIGNAL",
         "signals": [
           {
@@ -15626,8 +15626,8 @@
       },
       "stochastic": {
         "ticker": "AMD",
-        "k": 51.1,
-        "d": 59.7,
+        "k": 56.4,
+        "d": 61.5,
         "state": "NEUTRAL",
         "signals": [
           {
@@ -15662,10 +15662,10 @@
       },
       "ema": {
         "ticker": "AMD",
-        "price": 460.46,
-        "ema9": 473.054,
-        "ema21": 469.252,
-        "ema50": 481.809,
+        "price": 466.37,
+        "ema9": 474.236,
+        "ema21": 469.79,
+        "ema50": 482.041,
         "trend": "SHORT_TERM_BULLISH",
         "signals": [
           {
@@ -15700,9 +15700,9 @@
       },
       "vwap": {
         "ticker": "AMD",
-        "price": 460.46,
-        "vwap": 457.546,
-        "vs_vwap_pct": 0.64,
+        "price": 466.37,
+        "vwap": 457.76,
+        "vs_vwap_pct": 1.88,
         "state": "ABOVE_VWAP",
         "window_days": 20,
         "signals": [
@@ -15738,9 +15738,9 @@
       },
       "ma_strategy": {
         "ticker": "AMD",
-        "price": 460.46,
-        "ma50": 480.061,
-        "ma200": 463.631,
+        "price": 466.37,
+        "ma50": 480.179,
+        "ma200": 463.66,
         "trend": "UPTREND",
         "cross_type": "NONE",
         "cross_date": null,
@@ -15751,17 +15751,17 @@
       },
       "monte_carlo": {
         "ticker": "AMD",
-        "current_price": 460.46,
+        "current_price": 466.37,
         "horizon_days": 63,
         "n_sims": 300,
-        "p10": 366.344,
-        "p25": 446.565,
-        "p50": 558.233,
-        "p75": 679.882,
-        "p90": 844.619,
-        "prob_up": 73.0,
-        "mu_daily": 0.3632,
-        "sigma_daily": 4.4131
+        "p10": 371.735,
+        "p25": 453.196,
+        "p50": 566.602,
+        "p75": 690.164,
+        "p90": 857.508,
+        "prob_up": 73.3,
+        "mu_daily": 0.3667,
+        "sigma_daily": 4.4161
       },
       "walk_forward": {
         "ticker": "AMD",
@@ -15937,112 +15937,112 @@
             "ma_short": 20,
             "ma_long": 100,
             "score": 60,
-            "rsi_val": 20.1
+            "rsi_val": 21.9
           },
           {
             "rsi_period": 7,
             "ma_short": 20,
             "ma_long": 200,
             "score": 60,
-            "rsi_val": 20.1
+            "rsi_val": 21.9
           },
           {
             "rsi_period": 7,
             "ma_short": 50,
             "ma_long": 100,
             "score": 50,
-            "rsi_val": 20.1
+            "rsi_val": 21.9
           },
           {
             "rsi_period": 7,
             "ma_short": 50,
             "ma_long": 200,
             "score": 70,
-            "rsi_val": 20.1
+            "rsi_val": 21.9
           },
           {
             "rsi_period": 10,
             "ma_short": 20,
             "ma_long": 100,
             "score": 45,
-            "rsi_val": 52.1
+            "rsi_val": 54.4
           },
           {
             "rsi_period": 10,
             "ma_short": 20,
             "ma_long": 200,
             "score": 45,
-            "rsi_val": 52.1
+            "rsi_val": 54.4
           },
           {
             "rsi_period": 10,
             "ma_short": 50,
             "ma_long": 100,
             "score": 35,
-            "rsi_val": 52.1
+            "rsi_val": 54.4
           },
           {
             "rsi_period": 10,
             "ma_short": 50,
             "ma_long": 200,
             "score": 55,
-            "rsi_val": 52.1
+            "rsi_val": 54.4
           },
           {
             "rsi_period": 14,
             "ma_short": 20,
             "ma_long": 100,
             "score": 37,
-            "rsi_val": 62.5
+            "rsi_val": 64.3
           },
           {
             "rsi_period": 14,
             "ma_short": 20,
             "ma_long": 200,
             "score": 37,
-            "rsi_val": 62.5
+            "rsi_val": 64.3
           },
           {
             "rsi_period": 14,
             "ma_short": 50,
             "ma_long": 100,
             "score": 27,
-            "rsi_val": 62.5
+            "rsi_val": 64.3
           },
           {
             "rsi_period": 14,
             "ma_short": 50,
             "ma_long": 200,
             "score": 47,
-            "rsi_val": 62.5
+            "rsi_val": 64.3
           },
           {
             "rsi_period": 21,
             "ma_short": 20,
             "ma_long": 100,
             "score": 45,
-            "rsi_val": 49.6
+            "rsi_val": 50.4
           },
           {
             "rsi_period": 21,
             "ma_short": 20,
             "ma_long": 200,
             "score": 45,
-            "rsi_val": 49.6
+            "rsi_val": 50.4
           },
           {
             "rsi_period": 21,
             "ma_short": 50,
             "ma_long": 100,
             "score": 35,
-            "rsi_val": 49.6
+            "rsi_val": 50.4
           },
           {
             "rsi_period": 21,
             "ma_short": 50,
             "ma_long": 200,
             "score": 55,
-            "rsi_val": 49.6
+            "rsi_val": 50.4
           }
         ],
         "score_min": 27,
@@ -16081,15 +16081,15 @@
       },
       "momentum": {
         "ticker": "TSLA",
-        "ret_12m": -13.77,
-        "ret_1m": -8.67,
-        "momentum": -5.1,
+        "ret_12m": -13.28,
+        "ret_1m": -8.15,
+        "momentum": -5.13,
         "percentile": 50.0,
         "signal": "WATCH"
       },
       "rsi_strategy": {
         "ticker": "TSLA",
-        "current_rsi": 79.2,
+        "current_rsi": 79.9,
         "signals": [
           {
             "date": "2026-05-11",
@@ -16123,9 +16123,9 @@
       },
       "macd": {
         "ticker": "TSLA",
-        "macd": 1.6799,
-        "signal": 0.4004,
-        "histogram": 1.2795,
+        "macd": 1.855,
+        "signal": 0.4354,
+        "histogram": 1.4196,
         "state": "ABOVE_SIGNAL",
         "signals": [
           {
@@ -16154,14 +16154,14 @@
             "price": 391.54
           }
         ],
-        "total_signals": 26,
-        "win_rate": 42.3,
+        "total_signals": 25,
+        "win_rate": 44.0,
         "wins": 11
       },
       "stochastic": {
         "ticker": "TSLA",
-        "k": 70.6,
-        "d": 68.6,
+        "k": 74.1,
+        "d": 69.7,
         "state": "NEUTRAL",
         "signals": [
           {
@@ -16196,10 +16196,10 @@
       },
       "ema": {
         "ticker": "TSLA",
-        "price": 387.795,
-        "ema9": 386.076,
-        "ema21": 383.819,
-        "ema50": 381.447,
+        "price": 389.99,
+        "ema9": 386.515,
+        "ema21": 384.019,
+        "ema50": 381.533,
         "trend": "STRONG_UPTREND",
         "signals": [
           {
@@ -16234,9 +16234,9 @@
       },
       "vwap": {
         "ticker": "TSLA",
-        "price": 387.795,
-        "vwap": 376.137,
-        "vs_vwap_pct": 3.1,
+        "price": 389.99,
+        "vwap": 376.433,
+        "vs_vwap_pct": 3.6,
         "state": "ABOVE_VWAP",
         "window_days": 20,
         "signals": [
@@ -16272,9 +16272,9 @@
       },
       "ma_strategy": {
         "ticker": "TSLA",
-        "price": 387.795,
-        "ma50": 384.698,
-        "ma200": 378.739,
+        "price": 389.99,
+        "ma50": 384.742,
+        "ma200": 378.75,
         "trend": "UPTREND",
         "cross_type": "GOLDEN",
         "cross_date": "2026-12-03",
@@ -16285,17 +16285,17 @@
       },
       "monte_carlo": {
         "ticker": "TSLA",
-        "current_price": 387.795,
+        "current_price": 389.99,
         "horizon_days": 63,
         "n_sims": 300,
-        "p10": 280.298,
-        "p25": 328.748,
-        "p50": 394.07,
-        "p75": 461.256,
-        "p90": 550.325,
-        "prob_up": 53.0,
-        "mu_daily": 0.0547,
-        "sigma_daily": 3.5486
+        "p10": 284.514,
+        "p25": 333.583,
+        "p50": 399.716,
+        "p75": 467.698,
+        "p90": 557.811,
+        "prob_up": 54.7,
+        "mu_daily": 0.0681,
+        "sigma_daily": 3.5416
       },
       "walk_forward": {
         "ticker": "TSLA",
@@ -16470,119 +16470,119 @@
             "rsi_period": 7,
             "ma_short": 20,
             "ma_long": 100,
-            "score": 73,
-            "rsi_val": 38.2
+            "score": 65,
+            "rsi_val": 45.7
           },
           {
             "rsi_period": 7,
             "ma_short": 20,
             "ma_long": 200,
-            "score": 73,
-            "rsi_val": 38.2
+            "score": 65,
+            "rsi_val": 45.7
           },
           {
             "rsi_period": 7,
             "ma_short": 50,
             "ma_long": 100,
-            "score": 73,
-            "rsi_val": 38.2
+            "score": 65,
+            "rsi_val": 45.7
           },
           {
             "rsi_period": 7,
             "ma_short": 50,
             "ma_long": 200,
-            "score": 73,
-            "rsi_val": 38.2
+            "score": 65,
+            "rsi_val": 45.7
           },
           {
             "rsi_period": 10,
             "ma_short": 20,
             "ma_long": 100,
             "score": 50,
-            "rsi_val": 75.6
+            "rsi_val": 76.7
           },
           {
             "rsi_period": 10,
             "ma_short": 20,
             "ma_long": 200,
             "score": 50,
-            "rsi_val": 75.6
+            "rsi_val": 76.7
           },
           {
             "rsi_period": 10,
             "ma_short": 50,
             "ma_long": 100,
             "score": 50,
-            "rsi_val": 75.6
+            "rsi_val": 76.7
           },
           {
             "rsi_period": 10,
             "ma_short": 50,
             "ma_long": 200,
             "score": 50,
-            "rsi_val": 75.6
+            "rsi_val": 76.7
           },
           {
             "rsi_period": 14,
             "ma_short": 20,
             "ma_long": 100,
             "score": 50,
-            "rsi_val": 79.2
+            "rsi_val": 79.9
           },
           {
             "rsi_period": 14,
             "ma_short": 20,
             "ma_long": 200,
             "score": 50,
-            "rsi_val": 79.2
+            "rsi_val": 79.9
           },
           {
             "rsi_period": 14,
             "ma_short": 50,
             "ma_long": 100,
             "score": 50,
-            "rsi_val": 79.2
+            "rsi_val": 79.9
           },
           {
             "rsi_period": 14,
             "ma_short": 50,
             "ma_long": 200,
             "score": 50,
-            "rsi_val": 79.2
+            "rsi_val": 79.9
           },
           {
             "rsi_period": 21,
             "ma_short": 20,
             "ma_long": 100,
             "score": 73,
-            "rsi_val": 37.4
+            "rsi_val": 38.3
           },
           {
             "rsi_period": 21,
             "ma_short": 20,
             "ma_long": 200,
             "score": 73,
-            "rsi_val": 37.4
+            "rsi_val": 38.3
           },
           {
             "rsi_period": 21,
             "ma_short": 50,
             "ma_long": 100,
             "score": 73,
-            "rsi_val": 37.4
+            "rsi_val": 38.3
           },
           {
             "rsi_period": 21,
             "ma_short": 50,
             "ma_long": 200,
             "score": 73,
-            "rsi_val": 37.4
+            "rsi_val": 38.3
           }
         ],
         "score_min": 50,
         "score_max": 73,
         "score_range": 23,
-        "score_mean": 61.5
+        "score_mean": 59.5
       }
     },
     "VAS.AX": {
@@ -19540,7 +19540,7 @@
       }
     }
   },
-  "scanned_at": "2026-12-31T17:36:06.645842",
+  "scanned_at": "2027-01-01T17:49:33.735378",
   "tickers": [
     "EOS.AX",
     "TOR.AX",
