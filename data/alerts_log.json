@@ -1,19 +1,5 @@
 [
   {
-    "ticker": "CMM.AX",
-    "signal_type": "GAP_UP",
-    "message": "Gap up +3.39% from previous close",
-    "date": "2026-10-26",
-    "time": "02:21:07"
-  },
-  {
-    "ticker": "PLS.AX",
-    "signal_type": "GAP_UP",
-    "message": "Gap up +8.02% from previous close",
-    "date": "2026-10-26",
-    "time": "02:21:07"
-  },
-  {
     "ticker": "TSLA",
     "signal_type": "GAP_UP",
     "message": "Gap up +5.84% from previous close",
@@ -3498,5 +3484,19 @@
     "message": "RSI oversold reversal: RSI=30.8 turning up",
     "date": "2027-01-01",
     "time": "01:29:41"
+  },
+  {
+    "ticker": "NVDA",
+    "signal_type": "MACD_BULLISH_CROSS",
+    "message": "MACD bullish crossover on 5-min chart",
+    "date": "2027-01-01",
+    "time": "20:37:34"
+  },
+  {
+    "ticker": "TSLA",
+    "signal_type": "MACD_DEATH_CROSS",
+    "message": "MACD death cross on 5-min chart",
+    "date": "2027-01-01",
+    "time": "20:37:34"
   }
 ]
